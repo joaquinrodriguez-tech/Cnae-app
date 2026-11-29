@@ -28,7 +28,10 @@
       <p class="by">Joaquín Rodríguez Hernández · Registrador Mercantil de Madrid</p>
     </div>
   </div>
-  <button id="infoBtn" class="icon-btn" aria-label="Claves y criterios" title="Claves y criterios">i</button>
+  <div class="top-actions">
+    <button id="infoBtn" class="icon-btn" aria-label="Claves y criterios" title="Claves y criterios">i</button>
+    <button id="exitBtn" class="exit-btn" aria-label="Salir de la aplicación">Salir</button>
+  </div>
 </header>
 
 <main>
@@ -51,6 +54,14 @@
 </dialog>
 
 <footer class="foot" id="foot"></footer>
+
+<div id="salida" class="salida" hidden>
+  <div class="salida-box">
+    <h2>Consulta terminada</h2>
+    <p>Se ha borrado la consulta. Para cerrar la aplicación en el iPhone, desliza hacia arriba desde el borde inferior de la pantalla (o pulsa el botón de inicio).</p>
+    <button id="volverBtn" class="btn">Volver a la aplicación</button>
+  </div>
+</div>
 <!--/APP-->
 <script src="app.js"></script>
 </body>

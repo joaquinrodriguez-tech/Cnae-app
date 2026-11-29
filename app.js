@@ -223,6 +223,15 @@
     if (btn) { const o = btn.textContent; btn.textContent = 'Copiada ✓'; btn.classList.add('done'); setTimeout(() => { btn.textContent = o; btn.classList.remove('done'); }, 1600); }
   }
 
+  /* Salir: un navegador no deja cerrar una app web instalada en iPhone. Se intenta cerrar (Android y Windows lo permiten
+     a veces); si no se puede, se limpia la consulta y se muestra cómo cerrarla con el gesto del sistema. */
+  function salir() {
+    $('#q').value = ''; run('', false);
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { }
+    try { window.close(); } catch (e) { }
+    setTimeout(() => { $('#salida').hidden = false; }, 250);
+  }
+
   function bind() {
     const q = $('#q');
     $('#form').addEventListener('submit', ev => { ev.preventDefault(); run(q.value); q.blur(); });
@@ -242,6 +251,8 @@
       if (b.dataset.share) { const c = b.dataset.share; const text = notaTexto(c, CAL.clases[c].nota); if (navigator.share) navigator.share({ title: 'Nota CNAE ' + c, text }).catch(() => { }); else copy(text, b); }
       if (b.id === 'infoBtn') { $('#infoBody').innerHTML = info(); $('#info').showModal(); }
       if (b.hasAttribute('data-close')) $('#info').close();
+      if (b.id === 'exitBtn') salir();
+      if (b.id === 'volverBtn') { $('#salida').hidden = true; }
     });
     $('#info').addEventListener('click', ev => { if (ev.target.id === 'info') $('#info').close(); });
   }
@@ -254,7 +265,14 @@
     window.addEventListener('hashchange', () => { const v = decodeURIComponent(location.hash.slice(1)); if (v !== $('#q').value) { $('#q').value = v; run(v, false); } });
   }).catch(err => { $('#results').innerHTML = `<p class="empty">No se han podido cargar los datos (${esc(err.message)}).</p>`; });
 
+  /* Actualización automática: busca una versión nueva al abrir y al volver a la app, y recarga cuando la hay */
   if ('serviceWorker' in navigator && location.protocol === 'https:' && !window.CNAE_DATA) {
-    navigator.serviceWorker.register('sw.js').catch(() => { });
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController && !reloading) { reloading = true; location.reload(); } });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+      reg.update().catch(() => { });
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => { }); });
+    }).catch(() => { });
   }
 })();
