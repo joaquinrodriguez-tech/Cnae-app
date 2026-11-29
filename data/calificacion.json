@@ -1,0 +1,4288 @@
+{
+ "meta": {
+  "version": "2026-11-29",
+  "autor": "Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid",
+  "cifras": {
+   "clases": 664,
+   "notas": 82,
+   "entradas_estudio": 101
+  },
+  "fuentes": {
+   "ine": "INE, Clasificación Nacional de Actividades Económicas (CNAE-2025), enero de 2025"
+  }
+ },
+ "claves": {
+  "PRO": {
+   "categoria": "Actividad profesional (Ley 2/2007)",
+   "cuando": "Actividades reservadas a titulados universitarios con colegiación obligatoria.",
+   "tratamiento": "Sociedad profesional, o declaración expresa de sociedad de medios, de comunicación de ganancias o de intermediación. No basta la cláusula genérica (STS 18-7-2012)."
+  },
+  "GEN": {
+   "categoria": "Excluible con fórmula general",
+   "cuando": "Autorización, licencia, comunicación o registro para ejercer, sin reserva de forma ni de objeto exclusivo, y sin doctrina que pida exclusión específica.",
+   "tratamiento": "Basta la cláusula general de exclusión o la de no iniciar la actividad sin cumplir los requisitos."
+  },
+  "EXP": {
+   "categoria": "Exclusión expresa",
+   "cuando": "Actividades reservadas a entidades autorizadas que la mención genérica comprendería (LMV, LIIC, Ley 22/2014, medicamentos…).",
+   "tratamiento": "Excluir citando la norma o acreditar la autorización (art. 84.1 RRM). La exclusión genérica no basta (RDGSJFP 5-2-2020 para la LMV)."
+  },
+  "ACR": {
+   "categoria": "Exclusión expresa o acreditación previa",
+   "cuando": "Crédito hipotecario e inmobiliario, intermediación de crédito, cambio de moneda virtual y de divisas, custodia de monederos, financiación participativa, medicamentos y estupefacientes.",
+   "tratamiento": "Si la actividad se incluye, la inscripción o autorización se acredita antes de inscribir. Condicionar el inicio no basta (RDGSJFP 18-3-2021, 17-11-2021 y 16-12-2021)."
+  },
+  "RES": {
+   "categoria": "Reserva de forma, de titular o de objeto exclusivo",
+   "cuando": "La ley exige SA u otra forma, un titular determinado (farmacéutico persona física) o un objeto exclusivo.",
+   "tratamiento": "No pueden figurar en una SRL ordinaria. Si la ley admite la SRL (SGEIC, empresa de seguridad, ETT), solo con objeto exclusivo y autorización."
+  },
+  "NOI": {
+   "categoria": "No integrable en una sociedad mercantil",
+   "cuando": "Funciones públicas, servicios reservados al Estado u operador designado, entidades sin ánimo de lucro, hogares, organismos extraterritoriales y actividades ilícitas.",
+   "tratamiento": "Defecto que impide inscribir esa actividad (arts. 1271 y 1275 CC; RDGRN 9-10-2018)."
+  }
+ },
+ "clausulas": [
+  "GEN. «Quedan excluidas del objeto social todas aquellas actividades para cuyo ejercicio la Ley exija requisitos especiales que no queden cumplidos por esta Sociedad.»",
+  "PRO. «Respecto de las actividades de [especificar], la sociedad actúa como sociedad de medios, de comunicación de ganancias o de intermediación.»",
+  "EXP (LMV). «Quedan excluidos del objeto social los servicios y actividades de inversión y los servicios auxiliares reservados a las empresas de servicios de inversión por la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión.»",
+  "EXP (seguridad privada). «Quedan excluidas las conexiones a centrales receptoras de alarmas y a centros de control y videovigilancia.»"
+ ],
+ "alcance": [
+  "Se recoge una nota de calificación por cada clase CNAE-2025 cuya inclusión en el objeto social de una SRL da lugar a defecto por legislación especial, en el orden del código.",
+  "Supuesto de hecho común. Cada nota parte de un objeto social expresado por remisión a la clase CNAE, o con su descripción literal. Se supone que faltan la declaración, la exclusión o la acreditación que exige la norma. Si el título las contiene, la nota no procede o debe ajustarse.",
+  "Fundamento común. En todas las notas son de aplicación los arts. 23 b) LSC y 178 RRM (determinación del objeto) y el art. 84.1 RRM (acreditación de requisitos de la legislación especial). Se citan en cada nota solo cuando son el fundamento principal.",
+  "Clases sin nota. No se redacta nota para las clases de exclusión por fórmula general (clave GEN). Su inclusión sin cláusula de salvaguarda no impide la inscripción, porque el requisito administrativo se exige al iniciar la actividad. Por la misma razón, en las clases mixtas la nota se limita a la parte que sí constituye defecto.",
+  "Motivo del defecto. Tras el título de cada nota se indica el motivo del defecto con la clave correspondiente. En las clases mixtas se indica la parte de la clase a la que afecta cada motivo."
+ ],
+ "estudio": [
+  {
+   "codigos": "01.16",
+   "actividad": "Cultivo de lino y cáñamo",
+   "legislacion": "Regl. (UE) 2021/2115, art. 4.4 (THC ≤ 0,3 %); Ley 17/1967, art. 8; Convención Única de 1961",
+   "requisitos": "Variedades del catálogo común de la UE y semilla certificada. El aprovechamiento de flores o sumidades para cannabinoides exige autorización de la AEMPS",
+   "clave": "EXP (limitar a cáñamo industrial)"
+  },
+  {
+   "codigos": "01.28",
+   "actividad": "Cultivo de plantas para elaborar fármacos y narcóticos; plantas medicinales",
+   "legislacion": "Ley 17/1967, arts. 8-9; RDLeg 1/2015, art. 51; RDGRN 19-10-2015",
+   "requisitos": "Autorización previa de la AEMPS para cannabis, adormidera y demás plantas fiscalizadas. Plantas medicinales: solo si se concretan y sin finalidad terapéutica",
+   "clave": "ACR"
+  },
+  {
+   "codigos": "05.10 a 08.99",
+   "actividad": "Industrias extractivas en general",
+   "legislacion": "Ley 22/1973, de Minas; RD 2857/1978",
+   "requisitos": "Permiso de investigación o concesión de explotación",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "06.10, 06.20",
+   "actividad": "Extracción de crudo y gas natural",
+   "legislacion": "Ley 34/1998, Tít. II; Ley 7/2021, art. 9",
+   "requisitos": "Desde 2021 no se otorgan en territorio nacional nuevos permisos de exploración e investigación ni concesiones de explotación. Admisible para actividad en el extranjero",
+   "clave": "GEN (advertencia)"
+  },
+  {
+   "codigos": "07.21",
+   "actividad": "Extracción de uranio y torio; concentrado (yellowcake)",
+   "legislacion": "Ley 25/1964, de Energía Nuclear; Ley 7/2021, art. 10; RD 1836/1999",
+   "requisitos": "No se admiten nuevas solicitudes sobre minerales radiactivos. Instalaciones del ciclo: autorización ministerial e informe del CSN",
+   "clave": "EXP (recomendada)"
+  },
+  {
+   "codigos": "11.01",
+   "actividad": "Destilación y mezcla de bebidas alcohólicas",
+   "legislacion": "Ley 38/1992, de Impuestos Especiales; RD 1165/1995",
+   "requisitos": "Inscripción del establecimiento en el registro territorial (CAE)",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "12.00 y 46.35",
+   "actividad": "Elaboración de labores de tabaco; comercio al por mayor de tabaco y vapeadores",
+   "legislacion": "Ley 13/1998, arts. 2-3; RD 1199/1999; RD 579/2017",
+   "requisitos": "Actividad libre, con comunicación e inscripción ante el Comisionado para el Mercado de Tabacos",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "20.13 y 24.46",
+   "actividad": "Enriquecimiento de uranio y torio; procesamiento de combustibles nucleares",
+   "legislacion": "Ley 25/1964; Ley 15/1980 (CSN); RD 1836/1999",
+   "requisitos": "Autorización de instalación nuclear o radiactiva del ciclo del combustible",
+   "clave": "EXP (recomendada)"
+  },
+  {
+   "codigos": "20.20",
+   "actividad": "Pesticidas, biocidas y desinfectantes",
+   "legislacion": "Regl. (UE) 528/2012; Regl. (CE) 1107/2009; RD 1054/2002",
+   "requisitos": "Autorización de productos e inscripción del establecimiento",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "20.59",
+   "actividad": "Explosivos, pólvoras, pirotecnia; líquidos de vapeo",
+   "legislacion": "RD 130/2017 (Reglamento de Explosivos); RD 989/2015 (pirotecnia); RD 579/2017",
+   "requisitos": "Autorización de fábricas y depósitos; control de la Intervención de Armas",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "21.10 y 21.20",
+   "actividad": "Principios activos y medicamentos de uso humano y veterinario, incluidos homeopáticos y terapias avanzadas",
+   "legislacion": "RDLeg 1/2015 (LGURMPS), arts. 63 y ss.; RD 824/2010; RD 666/2023; RDGSJFP 17-11-2021",
+   "requisitos": "Autorización previa de la AEMPS como laboratorio farmacéutico; director técnico",
+   "clave": "ACR"
+  },
+  {
+   "codigos": "25.30, 30.13, 30.32 y 30.40",
+   "actividad": "Armas, municiones y material militar (buques, aeronaves, vehículos de combate)",
+   "legislacion": "RD 137/1993 (Reglamento de Armas); Ley 53/2007; Ley 19/2003, art. 7 bis, y RD 571/2023",
+   "requisitos": "Autorización de fábricas; inscripción en el REOCE para comercio exterior; autorización previa de inversiones extranjeras en defensa",
+   "clave": "GEN (advertencia)"
+  },
+  {
+   "codigos": "32.11",
+   "actividad": "Fabricación de monedas, incluidas las de curso legal",
+   "legislacion": "Art. 128.2 TFUE; Regl. (UE) 651/2012",
+   "requisitos": "La moneda de curso legal la emiten los Estados (en España, la FNMT-RCM); el resto de piezas, libre",
+   "clave": "EXP (moneda de curso legal)"
+  },
+  {
+   "codigos": "32.50",
+   "actividad": "Productos sanitarios; prótesis dentales a medida",
+   "legislacion": "Regl. (UE) 2017/745 y 2017/746; RD 192/2023; Ley 10/1986 (protésicos)",
+   "requisitos": "Licencia previa de funcionamiento de la AEMPS; responsable técnico",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "35.11 y 35.12",
+   "actividad": "Producción de electricidad, incluida la nuclear",
+   "legislacion": "Ley 24/2013, arts. 21 y 53; Ley 25/1964",
+   "requisitos": "Autorización de instalaciones e inscripción en el registro de producción; nuclear: autorización e informe del CSN",
+   "clave": "GEN (nuclear: EXP)"
+  },
+  {
+   "codigos": "35.13",
+   "actividad": "Transporte de energía eléctrica",
+   "legislacion": "Ley 24/2013, arts. 12 y 34",
+   "requisitos": "Red Eléctrica de España es transportista único",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "35.14",
+   "actividad": "Distribución de energía eléctrica",
+   "legislacion": "Ley 24/2013, arts. 12 y 38-40",
+   "requisitos": "Separación jurídica: objeto exclusivo, sin producción ni comercialización; autorización",
+   "clave": "RES"
+  },
+  {
+   "codigos": "35.15",
+   "actividad": "Comercialización de electricidad; puntos de recarga",
+   "legislacion": "Ley 24/2013, arts. 6 y 46; RD 1955/2000",
+   "requisitos": "Comunicación de inicio, declaración responsable y garantías; incompatible con distribución en la misma sociedad",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "35.22",
+   "actividad": "Distribución de gas por tubería",
+   "legislacion": "Ley 34/1998, arts. 63 y 73",
+   "requisitos": "Separación de actividades reguladas: objeto exclusivo; autorización",
+   "clave": "RES"
+  },
+  {
+   "codigos": "35.23 y 35.40",
+   "actividad": "Comercialización de gas; intermediación de electricidad y gas",
+   "legislacion": "Ley 34/1998, arts. 80-81; Ley 24/2013, art. 6; RDL 23/2020",
+   "requisitos": "Comunicación y requisitos de capacidad; habilitación como sujeto del mercado",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "36.00",
+   "actividad": "Captación, depuración y distribución de agua",
+   "legislacion": "Ley 7/1985 (LRBRL), arts. 25-26 y 85; RDLeg 1/2001",
+   "requisitos": "Servicio público municipal en gestión indirecta (concesión); concesión de aguas",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "38.11 a 38.33",
+   "actividad": "Recogida, valorización y eliminación de residuos",
+   "legislacion": "Ley 7/2022, arts. 33 y ss.",
+   "requisitos": "Autorización de tratamiento; comunicación previa de recogida y transporte; peligrosos: fianza y seguro",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "38.12",
+   "actividad": "Residuos radiactivos",
+   "legislacion": "Ley 25/1964, art. 38 bis",
+   "requisitos": "Servicio público esencial de titularidad estatal, gestionado por ENRESA",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "41.01 a 43.99",
+   "actividad": "Construcción e instalaciones (eléctricas, gas, térmicas, telecomunicaciones)",
+   "legislacion": "Ley 32/2006 (subcontratación); Ley 38/1999 (LOE); RD 842/2002 (REBT); RD 1027/2007 (RITE)",
+   "requisitos": "Inscripción en el REA; empresa instaladora habilitada por declaración responsable",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "46.46",
+   "actividad": "Comercio al por mayor de medicamentos de uso humano y veterinario, productos sanitarios y ópticos",
+   "legislacion": "RDLeg 1/2015 (distribución); RD 782/2013; RD 666/2023; RD 192/2023",
+   "requisitos": "Medicamentos: autorización autonómica del almacén y director técnico farmacéutico. Productos sanitarios: comunicación de actividad",
+   "clave": "ACR (medicamentos) / GEN"
+  },
+  {
+   "codigos": "47.26",
+   "actividad": "Comercio al por menor de tabaco, accesorios y cigarrillos electrónicos",
+   "legislacion": "Ley 13/1998, art. 4.Uno, Tres y Cinco; RD 1199/1999, arts. 25, 26.1.a) y 27.2",
+   "requisitos": "Monopolio del Estado, salvo Canarias; las expendedurías, solo para personas físicas. La sociedad solo puede vender con recargo, en máquinas expendedoras dentro de sus establecimientos y con autorización del Comisionado, o en Canarias. Accesorios y vapeadores: libre",
+   "clave": "RES (inscribible solo si se limita a los supuestos permitidos)"
+  },
+  {
+   "codigos": "47.30",
+   "actividad": "Gasolineras y venta de carburantes",
+   "legislacion": "Ley 34/1998, art. 43",
+   "requisitos": "Instalación de suministro con autorización o comunicación",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "47.73",
+   "actividad": "Venta al por menor de medicamentos, homeopáticos y sin receta, incluidos veterinarios",
+   "legislacion": "RDLeg 1/2015, art. 3.6; Ley 16/1997; RD 870/2013 (venta a distancia)",
+   "requisitos": "Dispensación reservada a oficinas de farmacia, cuya titularidad corresponde solo a farmacéuticos. Plantas medicinales tradicionales sin indicación terapéutica: admisibles (art. 51.3)",
+   "clave": "RES (vedada a la SRL)"
+  },
+  {
+   "codigos": "47.74",
+   "actividad": "Ópticas, audífonos y ortopedia",
+   "legislacion": "RD 1277/2003; Ley 44/2003 (LOPS)",
+   "requisitos": "Autorización sanitaria autonómica del establecimiento. Los actos optométricos, por óptico-optometrista colegiado",
+   "clave": "GEN / PRO (optometría)"
+  },
+  {
+   "codigos": "49.11 a 49.20",
+   "actividad": "Transporte ferroviario de viajeros y mercancías",
+   "legislacion": "Ley 38/2015, del Sector Ferroviario",
+   "requisitos": "Licencia de empresa ferroviaria y certificado de seguridad (AESF)",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "49.31 a 49.42",
+   "actividad": "Transporte por carretera; taxi y VTC; mudanzas",
+   "legislacion": "Ley 16/1987 (LOTT); RD 1211/1990 (ROTT); Regl. (CE) 1071/2009; RDL 13/2018",
+   "requisitos": "Autorización de transporte: establecimiento, honorabilidad, capacidad financiera y competencia profesional. Taxi: licencia municipal",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "50.10 a 50.40",
+   "actividad": "Transporte marítimo y fluvial",
+   "legislacion": "RDLeg 2/2011 (TRLPEMM); Ley 14/2014, de Navegación Marítima",
+   "requisitos": "Requisitos de abanderamiento y despacho; cabotaje regulado",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "51.10 y 51.21",
+   "actividad": "Transporte aéreo",
+   "legislacion": "Regl. (CE) 1008/2008, arts. 3-4",
+   "requisitos": "Licencia de explotación y AOC (AESA); propiedad y control efectivo mayoritario de la UE",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "52.21 y 52.23",
+   "actividad": "Peajes, terminales, aeropuertos, control del tránsito aéreo, handling",
+   "legislacion": "RDL 8/2014 (red Aena); Ley 9/2010 (servicios de navegación aérea); RD 1161/1999",
+   "requisitos": "Red aeroportuaria estatal reservada a Aena; proveedores de navegación aérea certificados; handling con licencia",
+   "clave": "GEN (infraestructura estatal: NOI)"
+  },
+  {
+   "codigos": "52.26",
+   "actividad": "Representantes de aduanas",
+   "legislacion": "Regl. (UE) 952/2013, art. 18; RD 335/2010",
+   "requisitos": "Inscripción en el registro de representantes aduaneros",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "53.10",
+   "actividad": "Servicio postal universal",
+   "legislacion": "Ley 43/2010, art. 22 y DA 1.ª",
+   "requisitos": "Lo presta el operador designado (Correos)",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "53.20",
+   "actividad": "Otras actividades postales y de mensajería",
+   "legislacion": "Ley 43/2010, arts. 38-42",
+   "requisitos": "Inscripción en el Registro General de Empresas Prestadoras de Servicios Postales; autorización singular dentro del ámbito del servicio universal",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "60.10 y 60.20",
+   "actividad": "Radio y televisión",
+   "legislacion": "Ley 13/2022, General de Comunicación Audiovisual",
+   "requisitos": "Comunicación previa; licencia por concurso para emisiones por ondas hertzianas terrestres",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "61.10 y 61.90",
+   "actividad": "Telecomunicaciones",
+   "legislacion": "Ley 11/2022, General de Telecomunicaciones, art. 6",
+   "requisitos": "Notificación al Registro de Operadores (CNMC); título para el dominio público radioeléctrico",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "63.10",
+   "actividad": "Emisión de criptoactivos sin pasivo; tratamiento de datos con blockchain",
+   "legislacion": "Regl. (UE) 2023/1114 (MiCA), Tít. II",
+   "requisitos": "Libro blanco notificado a la CNMV para oferta al público. Si hay servicios a terceros, véanse 66.14, 66.19 y 82.99",
+   "clave": "GEN (advertencia)"
+  },
+  {
+   "codigos": "64.11",
+   "actividad": "Banca central",
+   "legislacion": "Ley 13/1994, de Autonomía del Banco de España",
+   "requisitos": "Función pública",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "64.19",
+   "actividad": "Captación de depósitos y concesión de crédito por bancos, cajas y cooperativas de crédito; giros y envío de dinero",
+   "legislacion": "Ley 10/2014, arts. 1-4; RD 84/2015; RDL 19/2018 (envío de dinero)",
+   "requisitos": "Reserva de actividad y denominación. Banco: SA de fundación simultánea, capital mínimo 18 M€, autorización previa (BCE/Banco de España) e inscripción en el registro del Banco de España",
+   "clave": "RES"
+  },
+  {
+   "codigos": "64.22",
+   "actividad": "Sociedades instrumentales de financiación; préstamos intragrupo",
+   "legislacion": "Ley 10/2014, art. 3",
+   "requisitos": "Prohibida la captación de fondos reembolsables del público fuera de las entidades de crédito, salvo emisión de valores conforme a la Ley 6/2023",
+   "clave": "EXP (captación de fondos del público)"
+  },
+  {
+   "codigos": "64.31",
+   "actividad": "Fondos y sociedades de inversión colectiva",
+   "legislacion": "Ley 35/2003, arts. 1 y 9; RD 1082/2012",
+   "requisitos": "SICAV: SA de objeto exclusivo, capital mínimo 2,4 M€, autorización previa de la CNMV. Los fondos carecen de personalidad",
+   "clave": "RES"
+  },
+  {
+   "codigos": "64.32",
+   "actividad": "Mancomunidad de valores sin gestionarlos; holding sin participación dominante; sociedades de capital-riesgo financiadas solo con acciones",
+   "legislacion": "Ley 22/2014, art. 26 (SCR); Ley 35/2003; RDGSJFP 10-11-2021",
+   "requisitos": "SCR: SA, autorización de la CNMV. La mera tenencia y gestión del patrimonio propio es admisible",
+   "clave": "EXP (Ley 22/2014 y Ley 35/2003)"
+  },
+  {
+   "codigos": "64.91",
+   "actividad": "Arrendamiento financiero (leasing)",
+   "legislacion": "Ley 5/2015, Tít. II (EFC); RD 309/2020; Ley 16/2011",
+   "requisitos": "No reservado; sí lo está la denominación de EFC. Con consumidor y garantía hipotecaria: Ley 5/2019",
+   "clave": "GEN (advertencia)"
+  },
+  {
+   "codigos": "64.92",
+   "actividad": "Crédito fuera del sistema bancario: consumo, hipotecario, factoring, titulización de préstamos, casas de empeño",
+   "legislacion": "Ley 5/2019, arts. 26-28 y 42; Ley 2/2009, arts. 1 y 3; Ley 5/2015, Tít. III (titulización); RD 309/2020; RDGSJFP 18-3-2021, 17-11-2021 y 16-12-2021",
+   "requisitos": "Crédito inmobiliario e hipotecario a consumidores: inscripción previa en el registro del Banco de España o autonómico, acreditada antes del RM. Titulización: fondos gestionados por sociedad gestora (SA, objeto exclusivo, CNMV). Factoring: delimitar o excluir",
+   "clave": "ACR"
+  },
+  {
+   "codigos": "64.99",
+   "actividad": "Swaps, opciones y coberturas; viatical settlements; capital-riesgo y clubes de inversión por cuenta propia; contraparte central; negociación por cuenta propia y agentes de valores y derivados por cuenta propia; negociación de cuentas a cobrar por cuenta propia; sociedades instrumentales de financiación distintas de la titulización; titulización de activos distintos de préstamos; emisión y negociación de criptoactivos con pasivo; cambio de moneda por cuenta propia",
+   "legislacion": "Ley 6/2023; Regl. (UE) 648/2012; Ley 22/2014; Ley 5/2015, arts. 27 y 29; RD 309/2020; Ley 20/2015, art. 31; Regl. (UE) 2023/1114 (MiCA) y Ley 21/2011; Ley 10/2010, DA 2.ª y art. 1.6-7; RD 2660/1998; RDGSJFP 5-2-2020, 18-3-2021, 10-11-2021, 17-11-2021 y 16-12-2021",
+   "requisitos": "Excluir expresamente: servicios de inversión y agentes de valores (LMV), contraparte central (ECC autorizadas), capital-riesgo, titulización, viatical settlements, y factoring y sociedades instrumentales en lo reservado a EFC. Acreditar o excluir: criptoactivos con pasivo (MiCA), cambio de moneda virtual y custodia de monederos (Ley 10/2010) y divisas (Banco de España). Admisibles si se delimitan: inversión del patrimonio propio y compraventa de criptoactivos por cuenta propia. La RDGSJFP 18-3-2021 confirmó el defecto del 6499 porque comprende servicios financieros sujetos a la LMV y a otras leyes especiales, sin apreciar indeterminación, y ordenó la inscripción parcial (art. 63 RRM)",
+   "clave": "EXP / ACR"
+  },
+  {
+   "codigos": "65.11, 65.12 y 65.20",
+   "actividad": "Seguros de vida, no vida y reaseguro",
+   "legislacion": "Ley 20/2015 (LOSSEAR), arts. 5, 20 y 27; RD 1060/2015",
+   "requisitos": "Formas tasadas: SA, mutua, cooperativa, mutualidad de previsión social o SE. Objeto exclusivo, capital o fondo mutual mínimo y autorización previa de la DGSFP",
+   "clave": "RES (vedada a la SRL)"
+  },
+  {
+   "codigos": "65.30",
+   "actividad": "Fondos de pensiones",
+   "legislacion": "RDLeg 1/2002, arts. 11 y 20",
+   "requisitos": "Patrimonios sin personalidad, gestionados por gestora SA de objeto exclusivo",
+   "clave": "RES"
+  },
+  {
+   "codigos": "66.11",
+   "actividad": "Administración de mercados financieros y de criptoactivos; supervisión financiera",
+   "legislacion": "Ley 6/2023 (mercados regulados, SMN y SOC); MiCA, art. 76",
+   "requisitos": "Sociedades rectoras: autorización de la CNMV y objeto exclusivo. La supervisión es función pública",
+   "clave": "RES / NOI"
+  },
+  {
+   "codigos": "66.13",
+   "actividad": "Financiación participativa (capital y deuda)",
+   "legislacion": "Regl. (UE) 2020/1503; Ley 5/2015 (modificada por Ley 18/2022)",
+   "requisitos": "Autorización previa de la CNMV como proveedor de servicios de financiación participativa",
+   "clave": "ACR"
+  },
+  {
+   "codigos": "66.14",
+   "actividad": "Corretaje de valores y derivados; intermediación de participaciones en fondos; divisas por cuenta de terceros; oficinas de cambio; criptoactivos con pasivo calificados como valores",
+   "legislacion": "Ley 6/2023, arts. 125 y ss.; RD 813/2023; RD 2660/1998; RDGSJFP 5-2-2020",
+   "requisitos": "Reservado a ESI y entidades de crédito; la cláusula genérica no basta. Cambio de moneda: inscripción o autorización del Banco de España",
+   "clave": "EXP (cambio de moneda: ACR)"
+  },
+  {
+   "codigos": "66.19",
+   "actividad": "Pagos y liquidación; asesoramiento en inversión (incluida la gestión automatizada); asesoramiento e intermediación de hipotecas y crédito al consumo; monederos digitales; custodia de valores; tokenización; asesoramiento en fusiones y adquisiciones",
+   "legislacion": "RDL 19/2018, art. 11; Ley 21/2011; Ley 6/2023; Ley 5/2019, arts. 28-29; Ley 2/2009; Ley 10/2010, DA 2.ª; MiCA; RDGSJFP 27-2-2019 y 25-5-2021",
+   "requisitos": "Pagos: entidad de pago autorizada. Asesoramiento y custodia: ESI. Intermediación de crédito: inscripción previa acreditada. Custodia de criptoactivos: autorización MiCA (CNMV)",
+   "clave": "EXP / ACR"
+  },
+  {
+   "codigos": "66.21",
+   "actividad": "Peritación y liquidación de siniestros",
+   "legislacion": "Ley 50/1980, de Contrato de Seguro, art. 38",
+   "requisitos": "No reservada",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "66.22",
+   "actividad": "Agentes y corredores de seguros",
+   "legislacion": "RDL 3/2020, Libro I, Tít. I; RDGSJFP 10-3-2021",
+   "requisitos": "Inscripción en el registro administrativo de distribuidores (DGSFP o comunidad autónoma). Corredores: capacidad financiera, seguro de responsabilidad civil y formación. No es actividad profesional",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "66.29",
+   "actividad": "Servicios actuariales; asesoramiento en pensiones y seguros; mercados de seguros; supervisión de seguros",
+   "legislacion": "Ley 20/2015; RDLeg 1/2002; RDL 3/2020",
+   "requisitos": "La recomendación personalizada de productos de seguro puede ser distribución. La supervisión es función pública",
+   "clave": "GEN / NOI"
+  },
+  {
+   "codigos": "66.30",
+   "actividad": "Gestión de fondos, IIC, fondos de pensiones y carteras por cuenta de terceros",
+   "legislacion": "Ley 35/2003, arts. 40-43 (SGIIC); Ley 22/2014, arts. 41-48 (SGEIC); RDLeg 1/2002, art. 20; Ley 6/2023 (gestión de carteras)",
+   "requisitos": "SGIIC y gestoras de pensiones: SA de objeto exclusivo, con autorización previa. SGEIC: SA o SRL, autorización previa de la CNMV y objeto propio. Gestión de carteras: ESI",
+   "clave": "RES (SGEIC: SRL de objeto propio con autorización)"
+  },
+  {
+   "codigos": "68.31",
+   "actividad": "Intermediación inmobiliaria, incluidas plataformas digitales",
+   "legislacion": "RDL 4/2000, art. 3; normas autonómicas (p. ej., Cataluña: Ley 18/2007, art. 55, y Decreto 12/2010)",
+   "requisitos": "Libre, salvo inscripción en registros autonómicos obligatorios. No es actividad profesional",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "68.32",
+   "actividad": "Administración de fincas; tasación inmobiliaria; agentes fiduciarios; asesoramiento inmobiliario",
+   "legislacion": "RD 775/1997, arts. 2-3; Ley 2/1981, del Mercado Hipotecario",
+   "requisitos": "Tasaciones con efectos legales (mercado hipotecario, aseguradoras, IIC, fondos de pensiones): SA de fundación simultánea, objeto limitado a la valoración, capital mínimo de 300.506,05 € desembolsado, consejo de al menos 3 miembros, homologación e inscripción en el Banco de España. Administración de fincas: no reservada",
+   "clave": "EXP (tasación del RD 775/1997)"
+  },
+  {
+   "codigos": "69.10",
+   "actividad": "Asesoramiento y representación jurídica (abogacía, procura); redacción de estatutos, escrituras y testamentos",
+   "legislacion": "Ley 2/2007, arts. 1, 5, 8.4 y 11; Ley 34/2006; RD 135/2021 (EGAE); RDGRN 16-3-2013, 9-10-2013, 18-8-2014, 9-1-2018 y 9-10-2018",
+   "requisitos": "Sociedad profesional, o declaración de sociedad de medios, comunicación de ganancias o intermediación",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "69.10",
+   "actividad": "Fedatarios públicos y notarios; administración de arbitrajes institucionales",
+   "legislacion": "Ley del Notariado de 1862; Ley 60/2003, de Arbitraje, art. 14",
+   "requisitos": "Función pública. La administración del arbitraje se reserva a corporaciones y entidades públicas y a entidades sin ánimo de lucro. La mediación (Ley 5/2012) sí es admisible",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "69.20",
+   "actividad": "Asesoría fiscal y contable y representación ante la Administración tributaria; auditoría de estados financieros",
+   "legislacion": "Ley 2/2007; STS 18-7-2012; Ley 22/2015, de Auditoría, arts. 8-11; RDGRN 11-9-2017",
+   "requisitos": "Asesoría: declaración expresa de intermediación. Auditoría: inscripción en el ROAC y requisitos del art. 11 (mayoría de derechos de voto y del órgano de administración en auditores). La teneduría de libros y la facturación son libres",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "70.20",
+   "actividad": "Consultoría de gestión, incluidas «otras cuestiones financieras» y estrategias de indemnización y jubilación",
+   "legislacion": "RDGRN 20-7-2015; RDGSJFP 27-2-2019 y 10-11-2021; Ley 6/2023, art. 125",
+   "requisitos": "Delimitar. Asesoramiento financiero o de inversión: exclusión expresa de la LMV. Asesoramiento jurídico, fiscal o laboral: declaración de intermediación",
+   "clave": "EXP / PRO"
+  },
+  {
+   "codigos": "71.11",
+   "actividad": "Arquitectura, urbanismo, paisajismo, restauración arquitectónica",
+   "legislacion": "Ley 2/2007; Ley 38/1999 (LOE), arts. 10-13; RDGRN 9-1-2018 y 18-7-2018",
+   "requisitos": "Sociedad profesional o declaración de intermediación",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "71.12",
+   "actividad": "Ingeniería (industrial, civil, minas, química, telecomunicaciones…), topografía, estudios geológicos y geofísicos",
+   "legislacion": "Ley 2/2007; Ley 12/1986 (ingenieros técnicos); RDGRN 21-12-2017; RDGRN 9-10-2018 (ingeniería informática: no profesional)",
+   "requisitos": "Igual que 71.11",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "71.20",
+   "actividad": "Ensayos y análisis; certificación de productos; ITV; laboratorios",
+   "legislacion": "RD 920/2017 (ITV); RD 2200/1995 (organismos de control); Ley 21/1992, de Industria",
+   "requisitos": "Acreditación (ENAC) y autorización. ITV: autorización autonómica (en algunas comunidades, concesión)",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "74.30",
+   "actividad": "Traducción e interpretación",
+   "legislacion": "RD 2002/2009 (traductores e intérpretes jurados)",
+   "requisitos": "Nombramiento de jurados a personas físicas; la sociedad solo intermedia",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "74.91",
+   "actividad": "Agentes de la propiedad industrial; entidades de gestión colectiva de derechos",
+   "legislacion": "Ley 24/2015, de Patentes, arts. 175-176; RDLeg 1/1996 (TRLPI), arts. 147 y ss.",
+   "requisitos": "Persona jurídica API: al menos un socio API e inscripción en el Registro Especial de la OEPM. Entidades de gestión: sin ánimo de lucro y con autorización ministerial",
+   "clave": "GEN (API) / NOI (gestión colectiva)"
+  },
+  {
+   "codigos": "74.99",
+   "actividad": "Tasaciones no inmobiliarias; certificación de obras; prevención de riesgos laborales; asesoramiento agronómico y ambiental; intermediación en compraventa de empresas",
+   "legislacion": "Ley 31/1995, art. 31; RD 39/1997, arts. 17-18; Ley 2/2007; Ley 6/2023",
+   "requisitos": "Servicio de prevención ajeno: acreditación por la autoridad laboral. Certificación de obra y proyectos agronómicos: profesional. Compraventa de empresas: sin servicios de inversión",
+   "clave": "GEN / PRO"
+  },
+  {
+   "codigos": "75.00",
+   "actividad": "Actividades veterinarias",
+   "legislacion": "Ley 2/2007; Ley 8/2003, de Sanidad Animal; RD 666/2023",
+   "requisitos": "Sociedad profesional o intermediación; autorización autonómica del centro",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "78.10",
+   "actividad": "Agencias de colocación, headhunting, casting",
+   "legislacion": "Ley 3/2023, de Empleo; RD 1796/2010",
+   "requisitos": "Declaración responsable ante el servicio público de empleo",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "78.20",
+   "actividad": "Empresas de trabajo temporal y otra provisión de recursos humanos",
+   "legislacion": "Ley 14/1994, arts. 2-3; ET, art. 43",
+   "requisitos": "Autorización previa de la autoridad laboral; dedicación exclusiva, salvo colocación, formación y consultoría de recursos humanos; garantía financiera (25 veces el SMI anual el primer año). Fuera de una ETT, la cesión de trabajadores está prohibida",
+   "clave": "RES"
+  },
+  {
+   "codigos": "79.11 y 79.12",
+   "actividad": "Agencias de viajes y operadores turísticos",
+   "legislacion": "RDLeg 1/2007 (TRLGDCU), art. 164; normas autonómicas de turismo",
+   "requisitos": "Declaración responsable autonómica y garantía de viajes combinados",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "80.01",
+   "actividad": "Vigilancia, protección, transporte de fondos, vehículos blindados, control en aeropuertos; investigación privada",
+   "legislacion": "Ley 5/2014, de Seguridad Privada, arts. 5, 18-19 y 24; RD 2364/1994; RDGRN 14-6-2016",
+   "requisitos": "Empresa de seguridad: autorización e inscripción en el registro (Ministerio del Interior o comunidad autónoma), objeto exclusivo, requisitos de capital y garantías. Investigación: despachos de detectives",
+   "clave": "RES"
+  },
+  {
+   "codigos": "80.09",
+   "actividad": "Centrales receptoras de alarmas, videovigilancia y vigilancia a distancia; consultoría de seguridad; instalación vinculada a vigilancia",
+   "legislacion": "Ley 5/2014, arts. 5.1 y 6; RDGRN 14-6-2016",
+   "requisitos": "Igual que 80.01. Instalación y mantenimiento admisibles si se excluye la conexión a CRA y centros de control",
+   "clave": "RES / EXP"
+  },
+  {
+   "codigos": "81.23",
+   "actividad": "Desinfección, desratización y desinsectación",
+   "legislacion": "Regl. (UE) 528/2012; RD 1054/2002; Orden SCO/3269/2006",
+   "requisitos": "Inscripción en el Registro Oficial de Establecimientos y Servicios Biocidas (ROESB)",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "82.40",
+   "actividad": "Intermediación para loterías",
+   "legislacion": "Ley 13/2011, art. 4",
+   "requisitos": "Solo como red comercial de los operadores designados",
+   "clave": "EXP"
+  },
+  {
+   "codigos": "82.91",
+   "actividad": "Agencias de cobro y recobro; ficheros de solvencia; agencias de calificación crediticia",
+   "legislacion": "Regl. (CE) 1060/2009; LO 3/2018, art. 20; Proyecto de Ley de administradores y compradores de créditos (BOCG 14-3-2025)",
+   "requisitos": "Calificación crediticia: registro ESMA. Cuando se apruebe la ley, la administración de créditos dudosos será reservada (autorización del Banco de España)",
+   "clave": "GEN (en revisión)"
+  },
+  {
+   "codigos": "82.99",
+   "actividad": "Corretaje de criptoactivos sin pasivo; domiciliación de empresas; emisión de vales; micromecenazgo benéfico",
+   "legislacion": "MiCA, arts. 59 y ss.; Ley 10/2010, art. 2.1.o) y DA única; Ley 21/2011",
+   "requisitos": "Proveedor de servicios de criptoactivos: autorización previa de la CNMV. Prestadores de servicios a sociedades: inscripción en el Registro Mercantil. Vales: sin emitir dinero electrónico",
+   "clave": "ACR (criptoactivos) / GEN"
+  },
+  {
+   "codigos": "84.11 a 84.30",
+   "actividad": "Administración pública, asuntos exteriores, defensa, justicia (incluido el arbitraje en casos civiles que recoge la nota), orden público, extinción de incendios, seguridad social obligatoria",
+   "legislacion": "CE, arts. 103 y 149.1; RDGRN 9-10-2018",
+   "requisitos": "Funciones públicas",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "85.10 a 85.33 y 85.42",
+   "actividad": "Educación reglada: infantil, primaria, secundaria, FP, terciaria no universitaria",
+   "legislacion": "LO 8/1985 (LODE), art. 23; LO 2/2006 (LOE); RD 332/1992",
+   "requisitos": "Autorización administrativa del centro privado",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "85.41",
+   "actividad": "Educación universitaria",
+   "legislacion": "LO 2/2023 (LOSU), arts. 4-5; RD 640/2021",
+   "requisitos": "Reconocimiento por ley de las Cortes o de la asamblea autonómica y requisitos de creación",
+   "clave": "EXP (salvo reconocimiento)"
+  },
+  {
+   "codigos": "85.32 y 85.53",
+   "actividad": "Autoescuelas y escuelas de pilotaje y navegación",
+   "legislacion": "RD 1295/2003; Regl. (UE) 1178/2011 (ATO)",
+   "requisitos": "Autorización de la DGT o certificación de AESA",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "86.10",
+   "actividad": "Actividades hospitalarias",
+   "legislacion": "Ley 14/1986, General de Sanidad, art. 29; RD 1277/2003; Ley 44/2003",
+   "requisitos": "Autorización sanitaria del centro; los actos médicos, por profesionales",
+   "clave": "PRO / GEN"
+  },
+  {
+   "codigos": "86.21, 86.22 y 86.23",
+   "actividad": "Medicina general, especialidades (incluidas psiquiatría y cirugía estética) y odontología",
+   "legislacion": "Ley 2/2007; Ley 44/2003; RDGRN 9-10-2013 y 18-8-2014",
+   "requisitos": "Sociedad profesional o declaración de intermediación; autorización del centro",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "86.91",
+   "actividad": "Diagnóstico por imagen y laboratorio clínico, pruebas genéticas",
+   "legislacion": "Ley 2/2007; RD 1277/2003; RD 1085/2009 (rayos X)",
+   "requisitos": "Igual que 86.21; registro de instalaciones de rayos X",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "86.92",
+   "actividad": "Transporte de pacientes en ambulancia",
+   "legislacion": "RD 836/2012; LOTT",
+   "requisitos": "Autorización de transporte sanitario y dotación de personal técnico",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "86.93, 86.94 y 86.95",
+   "actividad": "Psicología sanitaria, enfermería y matronería, fisioterapia",
+   "legislacion": "Ley 2/2007; Ley 33/2011, DA 7.ª (psicólogo general sanitario); Ley 44/2003",
+   "requisitos": "Sociedad profesional o intermediación",
+   "clave": "PRO"
+  },
+  {
+   "codigos": "86.96",
+   "actividad": "Medicina tradicional, complementaria y alternativa (acupuntura, osteopatía, homeopatía)",
+   "legislacion": "RD 1277/2003",
+   "requisitos": "No es profesión regulada; si la prestan sanitarios, PRO. Evitar referencias terapéuticas indeterminadas",
+   "clave": "GEN (advertencia)"
+  },
+  {
+   "codigos": "86.99",
+   "actividad": "Podología, óptica-optometría, logopedia, higiene dental, dietética; bancos de sangre, tejidos, órganos y biobancos",
+   "legislacion": "Ley 2/2007; Ley 44/2003; RDGRN 16-5-2009 (dietética: no profesional); RD 1088/2005; RDL 9/2014; RD 1723/2012; Ley 14/2007",
+   "requisitos": "Profesiones sanitarias colegiadas: intermediación. Donación y obtención de sangre, tejidos y órganos: altruismo y ausencia de ánimo de lucro; centros autorizados",
+   "clave": "PRO / EXP"
+  },
+  {
+   "codigos": "87.10 a 88.99",
+   "actividad": "Residencias, servicios sociales, cuidado diurno de niños",
+   "legislacion": "Ley 39/2006 (dependencia); leyes autonómicas de servicios sociales (Madrid: Ley 12/2022)",
+   "requisitos": "Autorización y acreditación autonómica del centro",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "92.00",
+   "actividad": "Juegos de azar y apuestas, casinos, máquinas, loterías",
+   "legislacion": "Ley 13/2011, de Regulación del Juego, arts. 4 y 9-13; leyes autonómicas (Madrid: Ley 6/2001)",
+   "requisitos": "Loterías: reservadas a SELAE y ONCE. Juego en línea de ámbito estatal: título habilitante de la DGOJ, SA de objeto exclusivo. Presencial: autorización autonómica (casinos: SA y capital mínimo)",
+   "clave": "RES / NOI (loterías)"
+  },
+  {
+   "codigos": "93.12",
+   "actividad": "Clubes deportivos profesionales y aficionados",
+   "legislacion": "Ley 39/2022, del Deporte; RD 1251/1999",
+   "requisitos": "Competiciones profesionales oficiales de ámbito estatal: SAD, con inscripción previa en el Registro de Asociaciones Deportivas. Clubes: asociaciones",
+   "clave": "RES / NOI"
+  },
+  {
+   "codigos": "93.19",
+   "actividad": "Federaciones y ligas; cotos de caza y pesca; promotores de eventos",
+   "legislacion": "Ley 39/2022; leyes autonómicas de caza y pesca",
+   "requisitos": "Federaciones: entidades sin ánimo de lucro. Cotos: autorización autonómica",
+   "clave": "NOI / GEN"
+  },
+  {
+   "codigos": "94.11 a 94.99",
+   "actividad": "Organizaciones empresariales, colegios profesionales, sindicatos, confesiones religiosas, partidos políticos, asociaciones",
+   "legislacion": "Ley 19/1977; Ley 2/1974; LO 11/1985; LO 7/1980; LO 6/2002; LO 1/2002",
+   "requisitos": "Formas jurídicas propias, sin ánimo de lucro",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "96.30",
+   "actividad": "Pompas fúnebres, crematorios, venta de sepulturas",
+   "legislacion": "RDL 7/1996, art. 22; Decreto 2263/1974 (policía sanitaria mortuoria) y normas autonómicas",
+   "requisitos": "Autorización municipal y requisitos sanitarios",
+   "clave": "GEN"
+  },
+  {
+   "codigos": "96.99",
+   "actividad": "Prestación o concertación de servicios sexuales",
+   "legislacion": "CP, art. 187.1 (proxenetismo lucrativo); CC, arts. 1271 y 1275",
+   "requisitos": "Objeto ilícito: no inscribible. Debe excluirse expresamente; la cláusula general de exclusión no la comprende",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "96.99",
+   "actividad": "Tatuaje y piercing; refugios y alojamiento de animales; actividades de sanadores",
+   "legislacion": "Normas sanitarias autonómicas; Ley 7/2023, de protección de los animales; Ley 44/2003 (sanadores)",
+   "requisitos": "Autorización sanitaria y de núcleo zoológico. Sanadores: sin actos sanitarios ni finalidad terapéutica (advertencia). Agencias matrimoniales y de contactos, contratación de acompañantes, astrología, genealogía, organización de bodas y aparcacoches: actividades libres",
+   "clave": "GEN (sanadores: advertencia)"
+  },
+  {
+   "codigos": "97.00, 98.10 y 98.20",
+   "actividad": "Hogares como empleadores o productores para uso propio",
+   "legislacion": "—",
+   "requisitos": "No es actividad empresarial",
+   "clave": "NOI"
+  },
+  {
+   "codigos": "99.00",
+   "actividad": "Organizaciones y organismos extraterritoriales",
+   "legislacion": "—",
+   "requisitos": "No es actividad empresarial",
+   "clave": "NOI"
+  }
+ ],
+ "clases": {
+  "01.16": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    0
+   ],
+   "nota": {
+    "titulo": "Cultivo de plantas para fibras textiles",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social comprende el cultivo de plantas para fibras textiles (CNAE 01.16). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el cultivo de cáñamo. El objeto no lo limita al cáñamo industrial ni excluye el aprovechamiento de flores y sumidades.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El cannabis está sometido a fiscalización, y su cultivo y producción requieren autorización administrativa previa (art. 8.1 Ley 17/1967; Convención Única de 1961, que en su art. 1 define el cannabis como las sumidades floridas o con fruto de la planta, excluidas las semillas y las hojas no unidas a ellas; Instrucción 2/2013 de la Fiscalía General del Estado; RDGRN 19-10-2015). Segundo.— Solo es de libre cultivo el cáñamo industrial de variedades del catálogo común, con contenido de THC no superior al 0,3 % (art. 4.4 Regl. (UE) 2021/2115). La expresión genérica comprende actividades sujetas a autorización no acreditada (art. 84.1 RRM). Debe delimitarse la actividad o excluirse expresamente la sujeta a la Ley 17/1967."
+    ]
+   }
+  },
+  "01.28": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "ACR",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    1
+   ],
+   "nota": {
+    "titulo": "Cultivo de especias, plantas aromáticas, medicinales y farmacéuticas",
+    "motivo": "Actividad reservada a entidades autorizadas (ACR).",
+    "claves": [
+     "ACR"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
+     "HECHOS. Único.— El objeto social comprende el cultivo de plantas medicinales y farmacéuticas (CNAE 01.28). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el cultivo de plantas para la elaboración de fármacos y narcóticos. No se acredita autorización alguna ni se excluyen esas actividades.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El cultivo de plantas fiscalizadas (cannabis, adormidera, coca) requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 8 y 9 Ley 17/1967). Segundo.— La referencia a «plantas medicinales» sin concretar es indeterminada, tanto por la variedad de plantas que puede comprender como por la propia indeterminación del concepto de «planta medicinal», y puede abarcar productos sujetos a legislación especial (art. 51 RDLeg 1/2015). Deben concretarse las plantas cuyo cultivo constituye el objeto. Tercero.— Al tratarse de actividad sujeta a autorización, esta debe acreditarse antes de la inscripción; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGRN 19-10-2015; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+    ]
+   }
+  },
+  "05.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "05.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "06.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2,
+    3
+   ]
+  },
+  "06.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2,
+    3
+   ]
+  },
+  "07.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "07.21": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    },
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2,
+    4
+   ],
+   "nota": {
+    "titulo": "Extracción de minerales de uranio y torio",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social comprende la extracción de minerales de uranio y torio, su concentración y la fabricación de concentrado de uranio (CNAE 07.21), sin exclusión alguna.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La investigación y explotación de minerales radiactivos y las instalaciones del ciclo del combustible nuclear están sujetas a la Ley 25/1964, de Energía Nuclear, y al RD 1836/1999, con informe preceptivo del Consejo de Seguridad Nuclear. Segundo.— Desde la entrada en vigor de la Ley 7/2021, no se admiten nuevas solicitudes de exploración, investigación o explotación de minerales radiactivos en territorio nacional (art. 10). Tercero.— Debe excluirse expresamente la actividad o acreditarse el título habilitante (art. 84.1 RRM)."
+    ]
+   }
+  },
+  "07.29": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "08.11": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "08.12": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "08.91": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "08.92": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "08.93": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "08.99": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    2
+   ]
+  },
+  "11.01": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    5
+   ]
+  },
+  "12.00": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    6
+   ]
+  },
+  "20.13": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    7
+   ],
+   "nota": {
+    "titulo": "Fabricación de otros productos básicos de química inorgánica",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 20.13. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el enriquecimiento de minerales de uranio y de torio. El objeto no excluye esta actividad.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El enriquecimiento de uranio es actividad de una instalación nuclear del ciclo del combustible. Requiere autorización del Ministerio competente, previo informe del Consejo de Seguridad Nuclear (Ley 25/1964; Ley 15/1980; RD 1836/1999). Segundo.— Debe excluirse expresamente esa actividad o acreditarse la autorización (art. 84.1 RRM)."
+    ]
+   }
+  },
+  "20.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    8
+   ]
+  },
+  "20.59": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    9
+   ]
+  },
+  "21.10": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "ACR",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    10
+   ],
+   "nota": {
+    "titulo": "Fabricación de productos farmacéuticos de base",
+    "motivo": "Actividad reservada a entidades autorizadas (ACR).",
+    "claves": [
+     "ACR"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
+     "HECHOS. Único.— El objeto social comprende la producción de sustancias farmacéuticas activas y el tratamiento de la sangre (CNAE 21.10). No se acredita autorización como laboratorio farmacéutico.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de principios activos y medicamentos requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 63 y ss. RDLeg 1/2015; RD 824/2010). Segundo.— El tratamiento de la sangre está sujeto al RD 1088/2005. Tercero.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+    ]
+   }
+  },
+  "21.20": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "ACR",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    10
+   ],
+   "nota": {
+    "titulo": "Fabricación de especialidades farmacéuticas",
+    "motivo": "Actividad reservada a entidades autorizadas (ACR).",
+    "claves": [
+     "ACR"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
+     "HECHOS. Único.— El objeto social comprende la fabricación de medicamentos de uso humano y veterinario, incluidos vacunas, preparados homeopáticos y terapias avanzadas (CNAE 21.20). No se acredita autorización como laboratorio farmacéutico.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de medicamentos requiere autorización previa de la AEMPS y un director técnico (arts. 63 y ss. RDLeg 1/2015; RD 824/2010; RD 666/2023 para los veterinarios). Segundo.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+    ]
+   }
+  },
+  "24.46": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    7
+   ],
+   "nota": {
+    "titulo": "Procesamiento de combustibles nucleares",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social comprende la fabricación de uranio metálico y sus compuestos, aleaciones y mezclas, y la fundición y refinado de uranio (CNAE 24.46), sin exclusión alguna.",
+     "FUNDAMENTOS DE DERECHO. Primero.— Son actividades de instalaciones nucleares del ciclo del combustible, sujetas a autorización administrativa e informe del Consejo de Seguridad Nuclear (Ley 25/1964; Ley 15/1980; RD 1836/1999). Segundo.— Debe excluirse expresamente la actividad o acreditarse la autorización (art. 84.1 RRM)."
+    ]
+   }
+  },
+  "25.30": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    11
+   ]
+  },
+  "30.13": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    11
+   ]
+  },
+  "30.32": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    11
+   ]
+  },
+  "30.40": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    11
+   ]
+  },
+  "32.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": "moneda de curso legal"
+    }
+   ],
+   "estudio": [
+    12
+   ],
+   "nota": {
+    "titulo": "Fabricación de monedas",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social comprende la fabricación de monedas (CNAE 32.11). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las de curso legal. No se excluye la moneda de curso legal.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La emisión de moneda metálica en euros corresponde a los Estados miembros, previa aprobación de su volumen por el Banco Central Europeo (art. 128.2 TFUE; Regl. (UE) 651/2012). En España la acuñación la realiza la Fábrica Nacional de Moneda y Timbre. Segundo.— Es actividad reservada al Estado que no puede integrar el objeto de una sociedad mercantil. Debe excluirse expresamente."
+    ]
+   }
+  },
+  "32.50": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    13
+   ]
+  },
+  "35.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": "nuclear"
+    },
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    14
+   ],
+   "nota": {
+    "titulo": "Producción de energía eléctrica a partir de fuentes no renovables",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social comprende la producción de energía eléctrica a partir de fuentes no renovables (CNAE 35.11), que incluye la de origen nuclear. Esta última no se excluye.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La explotación de centrales nucleares está sujeta a autorización del Ministerio competente, previo informe del Consejo de Seguridad Nuclear (Ley 25/1964; RD 1836/1999; art. 53 Ley 24/2013). Segundo.— Debe excluirse expresamente la producción de energía nuclear o acreditarse la autorización (art. 84.1 RRM)."
+    ]
+   }
+  },
+  "35.12": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    14
+   ]
+  },
+  "35.13": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    15
+   ],
+   "nota": {
+    "titulo": "Transporte de energía eléctrica",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende la explotación de los sistemas de transporte de energía eléctrica en alta tensión (CNAE 35.13).",
+     "FUNDAMENTOS DE DERECHO. Primero.— El transporte de energía eléctrica es actividad regulada. Red Eléctrica de España actúa como transportista único en régimen de exclusividad (art. 34.2 Ley 24/2013). Segundo.— Las sociedades que realizan actividades reguladas deben tener como objeto exclusivo esas actividades (art. 12 Ley 24/2013; RDGRN 25-7-2018). La actividad no puede integrar el objeto social de la sociedad."
+    ]
+   }
+  },
+  "35.14": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    16
+   ],
+   "nota": {
+    "titulo": "Distribución de energía eléctrica",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende la distribución de energía eléctrica (CNAE 35.14) junto con otras actividades.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La distribución es actividad regulada, sujeta a autorización (arts. 38-40 Ley 24/2013). Segundo.— Las sociedades que desarrollen actividades reguladas deben tener como objeto social exclusivo el desarrollo de esas actividades. No pueden realizar actividades de producción ni de comercialización (art. 12.1 Ley 24/2013). La exclusividad impide no solo esas actividades, sino cualesquiera otras (RDGRN 25-7-2018, sobre un objeto de «producción, venta, distribución y comercialización de energía solar»). La distribución es incompatible con un objeto social plural."
+    ]
+   }
+  },
+  "35.15": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    17
+   ]
+  },
+  "35.22": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    18
+   ],
+   "nota": {
+    "titulo": "Distribución por tubería de combustibles gaseosos",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende el transporte, la distribución y el suministro de combustibles gaseosos por tubería (CNAE 35.22) junto con otras actividades.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El transporte y la distribución de gas son actividades reguladas, sujetas a autorización (art. 73 Ley 34/1998). Segundo.— Las sociedades que las realizan deben tener como único objeto social esas actividades. No pueden comercializar ni producir (art. 63 Ley 34/1998). La actividad es incompatible con un objeto social plural."
+    ]
+   }
+  },
+  "35.23": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    19
+   ]
+  },
+  "35.40": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    19
+   ]
+  },
+  "36.00": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    20
+   ]
+  },
+  "38.11": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21
+   ]
+  },
+  "38.12": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": "residuos radiactivos"
+    },
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21,
+    22
+   ],
+   "nota": {
+    "titulo": "Recogida de residuos peligrosos",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 38.12. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la recogida de residuos nucleares y radiactivos. El objeto no excluye estos residuos.",
+     "FUNDAMENTOS DE DERECHO. Único.— La gestión de residuos radiactivos, incluido el combustible nuclear gastado, es un servicio público esencial de titularidad del Estado, encomendado a la Empresa Nacional de Residuos Radiactivos (art. 38 bis Ley 25/1964). Esta parte de la actividad no puede integrar el objeto de una sociedad mercantil y debe excluirse expresamente."
+    ]
+   }
+  },
+  "38.21": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21
+   ]
+  },
+  "38.22": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21
+   ]
+  },
+  "38.23": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21
+   ]
+  },
+  "38.31": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21
+   ]
+  },
+  "38.32": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21
+   ]
+  },
+  "38.33": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    21
+   ]
+  },
+  "41.01": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "41.02": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "42.11": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "42.12": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "42.13": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "42.21": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "42.22": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "42.91": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "42.99": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.11": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.12": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.13": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.21": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.22": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.23": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.24": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.31": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.32": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.33": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.34": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.35": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.41": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.42": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.50": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.60": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.91": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "43.99": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    23
+   ]
+  },
+  "46.35": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    6
+   ]
+  },
+  "46.46": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "ACR",
+     "parte": "medicamentos"
+    },
+    {
+     "clave": "GEN",
+     "parte": "productos sanitarios"
+    }
+   ],
+   "estudio": [
+    24
+   ],
+   "nota": {
+    "titulo": "Comercio al por mayor de productos farmacéuticos y médicos",
+    "motivo": "Actividad reservada a entidades autorizadas (ACR).",
+    "claves": [
+     "ACR"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
+     "HECHOS. Único.— El objeto social comprende el comercio al por mayor de productos farmacéuticos, médicos y ortopédicos y de medicamentos veterinarios (CNAE 46.46). No se acredita autorización como almacén mayorista ni se excluye la distribución de medicamentos.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La distribución al por mayor de medicamentos requiere autorización de la comunidad autónoma y un director técnico farmacéutico (art. 68.1 RDLeg 1/2015, que somete los almacenes mayoristas a autorización previa de la comunidad autónoma donde esté domiciliado el almacén; RD 782/2013). Los medicamentos veterinarios se rigen por el RD 666/2023. Segundo.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la distribución de medicamentos (art. 84.1 RRM; RDGSJFP 17-11-2021, dictada sobre el comercio al por mayor de productos farmacéuticos, que rechazó la aplicación de la doctrina de la RDGRN 3-6-2016 por existir norma estatal que exige la autorización)."
+    ]
+   }
+  },
+  "47.26": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": "salvo venta con recargo, Canarias y accesorios"
+    }
+   ],
+   "estudio": [
+    25
+   ],
+   "nota": {
+    "titulo": "Comercio al por menor de productos de tabaco",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende el comercio al por menor de tabaco en cualquier forma (CNAE 47.26). No se limita a los supuestos en que la ley permite que una sociedad mercantil venda labores de tabaco al por menor.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El comercio al por menor de labores de tabaco en España, salvo en las islas Canarias, se mantiene en régimen de monopolio del que es titular el Estado (art. 4.Uno Ley 13/1998). Lo ejercen los expendedores de tabaco y timbre, concesionarios del Estado que han de ser necesariamente personas físicas (art. 4.Tres Ley 13/1998; art. 26.1.a) RD 1199/1999). Segundo.— Una sociedad mercantil solo puede vender labores de tabaco al por menor en estos supuestos: a) mediante máquinas expendedoras situadas en el interior de establecimientos mercantiles de los que sea titular, con autorización de venta con recargo del Comisionado para el Mercado de Tabacos, que se concede a personas físicas y jurídicas (art. 4.Cinco Ley 13/1998; arts. 25 y 27.2 RD 1199/1999), y solo en los lugares que permite el art. 4.b) Ley 28/2005. Está prohibida la venta al por menor de productos del tabaco a distancia o por cualquier medio que no sea la venta directa personal o mediante máquinas (art. 3.6 Ley 28/2005; art. 4.Nueve Ley 13/1998); b) en las islas Canarias, excluidas del monopolio (art. 4.Uno Ley 13/1998). Es libre, además, el comercio al por menor de accesorios para fumadores y de cigarrillos electrónicos, que no son labores de tabaco. Tercero.— La expresión genérica comprende la titularidad y explotación de expendedurías, que la ley reserva a personas físicas concesionarias. La cláusula de exclusión general no basta, porque no se trata de un requisito que la sociedad pueda llegar a cumplir, sino de una actividad reservada. No procede inscribir esta actividad salvo que se limite a los supuestos del fundamento segundo."
+    ]
+   }
+  },
+  "47.30": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    26
+   ]
+  },
+  "47.73": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    27
+   ],
+   "nota": {
+    "titulo": "Comercio al por menor de productos farmacéuticos",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende el comercio al por menor de productos farmacéuticos, medicamentos veterinarios, productos homeopáticos y medicamentos sin prescripción (CNAE 47.73).",
+     "FUNDAMENTOS DE DERECHO. Primero.— La custodia, conservación y dispensación de medicamentos de uso humano corresponde exclusivamente a las oficinas de farmacia (art. 3.6 RDLeg 1/2015). Está prohibida la venta por correspondencia y por procedimientos telemáticos de medicamentos sujetos a prescripción (art. 3.5 RDLeg 1/2015). La venta a distancia de medicamentos sin receta solo pueden realizarla las oficinas de farmacia (RD 870/2013). Segundo.— La titularidad de la oficina de farmacia corresponde solo a farmacéuticos (Ley 16/1997). Una sociedad de responsabilidad limitada no puede ser titular de la oficina ni dispensar medicamentos. Tercero.— Debe excluirse expresamente la venta de medicamentos. Pueden mantenerse las plantas medicinales tradicionales vendidas sin indicación terapéutica (art. 51.3 RDLeg 1/2015)."
+    ]
+   }
+  },
+  "47.74": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": "optometría"
+    },
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    28
+   ],
+   "nota": {
+    "titulo": "Comercio al por menor de artículos médicos y ortopédicos",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende el comercio al por menor de gafas graduadas, lentillas y audífonos (CNAE 47.74). No se precisa en qué condición se ejercen las actividades de óptica-optometría.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La graduación y adaptación de ayudas ópticas es función de los ópticos-optometristas, profesión sanitaria titulada y colegiada (Ley 44/2003). Los establecimientos de óptica requieren autorización sanitaria (RD 1277/2003). Segundo.— Las actividades profesionales solo pueden incluirse en una sociedad no profesional si se declara que actúa como sociedad de medios, de comunicación de ganancias o de intermediación (arts. 1 y 5 Ley 2/2007; STS 18-7-2012). No basta una cláusula genérica de exclusión."
+    ]
+   }
+  },
+  "49.11": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    29
+   ]
+  },
+  "49.12": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    29
+   ]
+  },
+  "49.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    29
+   ]
+  },
+  "49.31": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    30
+   ]
+  },
+  "49.32": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    30
+   ]
+  },
+  "49.33": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    30
+   ]
+  },
+  "49.34": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    30
+   ]
+  },
+  "49.39": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    30
+   ]
+  },
+  "49.41": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    30
+   ]
+  },
+  "49.42": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    30
+   ]
+  },
+  "50.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    31
+   ]
+  },
+  "50.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    31
+   ]
+  },
+  "50.30": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    31
+   ]
+  },
+  "50.40": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    31
+   ]
+  },
+  "51.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    32
+   ]
+  },
+  "51.21": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    32
+   ]
+  },
+  "52.21": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": "infraestructura estatal"
+    },
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    33
+   ],
+   "observacion": "La gestión de las infraestructuras de titularidad estatal (ADIF, red de Aena) no la puede asumir la sociedad. Sin embargo, las infraestructuras privadas o concesionadas y los servicios auxiliares son admisibles con la autorización correspondiente, por lo que su inclusión no es defecto."
+  },
+  "52.23": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": "infraestructura estatal"
+    },
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    33
+   ],
+   "observacion": "La gestión de las infraestructuras de titularidad estatal (ADIF, red de Aena) no la puede asumir la sociedad. Sin embargo, las infraestructuras privadas o concesionadas y los servicios auxiliares son admisibles con la autorización correspondiente, por lo que su inclusión no es defecto."
+  },
+  "52.26": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    34
+   ]
+  },
+  "53.10": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    35
+   ],
+   "nota": {
+    "titulo": "Actividades postales sometidas a la obligación del servicio universal",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades postales prestadas con arreglo a la obligación de servicio universal (CNAE 53.10).",
+     "FUNDAMENTOS DE DERECHO. Único.— El servicio postal universal lo presta el operador designado por la ley, la Sociedad Estatal Correos y Telégrafos (art. 22 y disposición adicional primera Ley 43/2010). No puede integrar el objeto de otra sociedad. Su objeto puede comprender, en cambio, otras actividades postales y de mensajería (CNAE 53.20), con la inscripción administrativa que corresponda."
+    ]
+   }
+  },
+  "53.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    36
+   ]
+  },
+  "60.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    37
+   ]
+  },
+  "60.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    37
+   ]
+  },
+  "61.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    38
+   ]
+  },
+  "61.90": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    38
+   ]
+  },
+  "63.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    39
+   ]
+  },
+  "64.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    40
+   ],
+   "nota": {
+    "titulo": "Banca central",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de banca central (CNAE 64.11).",
+     "FUNDAMENTOS DE DERECHO. Único.— Las funciones de banca central corresponden al Banco de España, como parte del Sistema Europeo de Bancos Centrales (Ley 13/1994, de Autonomía del Banco de España; arts. 127 y 128 TFUE). Son funciones públicas que no pueden integrar el objeto de una sociedad mercantil."
+    ]
+   }
+  },
+  "64.19": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    41
+   ],
+   "nota": {
+    "titulo": "Otra intermediación monetaria",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 64.19 «Otra intermediación monetaria». Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la recepción de depósitos y la concesión de créditos por bancos, cajas de ahorros y cooperativas de crédito, y las actividades de envío de dinero.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La captación de fondos reembolsables del público está reservada a las entidades de crédito. Estas requieren forma de sociedad anónima, objeto exclusivo, capital mínimo y autorización previa a su inscripción en el Registro Mercantil (arts. 1 a 4 Ley 10/2014; RD 84/2015). El Registro Mercantil debe denegar la inscripción de las entidades cuyo objeto social resulte contrario a esta reserva (art. 3.5 Ley 10/2014). Segundo.— El envío de dinero es un servicio de pago reservado a entidades autorizadas (arts. 5 y 11 RDL 19/2018). Estas actividades no pueden integrar el objeto de una SRL. Deben suprimirse o excluirse expresamente."
+    ]
+   }
+  },
+  "64.22": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    42
+   ],
+   "nota": {
+    "titulo": "Actividades de sociedades instrumentales de financiación",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social comprende la obtención de fondos, a menudo en el mercado abierto, para remitirlos a la matriz o a otras entidades del grupo (CNAE 64.22). No se excluye la captación de fondos reembolsables del público.",
+     "FUNDAMENTOS DE DERECHO. Único.— Fuera de las entidades de crédito, está prohibida la captación de fondos reembolsables del público, salvo mediante emisión de valores conforme a la legislación del mercado de valores (art. 3 Ley 10/2014; Ley 6/2023). La expresión genérica comprende esta actividad reservada. Debe excluirse expresamente o limitarse la financiación al ámbito del grupo."
+    ]
+   }
+  },
+  "64.31": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    43
+   ],
+   "nota": {
+    "titulo": "Actividades de fondos de inversión monetarios y no monetarios",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende las actividades de instituciones de inversión colectiva (CNAE 64.31).",
+     "FUNDAMENTOS DE DERECHO. Primero.— Las actividades de inversión colectiva están reservadas a las instituciones reguladas por la Ley 35/2003. Las sociedades de inversión deben revestir la forma de sociedad anónima, con objeto exclusivo, capital mínimo y autorización previa de la CNMV (arts. 1, 9, 10, 11 y 14 Ley 35/2003; RD 1082/2012). Segundo.— Los fondos de inversión son patrimonios sin personalidad jurídica. Estas actividades no pueden integrar el objeto de una SRL y deben suprimirse o excluirse expresamente. Tercero.— No constituye inversión colectiva la mera compraventa de valores por cuenta propia, sin captación de fondos del público (RDGRN 29-1-2014)."
+    ]
+   }
+  },
+  "64.32": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    44
+   ],
+   "nota": {
+    "titulo": "Actividades de cuentas fiduciarias, patrimoniales y de agencia",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 64.32. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la mancomunidad de valores y patrimonios en nombre de accionistas o beneficiarios y las sociedades de capital-riesgo. No se excluyen las actividades de la Ley 22/2014 ni de la Ley 35/2003.",
+     "FUNDAMENTOS DE DERECHO. Primero.— Las entidades de capital-riesgo están sujetas a autorización previa de la CNMV. Las sociedades de capital-riesgo deben revestir la forma de sociedad anónima (art. 26 Ley 22/2014). Segundo.— La agrupación de patrimonios de terceros para su inversión conjunta puede constituir inversión colectiva reservada (Ley 35/2003). Tercero.— Es admisible la tenencia y administración del patrimonio propio (RDGRN 29-1-2014 y 21-1-2016; RDGSJFP 10-11-2021) y la administración del patrimonio de los socios (RDGRN 19-3-2013). La reserva alcanza a la captación de patrimonios del público para su inversión conjunta. Deben excluirse expresamente las actividades reguladas por la Ley 22/2014 y la Ley 35/2003."
+    ]
+   }
+  },
+  "64.91": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    45
+   ]
+  },
+  "64.92": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "ACR",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    46
+   ],
+   "nota": {
+    "titulo": "Otras actividades crediticias",
+    "motivo": "Actividad reservada a entidades autorizadas (ACR).",
+    "claves": [
+     "ACR"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 64.92 «Otras actividades crediticias». Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el crédito al consumo, los préstamos para la compra de vivienda, la titulización de préstamos, el factoring y las casas de empeño. No se acredita inscripción en registro alguno.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La concesión de préstamos inmobiliarios a consumidores exige la inscripción previa del prestamista en el registro del Banco de España o de la comunidad autónoma (arts. 26 a 28 y 42 Ley 5/2019; arts. 1 y 3 Ley 2/2009). El Registro Mercantil debe denegar la inscripción de las entidades cuya actividad u objeto social resulten contrarios a esta reserva (art. 42.2 Ley 5/2019). En las actividades de la Ley 2/2009, la inscripción en el registro autonómico se exige «con carácter previo al inicio del ejercicio de su actividad» (art. 3.1). Segundo.— La titulización se realiza mediante fondos gestionados por sociedades gestoras autorizadas por la CNMV (Tít. III Ley 5/2015). Tercero.— La inscripción debe acreditarse antes de inscribir la sociedad; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGSJFP 18-3-2021, 17-11-2021 y 16-12-2021). En otro caso, deben excluirse expresamente."
+    ]
+   }
+  },
+  "64.99": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    },
+    {
+     "clave": "ACR",
+     "parte": "divisas, criptoactivos con pasivo"
+    }
+   ],
+   "estudio": [
+    47
+   ],
+   "nota": {
+    "titulo": "Otros servicios financieros, excepto seguros y fondos de pensiones, n.c.o.p.",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en los servicios de inversión, la contrapartida central, el capital-riesgo, la titulización, los viatical settlements y el factoring reservado; actividad reservada a entidades autorizadas (ACR), en los criptoactivos con pasivo, el cambio de moneda virtual y el cambio de divisas.",
+    "claves": [
+     "ACR",
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en los servicios de inversión, la contrapartida central, el capital-riesgo, la titulización, los viatical settlements y el factoring reservado; actividad reservada a entidades autorizadas (ACR), en los criptoactivos con pasivo, el cambio de moneda virtual y el cambio de divisas.",
+     "HECHOS. Único.— El objeto social se expresa exclusivamente por remisión al CNAE 64.99, sin especificar actividad concreta ni excluir las reservadas.",
+     "FUNDAMENTOS DE DERECHO. No son objeto de inscripción las actividades señaladas como \"CNAE 64.99 Otros servicios financieros, excepto seguros y fondos de pensiones, n.c.o.p.\", dentro del objeto social, sin especificarse actividad concreta alguna, de conformidad con lo siguiente:",
+     "Único. Inclusión de actividades reservadas y sujetas a legislación especial (art. 84.1 RRM). La categoría CNAE 6499 comprende según el Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, entre otras, actividades reservadas por Ley a entidades específicas o sometidas a autorización/inscripción previa, que no pueden integrar el objeto de una sociedad de responsabilidad limitada ordinaria sin su exclusión expresa o, en su caso, sin acreditación previa del requisito habilitante (art. 84.1 RRM; RDGSJFP 18 de marzo de 2021, que citó la legislación del mercado de valores, la Ley 10/2014, la Ley 5/2015, el RD 309/2020, el RDL 19/2018 y el art. 42 Ley 5/2019). Concurriendo tales actividades dentro del código sin delimitación ni salvaguarda, procede denegar la inscripción.",
+     "ACTIVIDADES QUE, COMPRENDIDAS EN EL CNAE 64.99, DEBEN EXCLUIRSE DEL OBJETO SOCIAL",
+     "Primera. Los servicios y actividades de inversión reservados a las empresas de servicios de inversión: negociación por cuenta propia en mercados financieros, contratación de swaps, emisión y negociación de opciones y demás derivados, y comercio por cuenta propia de contratos sobre productos primarios que constituyan instrumentos financieros (arts. 125 y ss. de la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión, que deroga el RDLeg 4/2015; RDGSJFP 5 de febrero de 2020). No basta la cláusula genérica de exclusión: se exige la exclusión expresa de los servicios y actividades de inversión reservados por la Ley 6/2023.",
+     "Segunda.  La actividad de agentes de valores y derivados, reservada a empresas de servicios de inversión con autorización de la CNMV (arts. 125 y ss. Ley 6/2023; RD 813/2023).",
+     "Tercera. La actuación como contraparte para la compensación y liquidación de operaciones, propia de las entidades de contrapartida central y sujeta a autorización (LMV y Reglamento (UE) 648/2012, EMIR).",
+     "Cuarta.  Las operaciones de titulización de activos mediante emisión de instrumentos financieros, canalizadas a través de fondos de titulización gestionados por sociedades gestoras autorizadas por la CNMV (arts. 27 y 29 Ley 5/2015).",
+     "Quinta. Las actividades de inversión propias de las entidades de capital-riesgo, reservadas y de objeto exclusivo, con autorización de la CNMV (art. 41 y concordantes de la Ley 22/2014).",
+     "Sexta.  La emisión de criptoactivos con pasivo correspondiente (fichas referenciadas a activos o de dinero electrónico), sujeta al Reglamento (UE) 2023/1114 (MiCA) y, en su caso, a la Ley 21/2011 de dinero electrónico; requiere autorización que debe acreditarse (art. 84.1 RRM).",
+     "Séptima.  El cambio de moneda virtual por moneda fiduciaria (y viceversa) y la custodia de monederos electrónicos, en ambos casos por cuenta de terceros, sujetos a inscripción previa en el registro de proveedores del Banco de España (disp. adic. 2ª y art. 1, apdos. 6 y 7, de la Ley 10/2010), inscripción que debe acreditarse con carácter previo (RDGSJFP 16 de diciembre de 2021; sobre la acreditación previa, RDGSJFP 17 de noviembre de 2021). No lo están la generación de criptoactivos ni su compraventa por cuenta propia (RDGSJFP 16 de diciembre de 2021).",
+     "Octava.  La actividad de cambio de moneda extranjera ofrecida al público en establecimientos abiertos (compra y venta de billetes extranjeros y cheques de viajero), sujeta a autorización previa del Banco de España, que debe acreditarse (arts. 1, 3.3 y 5 del RD 2660/1998; art. 84.1 RRM; sobre la acreditación previa, RDGSJFP 17 de noviembre de 2021). No lo está la compraventa de divisas por cuenta propia como inversión del patrimonio social, que no es actividad regulada (RDGSJFP 16 de diciembre de 2021).",
+     "Novena.  Las actividades de las sociedades especializadas en convenios de liquidación por adelantado (viatical settlements), en cuanto puedan comprender actividad aseguradora reservada y de objeto exclusivo (art. 31 Ley 20/2015).",
+     "Décima.  La negociación de cuentas a cobrar (factoring) y las actividades de sociedades instrumentales de financiación, en cuanto puedan comprender actividades reservadas a establecimientos financieros de crédito (Ley 5/2015; RD 309/2020), debiendo, en su caso, precisarse y excluirse las reservadas.",
+     "Quedarían a salvo, como admisibles, la adquisición, tenencia y administración de valores y la inversión del patrimonio propio (gestión de patrimonio propio, RDGRN 29 de enero de 2014 y 21 de enero de 2016; RDGSJFP 10 de noviembre de 2021), así como la compraventa de criptoactivos por cuenta propia (RDGSJFP 16 de diciembre de 2021), siempre que se delimiten expresamente y se excluyan las actividades reservadas antes indicadas."
+    ]
+   }
+  },
+  "65.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    48
+   ],
+   "nota": {
+    "titulo": "Seguros de vida",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende la suscripción de contratos de seguro de vida (CNAE 65.11).",
+     "FUNDAMENTOS DE DERECHO. Primero.— La actividad aseguradora está reservada a las entidades autorizadas por la Dirección General de Seguros y Fondos de Pensiones (arts. 5 y 20 Ley 20/2015). Segundo.— Solo pueden ejercerla las sociedades anónimas, mutuas, cooperativas, mutualidades de previsión social y sociedades anónimas europeas, con objeto exclusivo (arts. 27 y 31 Ley 20/2015). Las entidades que operen en el ramo de vida no pueden operar en los demás ramos, salvo accidentes y enfermedad (art. 31.2). La sociedad de responsabilidad limitada no es forma admitida. La actividad debe suprimirse."
+    ]
+   }
+  },
+  "65.12": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    48
+   ],
+   "nota": {
+    "titulo": "Seguros distintos de los seguros de vida",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende la suscripción de contratos de seguro distintos del de vida (CNAE 65.12).",
+     "FUNDAMENTOS DE DERECHO. Único.— Concurren los mismos fundamentos que en el CNAE 65.11: actividad reservada a entidades aseguradoras autorizadas, de forma tasada y objeto exclusivo (arts. 5, 20, 27 y 31 Ley 20/2015). La SRL no es forma admitida. La actividad debe suprimirse."
+    ]
+   }
+  },
+  "65.20": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    48
+   ],
+   "nota": {
+    "titulo": "Reaseguros",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende la aceptación de riesgos cedidos por otras aseguradoras (CNAE 65.20).",
+     "FUNDAMENTOS DE DERECHO. Único.— La actividad reaseguradora está reservada a entidades autorizadas, que solo pueden adoptar las formas del art. 27 Ley 20/2015 y con objeto exclusivo (art. 31.4). La SRL no es forma admitida. La actividad debe suprimirse."
+    ]
+   }
+  },
+  "65.30": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    49
+   ],
+   "nota": {
+    "titulo": "Fondos de pensiones",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende las actividades de fondos de pensiones (CNAE 65.30).",
+     "FUNDAMENTOS DE DERECHO. Único.— Los fondos de pensiones son patrimonios sin personalidad jurídica (art. 11 RDLeg 1/2002). Sus entidades gestoras deben ser sociedades anónimas de objeto exclusivo, autorizadas por la DGSFP (art. 20 RDLeg 1/2002). La actividad no puede integrar el objeto de una SRL y debe suprimirse."
+    ]
+   }
+  },
+  "66.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    },
+    {
+     "clave": "NOI",
+     "parte": "supervisión"
+    }
+   ],
+   "estudio": [
+    50
+   ],
+   "nota": {
+    "titulo": "Administración de mercados financieros",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en la administración de mercados; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la supervisión financiera.",
+    "claves": [
+     "NOI",
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en la administración de mercados; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la supervisión financiera.",
+     "HECHOS. Único.— El objeto social comprende la administración y supervisión de mercados de valores, productos primarios, opciones y criptoactivos, y las actividades de autoridades de supervisión financiera (CNAE 66.11).",
+     "FUNDAMENTOS DE DERECHO. Primero.— La administración de mercados regulados, sistemas multilaterales y organizados de contratación requiere autorización de la CNMV y está sujeta a requisitos de forma y objeto exclusivo (Ley 6/2023). La explotación de plataformas de negociación de criptoactivos requiere autorización como proveedor de servicios (art. 76 Regl. (UE) 2023/1114). Segundo.— La supervisión financiera es función pública. Estas actividades no pueden integrar el objeto de una SRL ordinaria."
+    ]
+   }
+  },
+  "66.13": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "ACR",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    51
+   ],
+   "nota": {
+    "titulo": "Actividades de financiación participativa",
+    "motivo": "Actividad reservada a entidades autorizadas (ACR).",
+    "claves": [
+     "ACR"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
+     "HECHOS. Único.— El objeto social comprende la financiación colectiva en forma de capital o de deuda (CNAE 66.13). No se acredita autorización.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La prestación de servicios de financiación participativa requiere autorización previa de la CNMV (Regl. (UE) 2020/1503; art. 47 Ley 5/2015, modificada por la Ley 18/2022). Segundo.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM)."
+    ]
+   }
+  },
+  "66.14": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    },
+    {
+     "clave": "ACR",
+     "parte": "cambio de moneda"
+    }
+   ],
+   "estudio": [
+    52
+   ],
+   "nota": {
+    "titulo": "Otras actividades de intermediación en operaciones con valores y otros activos",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en la intermediación en valores; actividad reservada a entidades autorizadas (ACR), en el cambio de moneda.",
+    "claves": [
+     "ACR",
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en la intermediación en valores; actividad reservada a entidades autorizadas (ACR), en el cambio de moneda.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 66.14. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las operaciones en mercados financieros por cuenta de terceros, la intermediación de valores y de participaciones en fondos, la negociación de divisas por cuenta de terceros y el cambio de moneda remunerado. No se excluyen las actividades reservadas.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La recepción, transmisión y ejecución de órdenes por cuenta de terceros son servicios de inversión reservados a las empresas de servicios de inversión y a las entidades de crédito (arts. 125 y ss. Ley 6/2023; RD 813/2023). Deben excluirse expresamente; la cláusula genérica no basta (RDGSJFP 5-2-2020). Segundo.— El cambio de moneda requiere autorización o inscripción en el Banco de España, que debe acreditarse antes de la inscripción (RD 2660/1998; art. 84.1 RRM; RDGSJFP 17-11-2021)."
+    ]
+   }
+  },
+  "66.19": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    },
+    {
+     "clave": "ACR",
+     "parte": "pagos, intermediación de crédito, custodia de criptoactivos"
+    }
+   ],
+   "estudio": [
+    53
+   ],
+   "nota": {
+    "titulo": "Otras actividades auxiliares a los servicios financieros, excepto seguros y fondos de pensiones",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en el asesoramiento en materia de inversión y la custodia de valores; actividad reservada a entidades autorizadas (ACR), en los servicios de pago, la intermediación de crédito y la custodia de criptoactivos.",
+    "claves": [
+     "ACR",
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en el asesoramiento en materia de inversión y la custodia de valores; actividad reservada a entidades autorizadas (ACR), en los servicios de pago, la intermediación de crédito y la custodia de criptoactivos.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 66.19. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la provisión de pagos, el asesoramiento en materia de inversión, el asesoramiento e intermediación de hipotecas y préstamos, los monederos digitales, la custodia de valores y la tokenización de activos. No se excluyen las actividades reservadas ni se acredita autorización.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento en materia de inversión y la custodia de valores están reservados a las empresas de servicios de inversión (arts. 125 y ss. Ley 6/2023; RDGRN 27-2-2019; RDGSJFP 25-5-2021). Deben excluirse expresamente. Segundo.— Requieren autorización o inscripción previa, que debe acreditarse antes de la inscripción (art. 84.1 RRM; RDGSJFP 17-11-2021 y 16-12-2021): los servicios de pago (art. 11 RDL 19/2018); la intermediación de crédito (Ley 5/2019; Ley 2/2009); la custodia de criptoactivos y monederos (Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). En otro caso, deben excluirse expresamente."
+    ]
+   }
+  },
+  "66.21": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    54
+   ]
+  },
+  "66.22": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    55
+   ]
+  },
+  "66.29": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": "supervisión"
+    },
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    56
+   ],
+   "nota": {
+    "titulo": "Actividades auxiliares a seguros y fondos de pensiones n.c.o.p.",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 66.29. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la administración de mercados financieros de seguros y fondos de pensiones y la supervisión financiera de seguros.",
+     "FUNDAMENTOS DE DERECHO. Único.— La supervisión de seguros y fondos de pensiones es función pública atribuida a la DGSFP (Ley 20/2015). No puede integrar el objeto de una sociedad mercantil y debe excluirse."
+    ]
+   }
+  },
+  "66.30": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": "SGEIC: SRL de objeto propio"
+    }
+   ],
+   "estudio": [
+    57
+   ],
+   "nota": {
+    "titulo": "Actividades de gestión de fondos",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende la gestión de fondos de inversión, de otras instituciones de inversión colectiva y de fondos de pensiones, y la gestión de activos por cuenta de terceros (CNAE 66.30), junto con otras actividades.",
+     "FUNDAMENTOS DE DERECHO. Primero.— Las sociedades gestoras de instituciones de inversión colectiva deben ser sociedades anónimas de objeto exclusivo, autorizadas por la CNMV (arts. 40 a 43 Ley 35/2003). Las gestoras de fondos de pensiones deben ser sociedades anónimas de objeto exclusivo, autorizadas por la DGSFP (art. 20 RDLeg 1/2002). Segundo.— La gestión discrecional de carteras por cuenta de terceros es servicio de inversión reservado (Ley 6/2023). Tercero.— Las gestoras de entidades de capital-riesgo pueden ser SRL, pero su objeto es la gestión de esas entidades y requieren autorización previa de la CNMV (arts. 41 y 45 Ley 22/2014). Estas actividades deben suprimirse o excluirse expresamente."
+    ]
+   }
+  },
+  "68.31": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    58
+   ]
+  },
+  "68.32": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    59
+   ],
+   "nota": {
+    "titulo": "Otras actividades inmobiliarias por cuenta de terceros",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 68.32. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, los servicios de tasación de la propiedad inmobiliaria. No se excluyen las tasaciones con efectos legales.",
+     "FUNDAMENTOS DE DERECHO. Único.— Las tasaciones con efectos en el mercado hipotecario, entidades aseguradoras, instituciones de inversión colectiva y fondos de pensiones solo pueden realizarlas sociedades de tasación homologadas. Estas deben ser sociedades anónimas de fundación simultánea, con objeto limitado a la valoración, capital mínimo desembolsado de 300.506,05 euros y consejo de administración de al menos tres miembros (arts. 2 y 3 RD 775/1997). Deben excluirse expresamente esas tasaciones."
+    ]
+   }
+  },
+  "69.10": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    },
+    {
+     "clave": "NOI",
+     "parte": "notaría, arbitraje institucional"
+    }
+   ],
+   "estudio": [
+    60,
+    61
+   ],
+   "nota": {
+    "titulo": "Actividades jurídicas",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO), en el asesoramiento y la representación jurídica; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la fe pública y la administración de arbitrajes.",
+    "claves": [
+     "NOI",
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO), en el asesoramiento y la representación jurídica; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la fe pública y la administración de arbitrajes.",
+     "HECHOS. Único.— El objeto social comprende el asesoramiento y la representación jurídica, la preparación de documentos jurídicos y las actividades de fedatarios públicos y árbitros (CNAE 69.10). No se declara que la sociedad actúe como sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento jurídico y la defensa y representación en juicio son actividades profesionales con titulación universitaria y colegiación obligatoria. Solo pueden incluirse si la sociedad se constituye como sociedad profesional, o si se declara expresamente que actúa como sociedad de medios, de comunicación de ganancias o de intermediación (arts. 1, 5, 8.4 y 11 Ley 2/2007; RDGRN 16-3-2013, 9-10-2013, 18-8-2014, 9-1-2018 y 9-10-2018, esta última sobre las «actividades jurídicas» descritas por su código CNAE). No basta la cláusula genérica de exclusión (STS 18-7-2012). Segundo.— La fe pública es función pública (Ley del Notariado), que no puede ejercerse en forma societaria (RDGRN 18-9-2019 y 27-11-2019). La administración de arbitrajes solo puede encomendarse a corporaciones y entidades públicas y a entidades sin ánimo de lucro (art. 14 Ley 60/2003). Estas actividades no pueden integrar el objeto de una sociedad mercantil. Tercero.— La mediación no es actividad profesional, porque no requiere título universitario oficial ni colegiación (RDGSJFP 14-6-2021). Su inclusión no da lugar a defecto."
+    ]
+   }
+  },
+  "69.20": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    62
+   ],
+   "nota": {
+    "titulo": "Actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende la auditoría de estados financieros y el asesoramiento contable y fiscal con representación ante la Administración (CNAE 69.20). No se declara que la sociedad actúe como sociedad de medios, de comunicación de ganancias o de intermediación ni se acreditan los requisitos de la legislación de auditoría.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento fiscal y contable tiene carácter profesional y requiere la declaración expresa de intermediación; no basta la cláusula genérica (arts. 1 y 5 Ley 2/2007; STS 18-7-2012; RDGRN 16-12-2016, 14-6-2017, 19-6-2018 y 9-10-2018, esta última sobre las «actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal» descritas por su código CNAE). Segundo.— La auditoría de cuentas solo pueden ejercerla las sociedades inscritas en el Registro Oficial de Auditores de Cuentas. La mayoría de los derechos de voto y del órgano de administración debe corresponder a auditores o sociedades de auditoría (arts. 8 a 11 Ley 22/2015). Las sociedades de auditoría pueden ser sociedades profesionales si cumplen la Ley 2/2007 en lo compatible con la legislación de auditoría (RDGRN 11-9-2017). Debe acreditarse el cumplimiento de estos requisitos o excluirse la auditoría."
+    ]
+   }
+  },
+  "70.20": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": "jurídico, fiscal, laboral"
+    },
+    {
+     "clave": "EXP",
+     "parte": "financiero"
+    }
+   ],
+   "estudio": [
+    63
+   ],
+   "nota": {
+    "titulo": "Otras actividades de consultoría de gestión empresarial",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en el asesoramiento financiero; actividad profesional de la Ley 2/2007 (PRO), en el asesoramiento jurídico, fiscal o laboral.",
+    "claves": [
+     "PRO",
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en el asesoramiento financiero; actividad profesional de la Ley 2/2007 (PRO), en el asesoramiento jurídico, fiscal o laboral.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 70.20. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el asesoramiento en «otras cuestiones financieras» y en estrategias de indemnización y jubilación. No se excluyen los servicios de inversión ni se declara la condición de intermediación respecto del asesoramiento profesional.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento financiero puede constituir asesoramiento en materia de inversión, servicio reservado (arts. 125 y ss. Ley 6/2023). La consultoría financiera equivale al asesoramiento en materia de inversión, y para incluirla en el objeto se requiere una exclusión específica de las actividades reguladas por la legislación del mercado de valores (RDGRN 27-2-2019; RDGSJFP 25-5-2021). Debe excluirse expresamente. No obsta la RDGSJFP 10-11-2021, que admitió la «consultoría y servicios relacionados con el desarrollo empresarial, la estrategia comercial y las finanzas» con una cláusula genérica de exclusión, porque allí las finanzas aparecían como un aspecto más de la consultoría empresarial y los estatutos excluían las actividades sujetas a requisitos que la sociedad no reunía. En la remisión al CNAE 70.20 el asesoramiento financiero figura como actividad propia de la clase («otras cuestiones financieras», «estrategias de indemnización y jubilación»), sin delimitación alguna. Segundo.— La consultoría de gestión empresarial no es, por sí, actividad profesional (RDGSJFP 18-3-2021). Si la consultoría comprende asesoramiento jurídico, fiscal, laboral o contable, debe declararse la actuación como sociedad de medios, de comunicación de ganancias o de intermediación (Ley 2/2007; STS 18-7-2012; RDGRN 16-12-2016, 14-6-2017 y 19-6-2018)."
+    ]
+   }
+  },
+  "71.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    64
+   ],
+   "nota": {
+    "titulo": "Servicios técnicos de arquitectura",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende la proyección de edificios, la ordenación urbana y la planificación paisajística (CNAE 71.11). No se declara que la sociedad actúe como sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La redacción de proyectos de arquitectura y urbanismo es actividad profesional reservada a arquitectos colegiados (arts. 10 a 13 Ley 38/1999). Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007; RDGRN 9-1-2018, 18-7-2018 y 9-10-2018). No son actividades profesionales la formación, la consultoría y el asesoramiento en el campo de la construcción y la arquitectura (RDGSJFP 10-3-2021)."
+    ]
+   }
+  },
+  "71.12": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    65
+   ],
+   "nota": {
+    "titulo": "Servicios técnicos de ingeniería y otras actividades relacionadas con el asesoramiento técnico",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende la elaboración y supervisión de proyectos de ingeniería eléctrica, de minas, química, mecánica, industrial y civil, y las actividades de topografía (CNAE 71.12). No se declara que la sociedad actúe como sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La redacción de proyectos de ingeniería corresponde a ingenieros e ingenieros técnicos con colegiación obligatoria (Ley 12/1986; Ley 38/1999). Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007; RDGRN 9-1-2018, 18-7-2018 y 9-10-2018; sobre la ingeniería de telecomunicaciones, RDGRN 21-12-2017). El defecto se limita a la redacción y firma de proyectos: no son actividades profesionales la formación, la consultoría y el asesoramiento en el campo de la ingeniería (RDGSJFP 10-3-2021)."
+    ]
+   }
+  },
+  "71.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    66
+   ]
+  },
+  "74.30": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    67
+   ]
+  },
+  "74.91": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": "gestión colectiva"
+    },
+    {
+     "clave": "GEN",
+     "parte": "API"
+    }
+   ],
+   "estudio": [
+    68
+   ],
+   "nota": {
+    "titulo": "Actividades de los agentes de patentes y de los servicios de marketing",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 74.91. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las actividades de las entidades de gestión colectiva de derechos de propiedad intelectual.",
+     "FUNDAMENTOS DE DERECHO. Único.— La gestión colectiva de derechos de propiedad intelectual está reservada a las entidades de gestión, que deben carecer de ánimo de lucro, tener por objeto social esa gestión en los términos de la ley y obtener autorización del Ministerio de Cultura (arts. 147 y ss. RDLeg 1/1996). No es la ausencia de ánimo de lucro, por sí sola, lo que impide incluir la actividad, pues la Dirección General admite sociedades de capital sin finalidad lucrativa en sentido subjetivo (RR 20-1-2015, 11-4-2016 y 17-12-2020). Lo impide que se trate de una actividad reservada por la ley a entidades autorizadas, con un régimen y un objeto propios. Debe excluirse."
+    ]
+   }
+  },
+  "74.99": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": "certificación de obras, proyectos agronómicos"
+    },
+    {
+     "clave": "GEN",
+     "parte": "resto de la clase, incluida la intermediación en compraventa de empresas sin servicios de inversión"
+    }
+   ],
+   "estudio": [
+    69
+   ],
+   "nota": {
+    "titulo": "Todas las demás actividades profesionales, científicas y técnicas n.c.o.p.",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO), en la certificación de obras y los proyectos agronómicos. El resto de la clase no da lugar a defecto.",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO), en la certificación de obras y los proyectos agronómicos. El resto de la clase no da lugar a defecto.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 74.99. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, entre otras, la certificación de obras y el asesoramiento agronómico.",
+     "FUNDAMENTOS DE DERECHO. Único.— La certificación de obras y los proyectos agronómicos son actividades profesionales que requieren declaración de intermediación (Ley 2/2007).",
+     "OBSERVACIÓN. La clase comprende también la intermediación en compraventa de empresas, que no da lugar a defecto siempre que no comprenda servicios de inversión. El asesoramiento a empresas sobre estructura del capital, estrategia industrial y cuestiones afines, y los servicios en relación con fusiones y adquisiciones de empresas, son servicio auxiliar de inversión (art. 126.c) Ley 6/2023). La recepción y transmisión de órdenes o la colocación de instrumentos financieros son servicios de inversión reservados (arts. 125 y 129 Ley 6/2023)."
+    ]
+   }
+  },
+  "75.00": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    70
+   ],
+   "nota": {
+    "titulo": "Actividades veterinarias",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende el control y los cuidados veterinarios de animales de granja y de compañía (CNAE 75.00). No se declara que la sociedad actúe como sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La veterinaria es profesión titulada con colegiación obligatoria. Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007; STS 18-7-2012)."
+    ]
+   }
+  },
+  "78.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    71
+   ]
+  },
+  "78.20": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    72
+   ],
+   "nota": {
+    "titulo": "Actividades de las empresas de trabajo temporal y otra provisión de recursos humanos",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende la puesta a disposición de trabajadores a empresas usuarias (CNAE 78.20) junto con otras actividades. No se acredita autorización administrativa.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La empresa de trabajo temporal debe obtener autorización administrativa previa, prestar garantía financiera y dedicarse exclusivamente a esa actividad. Solo puede actuar además como agencia de colocación y realizar formación y consultoría de recursos humanos (arts. 2 y 3 Ley 14/1994). Segundo.— Fuera de una empresa de trabajo temporal autorizada, la cesión de trabajadores está prohibida (art. 43 ET). La actividad es incompatible con un objeto social plural."
+    ]
+   }
+  },
+  "79.11": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    73
+   ]
+  },
+  "79.12": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    73
+   ]
+  },
+  "80.01": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    74
+   ],
+   "nota": {
+    "titulo": "Servicios de investigación y seguridad privados",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+    "claves": [
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES).",
+     "HECHOS. Único.— El objeto social comprende los servicios de vigilancia, protección, transporte de fondos e investigación privada (CNAE 80.01) junto con otras actividades.",
+     "FUNDAMENTOS DE DERECHO. Primero.— Los servicios de seguridad privada solo pueden prestarlos empresas autorizadas e inscritas en el registro correspondiente, con objeto exclusivo (arts. 5, 18 y 19 Ley 5/2014; RD 2364/1994). Segundo.— La investigación privada está reservada a los despachos de detectives privados (arts. 5.1.h) y 24 Ley 5/2014; RDGRN 14-6-2016). Estas actividades son incompatibles con un objeto social plural."
+    ]
+   }
+  },
+  "80.09": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": "conexión a CRA"
+    },
+    {
+     "clave": "RES",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    75
+   ],
+   "nota": {
+    "titulo": "Servicios de seguridad n.c.o.p.",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en las centrales receptoras de alarmas y la videovigilancia; actividad reservada a entidades autorizadas (EXP), en la instalación vinculada a ellas.",
+    "claves": [
+     "RES",
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en las centrales receptoras de alarmas y la videovigilancia; actividad reservada a entidades autorizadas (EXP), en la instalación vinculada a ellas.",
+     "HECHOS. Único.— El objeto social comprende la explotación de centrales receptoras de alarmas, la videovigilancia a distancia y la instalación de sistemas de seguridad vinculada a ellas (CNAE 80.09). No se excluye la conexión a centrales receptoras de alarmas.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La explotación de centrales receptoras de alarmas y la instalación de sistemas conectados a ellas son actividades de seguridad privada reservadas (art. 5.1 Ley 5/2014). Segundo.— La instalación y el mantenimiento de sistemas de seguridad solo son admisibles si se excluye expresamente su conexión a centrales receptoras de alarmas y a centros de control o videovigilancia (art. 5.1 Ley 5/2014; sobre el objeto exclusivo de las empresas de seguridad privada y las actividades compatibles del art. 6 Ley 5/2014, RDGRN 14-6-2016)."
+    ]
+   }
+  },
+  "81.23": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    76
+   ]
+  },
+  "82.40": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    77
+   ],
+   "nota": {
+    "titulo": "Actividades de intermediación para servicios de apoyo a las empresas",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 82.40. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, los servicios de intermediación para juegos de loterías.",
+     "FUNDAMENTOS DE DERECHO. Único.— Las loterías de ámbito estatal están reservadas a SELAE y a la ONCE (art. 4 Ley 13/2011). Su comercialización solo puede hacerse a través de la red de los operadores designados. Debe excluirse expresamente la intermediación en loterías."
+    ]
+   }
+  },
+  "82.91": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    78
+   ]
+  },
+  "82.99": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "ACR",
+     "parte": "criptoactivos"
+    },
+    {
+     "clave": "GEN",
+     "parte": "domiciliación, vales"
+    }
+   ],
+   "estudio": [
+    79
+   ],
+   "nota": {
+    "titulo": "Otras actividades de apoyo a las empresas n.c.o.p.",
+    "motivo": "Actividad reservada a entidades autorizadas (ACR).",
+    "claves": [
+     "ACR"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 82.99. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la negociación y el corretaje de criptoactivos sin pasivos y la emisión de vales. No se acredita autorización ni se excluyen estas actividades.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La prestación de servicios de criptoactivos por cuenta de terceros requiere autorización previa como proveedor (arts. 59 y ss. Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). Debe acreditarse antes de la inscripción o excluirse expresamente (art. 84.1 RRM; RDGSJFP 17-11-2021 y 16-12-2021). Segundo.— La emisión de vales no puede comprender la emisión de dinero electrónico, reservada a las entidades del art. 2 Ley 21/2011."
+    ]
+   }
+  },
+  "84.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Actividades generales de la administración pública",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades generales de la Administración pública, incluidas la administración tributaria y la de aduanas (CNAE 84.11).",
+     "FUNDAMENTOS DE DERECHO. Único.— Son potestades y funciones públicas atribuidas a las Administraciones (art. 103 CE). Las actividades reservadas a los poderes públicos no pueden integrar el objeto de una sociedad mercantil (cfr. RDGRN 9-10-2018)."
+    ]
+   }
+  },
+  "84.12": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Regulación de los servicios sanitarios, educativos y culturales y otros servicios sociales, excepto seguridad social",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende la regulación pública de servicios sanitarios, educativos, culturales y sociales (CNAE 84.12).",
+     "FUNDAMENTOS DE DERECHO. Único.— La regulación administrativa de estos servicios es función pública (arts. 103 y 149.1 CE). No puede integrar el objeto de una sociedad mercantil (cfr. RDGRN 9-10-2018)."
+    ]
+   }
+  },
+  "84.13": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Regulación de la actividad económica y contribución a su mayor eficiencia",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende la regulación pública de la actividad económica (CNAE 84.13).",
+     "FUNDAMENTOS DE DERECHO. Único.— La regulación de la actividad económica es función pública (arts. 103 y 149.1.13.ª CE). No puede integrar el objeto de una sociedad mercantil (cfr. RDGRN 9-10-2018)."
+    ]
+   }
+  },
+  "84.21": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Asuntos exteriores",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende actividades de asuntos exteriores (CNAE 84.21).",
+     "FUNDAMENTOS DE DERECHO. Único.— Las relaciones internacionales son competencia exclusiva del Estado (art. 149.1.3.ª CE). Es actividad reservada a los poderes públicos y no puede integrar el objeto de una sociedad mercantil (RDGRN 9-10-2018)."
+    ]
+   }
+  },
+  "84.22": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Defensa",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende actividades de defensa (CNAE 84.22).",
+     "FUNDAMENTOS DE DERECHO. Único.— La defensa y las Fuerzas Armadas son competencia exclusiva del Estado (arts. 8 y 149.1.4.ª CE). Es actividad reservada a los poderes públicos (RDGRN 9-10-2018). Puede integrar el objeto, en cambio, la fabricación y el suministro de material de defensa (CNAE 25.30, 30.13, 30.32 y 30.40)."
+    ]
+   }
+  },
+  "84.23": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Justicia",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de la Administración de Justicia (CNAE 84.23). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la emisión de fallos judiciales, el arbitraje en casos civiles y la administración de establecimientos penitenciarios.",
+     "FUNDAMENTOS DE DERECHO. Primero.— El ejercicio de la potestad jurisdiccional corresponde exclusivamente a los juzgados y tribunales (art. 117.3 CE). La administración penitenciaria es función pública. Segundo.— La administración de arbitrajes solo puede encomendarse a corporaciones y entidades públicas y a entidades sin ánimo de lucro (art. 14 Ley 60/2003). La actividad no puede integrar el objeto de una sociedad mercantil (RDGRN 24-2-2005 y 9-10-2018). No pueden integrar el objeto las actividades que la Constitución y las leyes atribuyen a un poder del Estado."
+    ]
+   }
+  },
+  "84.24": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Orden público y seguridad",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende actividades de orden público y seguridad (CNAE 84.24).",
+     "FUNDAMENTOS DE DERECHO. Único.— La seguridad pública corresponde al Estado y a las Fuerzas y Cuerpos de Seguridad (arts. 104 y 149.1.29.ª CE). Es actividad reservada a los poderes públicos (RDGRN 9-10-2018). La seguridad privada se rige por la Ley 5/2014 (CNAE 80.01)."
+    ]
+   }
+  },
+  "84.25": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Servicios de extinción de incendios",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende los servicios públicos de extinción de incendios y protección civil (CNAE 84.25).",
+     "FUNDAMENTOS DE DERECHO. Único.— La prevención y extinción de incendios es servicio público de competencia local y autonómica (art. 26.1.c) Ley 7/1985; Ley 17/2015, del Sistema Nacional de Protección Civil). Las actividades de protección civil reservadas a los poderes públicos no pueden integrar el objeto de una sociedad mercantil (RDGRN 9-10-2018)."
+    ]
+   }
+  },
+  "84.30": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    80
+   ],
+   "nota": {
+    "titulo": "Seguridad social obligatoria",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende la gestión de la seguridad social obligatoria (CNAE 84.30).",
+     "FUNDAMENTOS DE DERECHO. Único.— Los poderes públicos mantienen un régimen público de Seguridad Social (art. 41 CE; RDLeg 8/2015). Su gestión corresponde a entidades gestoras y servicios comunes, y a las mutuas colaboradoras sin ánimo de lucro. No puede integrar el objeto de una sociedad mercantil (RDGRN 9-10-2018)."
+    ]
+   }
+  },
+  "85.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    81
+   ]
+  },
+  "85.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    81
+   ]
+  },
+  "85.31": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    81
+   ]
+  },
+  "85.32": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    81,
+    83
+   ]
+  },
+  "85.33": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    81
+   ]
+  },
+  "85.41": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    82
+   ],
+   "nota": {
+    "titulo": "Educación universitaria",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP).",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
+     "HECHOS. Único.— El objeto social comprende la impartición de estudios universitarios conducentes a títulos de grado, máster y doctorado (CNAE 85.41). No se acredita el reconocimiento de la universidad.",
+     "FUNDAMENTOS DE DERECHO. Único.— Las universidades privadas se crean o reconocen por ley de las Cortes Generales o de la asamblea legislativa de la comunidad autónoma, y deben cumplir los requisitos de creación (arts. 4 y 5 LO 2/2023; RD 640/2021). Debe excluirse expresamente la actividad universitaria o acreditarse el reconocimiento (art. 84.1 RRM)."
+    ]
+   }
+  },
+  "85.42": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    81
+   ]
+  },
+  "85.53": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    83
+   ]
+  },
+  "86.10": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": "actos médicos prestados directamente por la sociedad"
+    },
+    {
+     "clave": "GEN",
+     "parte": "explotación del hospital como centro sanitario"
+    }
+   ],
+   "estudio": [
+    84
+   ],
+   "nota": {
+    "titulo": "Actividades hospitalarias",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO), en la prestación directa de servicios médicos por la sociedad. La explotación del hospital como centro sanitario no da lugar a defecto.",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO), en la prestación directa de servicios médicos por la sociedad. La explotación del hospital como centro sanitario no da lugar a defecto.",
+     "HECHOS. Único.— El objeto social comprende la prestación de servicios médicos, de diagnóstico y tratamiento a pacientes internos en hospitales (CNAE 86.10). No se declara que la sociedad actúe como sociedad de medios, de comunicación de ganancias o de intermediación respecto de los actos médicos.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La titularidad y explotación de hospitales, clínicas y centros médicos es actividad distinta del ejercicio de la medicina, y no es por sí actividad profesional (cfr. RDGRN 6-6-2009, que la consideró ajena al objeto de una sociedad profesional de odontólogos). Requiere autorización sanitaria de funcionamiento (art. 29 Ley 14/1986; RD 1277/2003), que se exige al iniciar la actividad. Segundo.— La prestación de servicios médicos, de diagnóstico y tratamiento es actividad profesional reservada a profesionales titulados y colegiados (Ley 44/2003). Si la sociedad los presta directamente, bajo su denominación y como titular de la relación con el paciente, solo pueden incluirse mediante sociedad profesional o con declaración expresa de que actúa como sociedad de medios, de comunicación de ganancias o de intermediación (arts. 1 y 5 Ley 2/2007; RDGRN 9-10-2013 y 18-8-2014). Basta, por tanto, con delimitar la actividad como explotación del centro sanitario, prestándose los servicios médicos por profesionales habilitados, o con la declaración de intermediación."
+    ]
+   }
+  },
+  "86.21": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    85
+   ],
+   "nota": {
+    "titulo": "Actividades de medicina general y de medicina familiar y comunitaria",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende las consultas y tratamientos de médicos de medicina general (CNAE 86.21). No se declara que la sociedad actúe como sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La medicina es profesión titulada con colegiación obligatoria (Ley 44/2003). Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007; RDGRN 9-10-2013, 18-8-2014 y 9-10-2018)."
+    ]
+   }
+  },
+  "86.22": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    85
+   ],
+   "nota": {
+    "titulo": "Actividades de otras especialidades médicas",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende las consultas y tratamientos de médicos especialistas y cirujanos, incluidas la psiquiatría y la cirugía estética (CNAE 86.22). No se declara la condición de sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— Concurren los fundamentos del CNAE 86.21 (arts. 1 y 5 Ley 2/2007; Ley 44/2003; RDGRN 9-10-2013, 18-8-2014 y 9-10-2018)."
+    ]
+   }
+  },
+  "86.23": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    85
+   ],
+   "nota": {
+    "titulo": "Actividades odontológicas",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende las actividades de odontología general y especializada y de ortodoncia (CNAE 86.23). No se declara la condición de sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La odontología es profesión sanitaria titulada con colegiación obligatoria (Ley 10/1986; Ley 44/2003). Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007; RDGRN 9-10-2018). La explotación de clínicas dentales no es, en sí, actividad profesional (cfr. RDGRN 6-6-2009)."
+    ]
+   }
+  },
+  "86.91": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    86
+   ],
+   "nota": {
+    "titulo": "Servicios de diagnóstico por la imagen y actividades de laboratorio médico",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende los análisis clínicos, las pruebas genéticas y el diagnóstico por la imagen (CNAE 86.91). No se declara la condición de sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— Son actividades sanitarias reservadas a profesionales titulados y colegiados, que se prestan en centros autorizados (Ley 44/2003; RD 1277/2003; RD 1085/2009). Solo pueden incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007)."
+    ]
+   }
+  },
+  "86.92": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    87
+   ]
+  },
+  "86.93": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    88
+   ],
+   "nota": {
+    "titulo": "Actividades de psicólogos y psicoterapeutas, excepto médicos",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende la consulta y el tratamiento por psicólogos clínicos y sanitarios (CNAE 86.93). No se declara la condición de sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La psicología sanitaria es profesión titulada y regulada (disposición adicional séptima Ley 33/2011; Ley 44/2003). Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007)."
+    ]
+   }
+  },
+  "86.94": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    88
+   ],
+   "nota": {
+    "titulo": "Actividades de enfermería y enfermería obstétrica",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende las actividades de enfermería y matronería (CNAE 86.94). No se declara la condición de sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La enfermería es profesión sanitaria titulada con colegiación obligatoria (Ley 44/2003). Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007)."
+    ]
+   }
+  },
+  "86.95": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    88
+   ],
+   "nota": {
+    "titulo": "Actividades de fisioterapia",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO).",
+    "claves": [
+     "PRO"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO).",
+     "HECHOS. Único.— El objeto social comprende las actividades de fisioterapia (CNAE 86.95). No se declara la condición de sociedad de medios, de comunicación de ganancias o de intermediación.",
+     "FUNDAMENTOS DE DERECHO. Único.— La fisioterapia es profesión sanitaria titulada con colegiación obligatoria (Ley 44/2003). Solo puede incluirse mediante sociedad profesional o con declaración expresa de intermediación (arts. 1 y 5 Ley 2/2007)."
+    ]
+   }
+  },
+  "86.96": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    89
+   ]
+  },
+  "86.99": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "PRO",
+     "parte": null
+    },
+    {
+     "clave": "EXP",
+     "parte": "sangre, tejidos y órganos"
+    }
+   ],
+   "estudio": [
+    90
+   ],
+   "nota": {
+    "titulo": "Otras actividades sanitarias n.c.o.p.",
+    "motivo": "Actividad profesional de la Ley 2/2007 (PRO), en la podología y la óptica-optometría; actividad reservada a entidades autorizadas (EXP), en los bancos de sangre, tejidos y órganos.",
+    "claves": [
+     "PRO",
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad profesional de la Ley 2/2007 (PRO), en la podología y la óptica-optometría; actividad reservada a entidades autorizadas (EXP), en los bancos de sangre, tejidos y órganos.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 86.99. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las actividades de podólogos, ópticos-optometristas y logopedas, y los bancos de sangre, tejidos, esperma y órganos para trasplantes.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La podología y la óptica-optometría son profesiones sanitarias tituladas y colegiadas. Requieren sociedad profesional o declaración expresa de intermediación (Ley 2/2007; Ley 44/2003). Segundo.— La obtención y utilización de sangre, tejidos, células y órganos se rige por los principios de altruismo y ausencia de ánimo de lucro, en centros autorizados (RD 1088/2005; RDL 9/2014; RD 1723/2012). Debe excluirse expresamente."
+    ]
+   }
+  },
+  "87.10": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "87.20": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "87.31": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "87.32": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "87.91": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "87.99": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "88.11": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "88.12": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "88.91": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "88.99": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    91
+   ]
+  },
+  "92.00": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": "juegos de azar y apuestas"
+    },
+    {
+     "clave": "NOI",
+     "parte": "organización y explotación de loterías estatales"
+    },
+    {
+     "clave": "GEN",
+     "parte": "comercialización de loterías en la red de SELAE o de la ONCE"
+    }
+   ],
+   "estudio": [
+    92
+   ],
+   "nota": {
+    "titulo": "Actividades de juegos de azar y apuestas",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en los juegos de azar y apuestas; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la organización y explotación de loterías de ámbito estatal.",
+    "claves": [
+     "NOI",
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en los juegos de azar y apuestas; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la organización y explotación de loterías de ámbito estatal.",
+     "HECHOS. Único.— El objeto social comprende las apuestas deportivas, la explotación de casinos y máquinas tragaperras, la venta de billetes de lotería y la explotación de juegos de azar y loterías (CNAE 92.00), junto con otras actividades y sin acreditar título habilitante.",
+     "FUNDAMENTOS DE DERECHO. Primero.— Las loterías de ámbito estatal están reservadas a SELAE y a la ONCE (art. 4 Ley 13/2011). Su organización y explotación no pueden integrar el objeto de otra sociedad. Es admisible, en cambio, la venta de billetes de lotería como establecimiento de la red comercial externa de esos operadores, que no requiere licencia ni autorización (disposición adicional primera, apartado 4, Ley 13/2011; RDGSJFP 3-12-2021, dictada sobre un objeto encuadrado en el CNAE 9200). Segundo.— Los operadores de juego de ámbito estatal necesitan título habilitante, y deben revestir la forma de sociedad anónima con objeto social exclusivo (arts. 9 a 13 Ley 13/2011). Tercero.— El juego presencial se rige por la legislación autonómica, que exige autorización y, para los casinos, forma anónima y capital mínimo (en Madrid, Ley 6/2001). Debe determinarse la actividad con precisión o excluirse expresamente la sujeta a legislación especial de juego. Cabe limitar el objeto a la actividad de juego en una comunidad autónoma determinada (RDGRN 18-2-1999)."
+    ]
+   }
+  },
+  "93.12": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "RES",
+     "parte": "SAD"
+    },
+    {
+     "clave": "NOI",
+     "parte": "clubes"
+    }
+   ],
+   "estudio": [
+    93
+   ],
+   "nota": {
+    "titulo": "Actividades de los clubes deportivos",
+    "motivo": "Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en los clubes de competiciones profesionales; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en los clubes deportivos asociativos.",
+    "claves": [
+     "NOI",
+     "RES"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad que exige otra forma social, un titular determinado u objeto exclusivo (RES), en los clubes de competiciones profesionales; función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en los clubes deportivos asociativos.",
+     "HECHOS. Único.— El objeto social comprende la explotación de clubes deportivos profesionales, semiprofesionales o de aficionados (CNAE 93.12).",
+     "FUNDAMENTOS DE DERECHO. Primero.— Los clubes deportivos son entidades asociativas privadas. Según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, suelen carecer de ánimo de lucro (Ley 39/2022, del Deporte). Segundo.— Los clubes que participan en competiciones oficiales profesionales de ámbito estatal deben adoptar la forma de sociedad anónima deportiva, con inscripción previa en el Registro de Asociaciones Deportivas (Ley 39/2022; RD 1251/1999). La actividad no puede integrar el objeto de una SRL."
+    ]
+   }
+  },
+  "93.19": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": "federaciones"
+    },
+    {
+     "clave": "GEN",
+     "parte": "cotos"
+    }
+   ],
+   "estudio": [
+    94
+   ],
+   "nota": {
+    "titulo": "Actividades deportivas n.c.o.p.",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 93.19. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las actividades de federaciones y ligas deportivas y de órganos de regulación del deporte.",
+     "FUNDAMENTOS DE DERECHO. Único.— Las federaciones deportivas son entidades privadas, con forma y régimen jurídico propios establecidos por la ley, que ejercen funciones públicas de carácter administrativo delegadas (Ley 39/2022). Las funciones públicas delegadas, y no la mera ausencia de ánimo de lucro, impiden que estas actividades integren el objeto de una sociedad mercantil. Deben excluirse."
+    ]
+   }
+  },
+  "94.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    95
+   ],
+   "nota": {
+    "titulo": "Actividades de organizaciones empresariales y patronales",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de organizaciones empresariales y patronales (CNAE 94.11).",
+     "FUNDAMENTOS DE DERECHO. Único.— Las asociaciones empresariales tienen forma jurídica propia y adquieren personalidad mediante el depósito de sus estatutos en la oficina pública competente (art. 7 CE; Ley 19/1977). Es esa forma propia, y no solo la ausencia de ánimo de lucro, la que impide que su actividad integre el objeto de una sociedad mercantil (cfr. RR 20-1-2015, 11-4-2016 y 17-12-2020, sobre el ánimo de lucro como elemento natural, pero no esencial, de las sociedades de capital)."
+    ]
+   }
+  },
+  "94.12": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    95
+   ],
+   "nota": {
+    "titulo": "Actividades de organizaciones profesionales",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de organizaciones profesionales (CNAE 94.12).",
+     "FUNDAMENTOS DE DERECHO. Único.— Los colegios profesionales son corporaciones de derecho público que ejercen funciones públicas (art. 36 CE; Ley 2/1974). Las asociaciones profesionales son asociaciones sujetas a la LO 1/2002, con forma y régimen propios. Su actividad como tales entidades no puede integrar el objeto de una sociedad mercantil."
+    ]
+   }
+  },
+  "94.20": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    95
+   ],
+   "nota": {
+    "titulo": "Actividades sindicales",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende actividades sindicales (CNAE 94.20).",
+     "FUNDAMENTOS DE DERECHO. Único.— Los sindicatos tienen forma jurídica propia y adquieren personalidad mediante depósito de sus estatutos en la oficina pública correspondiente (arts. 7 y 28 CE; LO 11/1985). La actividad no puede integrar el objeto de una sociedad mercantil."
+    ]
+   }
+  },
+  "94.91": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    95
+   ],
+   "nota": {
+    "titulo": "Actividades de organizaciones religiosas",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de organizaciones religiosas (CNAE 94.91).",
+     "FUNDAMENTOS DE DERECHO. Único.— Las iglesias, confesiones y comunidades religiosas adquieren personalidad mediante su inscripción en el Registro de Entidades Religiosas (art. 16 CE; LO 7/1980). Su actividad no puede integrar el objeto de una sociedad mercantil."
+    ]
+   }
+  },
+  "94.92": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    95
+   ],
+   "nota": {
+    "titulo": "Actividades de organizaciones políticas",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de organizaciones políticas (CNAE 94.92).",
+     "FUNDAMENTOS DE DERECHO. Único.— Los partidos políticos adquieren personalidad mediante su inscripción en el Registro de Partidos Políticos (art. 6 CE; LO 6/2002). Su actividad no puede integrar el objeto de una sociedad mercantil."
+    ]
+   }
+  },
+  "94.99": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    95
+   ],
+   "nota": {
+    "titulo": "Otras actividades asociativas n.c.o.p.",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende otras actividades asociativas (CNAE 94.99).",
+     "FUNDAMENTOS DE DERECHO. Único.— La clase recoge la actividad propia de las asociaciones, que tienen forma jurídica y régimen propios y adquieren personalidad por el acuerdo asociativo (art. 22 CE; arts. 1 y 5 LO 1/2002). Su actividad como asociación no puede integrar el objeto de una sociedad mercantil. No obsta que la Dirección General admita sociedades de capital sin finalidad lucrativa en sentido subjetivo (RR 20-1-2015, 11-4-2016 y 17-12-2020): lo que se rechaza no es la finalidad, sino que la sociedad asuma la actividad característica de otra forma jurídica."
+    ]
+   }
+  },
+  "96.30": {
+   "estado": "gen",
+   "claves": [
+    {
+     "clave": "GEN",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    96
+   ]
+  },
+  "96.99": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": "servicios sexuales"
+    },
+    {
+     "clave": "GEN",
+     "parte": "tatuaje, animales"
+    }
+   ],
+   "estudio": [
+    97,
+    98
+   ],
+   "nota": {
+    "titulo": "Otros servicios personales n.c.o.p.",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la prestación o concertación de servicios sexuales. El resto de la clase no da lugar a defecto.",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI), en la prestación o concertación de servicios sexuales. El resto de la clase no da lugar a defecto.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 96.99. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la prestación o concertación de servicios sexuales. El objeto no excluye esta actividad.",
+     "FUNDAMENTOS DE DERECHO. Primero.— Solo pueden ser objeto de contrato los servicios que no sean contrarios a las leyes o a las buenas costumbres, y los contratos con causa ilícita no producen efecto alguno (arts. 1271 y 1275 CC). Segundo.— El Código Penal castiga a quien se lucre explotando la prostitución de otra persona, aun con el consentimiento de esta (art. 187.1 CP). La concertación de servicios sexuales como actividad lucrativa de la sociedad tiene objeto ilícito y no puede integrar el objeto de una sociedad mercantil. La cláusula general de exclusión de actividades sujetas a legislación especial no la comprende, porque no se trata de una actividad sujeta a requisitos que la sociedad pueda llegar a cumplir. Debe excluirse expresamente.",
+     "OBSERVACIÓN. La nota del INE comprende también, entre otras, la astrología, las agencias matrimoniales y de contactos, la contratación de acompañantes, los servicios para animales de compañía y los refugios de animales, el tatuaje y el piercing, la organización de bodas y las actividades de sanadores. Fuera de la prestación o concertación de servicios sexuales, que es la parte que da lugar a esta nota, la clase está sujeta a legislación especial en dos puntos que no constituyen defecto: a) el tatuaje y el piercing y los refugios y el alojamiento de animales exigen autorización sanitaria y de núcleo zoológico (clave GEN); b) las actividades de sanadores no pueden comprender actos sanitarios ni finalidad terapéutica, reservados a los profesionales sanitarios (Ley 44/2003) (clave GEN, con advertencia). El resto de actividades de la clase es libre."
+    ]
+   }
+  },
+  "97.00": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    99
+   ],
+   "nota": {
+    "titulo": "Actividades de los hogares como empleadores de personal doméstico",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de los hogares como empleadores de personal doméstico (CNAE 97.00).",
+     "FUNDAMENTOS DE DERECHO. Único.— La clase recoge la actividad de los hogares particulares, no una actividad empresarial. No es susceptible de integrar el objeto de una sociedad mercantil (arts. 23 b) LSC y 178 RRM). La prestación de servicios domésticos a terceros corresponde al CNAE 96.91."
+    ]
+   }
+  },
+  "98.10": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    99
+   ],
+   "nota": {
+    "titulo": "Actividades de los hogares como productores de bienes para uso propio",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende la producción de bienes por los hogares para uso propio (CNAE 98.10).",
+     "FUNDAMENTOS DE DERECHO. Único.— Es producción de subsistencia de los hogares, sin destino al mercado. No es actividad empresarial ni puede integrar el objeto de una sociedad mercantil (arts. 23 b) LSC y 178 RRM)."
+    ]
+   }
+  },
+  "98.20": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    99
+   ],
+   "nota": {
+    "titulo": "Actividades de los hogares como productores de servicios para uso propio",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende la producción de servicios por los hogares para uso propio (CNAE 98.20).",
+     "FUNDAMENTOS DE DERECHO. Único.— Concurre el mismo fundamento que en el CNAE 98.10."
+    ]
+   }
+  },
+  "99.00": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "NOI",
+     "parte": null
+    }
+   ],
+   "estudio": [
+    100
+   ],
+   "nota": {
+    "titulo": "Actividades de organizaciones y organismos extraterritoriales",
+    "motivo": "Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+    "claves": [
+     "NOI"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Función pública, actividad sin ánimo de lucro o actividad ilícita (NOI).",
+     "HECHOS. Único.— El objeto social comprende las actividades de organizaciones y organismos extraterritoriales (CNAE 99.00).",
+     "FUNDAMENTOS DE DERECHO. Único.— La clase recoge la actividad de organismos internacionales y de representaciones de Estados extranjeros, regidos por el derecho internacional. No es actividad empresarial ni puede integrar el objeto de una sociedad mercantil (arts. 23 b) LSC y 178 RRM)."
+    ]
+   }
+  }
+ }
+}

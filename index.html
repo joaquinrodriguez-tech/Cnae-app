@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calificación CNAE</title>
+<meta name="description" content="Calificación del objeto social de la SRL expresado por códigos CNAE-2025. Trabajo realizado por Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid.">
+<meta name="author" content="Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid">
+<meta name="theme-color" content="#1f3a5f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1720" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="CNAE">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--APP-->
+<header class="top">
+  <div class="brand-wrap">
+    <svg class="flag" viewBox="0 0 750 500" role="img" aria-label="Bandera de España"><rect width="750" height="500" fill="#AA151B"/><rect y="125" width="750" height="250" fill="#F1BF00"/></svg>
+    <div class="brand">
+      <h1>Calificación CNAE</h1>
+      <p>Objeto social de la SRL · CNAE-2025</p>
+      <p class="by">Joaquín Rodríguez Hernández · Registrador Mercantil de Madrid</p>
+    </div>
+  </div>
+  <button id="infoBtn" class="icon-btn" aria-label="Claves y criterios" title="Claves y criterios">i</button>
+</header>
+
+<main>
+  <form id="form" class="search" autocomplete="off" role="search">
+    <label for="q" class="sr">Código CNAE o texto</label>
+    <input id="q" type="search" inputmode="text" enterkeyhint="search" spellcheck="false"
+           placeholder="Código de 4 dígitos, p. ej. 6499">
+    <button type="submit" class="go">Calificar</button>
+  </form>
+  <p class="hint">Puede escribir varios códigos a la vez (<code>6210, 7020, 6499</code>) o buscar por texto (<code>farmacia</code>).</p>
+
+  <section id="results" aria-live="polite"></section>
+</main>
+
+<dialog id="info">
+  <div class="dlg">
+    <div class="dlg-head"><h2>Claves y criterios</h2><button class="icon-btn" data-close aria-label="Cerrar">×</button></div>
+    <div id="infoBody"></div>
+  </div>
+</dialog>
+
+<footer class="foot" id="foot"></footer>
+<!--/APP-->
+<script src="app.js"></script>
+</body>
+</html>
