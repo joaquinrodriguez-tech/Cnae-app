@@ -126,3 +126,6 @@ ul.mods li{margin:.2em 0}
 .autor{font-weight:600}
 .biblio{border-top:1px solid var(--line);margin-top:12px;padding-top:10px;font-size:.88rem;color:var(--muted)}
 .biblio p{margin:.3em 0}.biblio ul{margin:.3em 0;padding-left:1.1em}.biblio li{margin:.25em 0}
+.live-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline;margin-bottom:4px}
+.live-div{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:14px 0 2px;font-weight:600}
+.list .dot{align-self:flex-start;margin-top:.45em}

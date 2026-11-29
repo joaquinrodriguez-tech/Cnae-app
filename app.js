@@ -128,6 +128,22 @@
     return `<article class="card"><h2>${title}</h2>${note ? `<p class="muted">${note}</p>` : ''}<ul class="list">${lis}</ul></article>`;
   }
 
+  /* Lista en vivo: clases CNAE-2025 cuyo código empieza por los dígitos tecleados, agrupadas por división */
+  function liveList(d) {
+    const cl = INE.clases.filter(c => c.c.replace('.', '').startsWith(d));
+    if (!cl.length) return `<article class="card"><div class="verdict v-none">Ningún código CNAE-2025 empieza por ${esc(d)}<small>Revise los dígitos. Si es un código de la CNAE-2009, compruebe su equivalencia en la CNAE-2025.</small></div></article>`;
+    const n = { defecto: 0, gen: 0, libre: 0 }; cl.forEach(c => n[estadoDe(c.c)]++);
+    let h = `<article class="card live"><div class="live-head"><b>${cl.length} ${cl.length === 1 ? 'clase empieza' : 'clases empiezan'} por ${esc(d)}</b>
+      <span class="muted">🔴 ${n.defecto} · 🟡 ${n.gen} · 🟢 ${n.libre}</span></div>`;
+    let div = null, open = false;
+    cl.forEach(c => {
+      const dv = c.c.slice(0, 2);
+      if (dv !== div) { if (open) h += '</ul>'; div = dv; open = true; h += `<h3 class="live-div">${dv} · ${esc((divs[dv] || {}).t || '')}</h3><ul class="list">`; }
+      h += `<li><button data-go="${c.c}"><span class="dot ${estadoDe(c.c)}"></span><span class="c">${c.c}</span><span class="t">${esc(c.t)}</span></button></li>`;
+    });
+    return h + (open ? '</ul>' : '') + '</article>';
+  }
+
   function notFound(code) {
     const digits = code.replace('.', '');
     let sub = 'Ese código no existe en la CNAE-2025.';
@@ -210,7 +226,14 @@
   function bind() {
     const q = $('#q');
     $('#form').addEventListener('submit', ev => { ev.preventDefault(); run(q.value); q.blur(); });
-    let t; q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { const p = parse(q.value); if (p.kind === 'codes' && p.items.every(x => byCode[x])) run(q.value); else if (p.kind === 'text' && q.value.trim().length >= 3) run(q.value); else if (p.kind === 'empty') run(''); }, 350); });
+    let t; q.addEventListener('input', () => {
+      clearTimeout(t);
+      const v = q.value.trim(), d = v.replace(/[.,\s]/g, '');
+      // Mientras se teclea un código: lista inmediata de las clases existentes que empiezan por esos dígitos
+      if (/^\d{1,3}$/.test(d) && /^[\d.,\s]+$/.test(v)) { $('#results').innerHTML = liveList(d); return; }
+      if (/^\d{4}$/.test(d) && /^[\d.,\s]+$/.test(v)) { run(v); return; }
+      t = setTimeout(() => { const p = parse(q.value); if (p.kind === 'codes' && p.items.every(x => byCode[x])) run(q.value); else if (p.kind === 'text' && q.value.trim().length >= 3) run(q.value); else if (p.kind === 'empty') run(''); }, 350);
+    });
     document.addEventListener('click', ev => {
       const b = ev.target.closest('button'); if (!b) return;
       if (b.dataset.go) { q.value = b.dataset.go.replace('.', ''); run(b.dataset.go); window.scrollTo({ top: 0, behavior: 'smooth' }); }
