@@ -1,6 +1,6 @@
 /* Service worker: funcionamiento sin conexión.
  * Al publicar una nueva versión de los datos o del código, cambie VERSION. */
-const VERSION = 'cnae-2026-11-29d';
+const VERSION = 'cnae-2026-12-02a';
 const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'data/cnae2025.json', 'data/calificacion.json', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' }))))); self.skipWaiting(); });

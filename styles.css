@@ -5,7 +5,7 @@
   --warn:#8a5a00; --warn-bg:#fdf1d8;
   --bad:#a3262a; --bad-bg:#fbe7e7;
   --info:#2c5d95; --info-bg:#e6eef8;
-  --k-NOI:#7a1f4a; --k-RES:#a3262a; --k-PRO:#5b3fa3; --k-ACR:#b4530b; --k-EXP:#8a5a00; --k-GEN:#1d7a46;
+  --k-NOI:#7a1f4a; --k-RES:#a3262a; --k-INC:#0b6b78; --k-PRO:#5b3fa3; --k-ACR:#b4530b; --k-EXP:#8a5a00; --k-GEN:#1d7a46;
   --radius:14px;
   color-scheme: light;
 }
@@ -15,7 +15,7 @@
     --brand:#17212c; --brand-ink:#e7ecf2; --accent:#7fb0ea;
     --ok:#6fd39a; --ok-bg:#17332a; --warn:#f0c36a; --warn-bg:#3a2e14;
     --bad:#ff8f8f; --bad-bg:#3d1c1e; --info:#7fb0ea; --info-bg:#182a40;
-    --k-NOI:#ff8fc0; --k-RES:#ff8f8f; --k-PRO:#b9a3ff; --k-ACR:#ffae6b; --k-EXP:#f0c36a; --k-GEN:#6fd39a;
+    --k-NOI:#ff8fc0; --k-RES:#ff8f8f; --k-INC:#6fd6e3; --k-PRO:#b9a3ff; --k-ACR:#ffae6b; --k-EXP:#f0c36a; --k-GEN:#6fd39a;
     color-scheme: dark;
   }
 }
@@ -24,7 +24,7 @@
   --brand:#17212c; --brand-ink:#e7ecf2; --accent:#7fb0ea;
   --ok:#6fd39a; --ok-bg:#17332a; --warn:#f0c36a; --warn-bg:#3a2e14;
   --bad:#ff8f8f; --bad-bg:#3d1c1e; --info:#7fb0ea; --info-bg:#182a40;
-  --k-NOI:#ff8fc0; --k-RES:#ff8f8f; --k-PRO:#b9a3ff; --k-ACR:#ffae6b; --k-EXP:#f0c36a; --k-GEN:#6fd39a;
+  --k-NOI:#ff8fc0; --k-RES:#ff8f8f; --k-INC:#6fd6e3; --k-PRO:#b9a3ff; --k-ACR:#ffae6b; --k-EXP:#f0c36a; --k-GEN:#6fd39a;
   color-scheme: dark;
 }
 *{box-sizing:border-box}
@@ -67,7 +67,7 @@ main{max-width:760px;margin:0 auto;padding-block:16px;padding-left:max(16px, env
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 .chip{display:inline-flex;align-items:baseline;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.85rem;background:var(--bg)}
 .chip b{font:700 .8rem ui-monospace,Menlo,monospace}
-.k-NOI b{color:var(--k-NOI)} .k-RES b{color:var(--k-RES)} .k-PRO b{color:var(--k-PRO)}
+.k-NOI b{color:var(--k-NOI)} .k-RES b{color:var(--k-RES)} .k-INC b{color:var(--k-INC)} .k-PRO b{color:var(--k-PRO)}
 .k-ACR b{color:var(--k-ACR)} .k-EXP b{color:var(--k-EXP)} .k-GEN b{color:var(--k-GEN)}
 
 details{border-top:1px solid var(--line);padding:10px 0 2px}

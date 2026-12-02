@@ -1,10 +1,10 @@
 {
  "meta": {
-  "version": "2026-11-29",
+  "version": "2026-12-02",
   "autor": "Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid",
   "cifras": {
    "clases": 664,
-   "notas": 82,
+   "notas": 83,
    "entradas_estudio": 101
   },
   "fuentes": {
@@ -36,6 +36,11 @@
    "categoria": "Reserva de forma, de titular o de objeto exclusivo",
    "cuando": "La ley exige SA u otra forma, un titular determinado (farmacéutico persona física) o un objeto exclusivo.",
    "tratamiento": "No pueden figurar en una SRL ordinaria. Si la ley admite la SRL (SGEIC, empresa de seguridad, ETT), solo con objeto exclusivo y autorización."
+  },
+  "INC": {
+   "categoria": "Actividades incompatibles entre sí",
+   "cuando": "La clase reúne actividades que la ley declara incompatibles entre sí para una misma persona física o jurídica (agente y corredor de seguros, art. 135.2 RDL 3/2020).",
+   "tratamiento": "Debe especificarse cuál de ellas ejerce la sociedad. La remisión al código, sin especificar, no es inscribible."
   },
   "NOI": {
    "categoria": "No integrable en una sociedad mercantil",
@@ -445,9 +450,9 @@
   {
    "codigos": "66.22",
    "actividad": "Agentes y corredores de seguros",
-   "legislacion": "RDL 3/2020, Libro I, Tít. I; RDGSJFP 10-3-2021",
-   "requisitos": "Inscripción en el registro administrativo de distribuidores (DGSFP o comunidad autónoma). Corredores: capacidad financiera, seguro de responsabilidad civil y formación. No es actividad profesional",
-   "clave": "GEN"
+   "legislacion": "RDL 3/2020, Libro I, Tít. I, art. 135.2; RDGSJFP 10-3-2021",
+   "requisitos": "Inscripción en el registro administrativo de distribuidores (DGSFP o comunidad autónoma). Corredores: capacidad financiera, seguro de responsabilidad civil y formación. No es actividad profesional. Las condiciones de agente y de corredor son incompatibles entre sí (art. 135.2 RDL 3/2020): debe especificarse cuál se ejerce",
+   "clave": "INC"
   },
   {
    "codigos": "66.29",
@@ -2694,16 +2699,30 @@
    ]
   },
   "66.22": {
-   "estado": "gen",
+   "estado": "defecto",
    "claves": [
     {
-     "clave": "GEN",
-     "parte": null
+     "clave": "INC",
+     "parte": "agente o corredor de seguros"
     }
    ],
    "estudio": [
     55
-   ]
+   ],
+   "nota": {
+    "titulo": "Actividades de agentes y corredores de seguros",
+    "motivo": "Actividades incompatibles entre sí (INC): la clase reúne la condición de agente y la de corredor de seguros, que no pueden ejercerse simultáneamente por la misma persona.",
+    "claves": [
+     "INC"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividades incompatibles entre sí (INC): la clase reúne la condición de agente y la de corredor de seguros, que no pueden ejercerse simultáneamente por la misma persona.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 66.22. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las actividades de agentes y corredores de seguros (intermediarios de seguros) en la venta, negociación o solicitud de rentas y de pólizas de seguro y de reaseguro, y las de agentes y corredores de seguros de salud. El objeto no especifica si la actividad se ejerce como agente o como corredor de seguros.",
+     "FUNDAMENTOS DE DERECHO. Único.— La condición de agente de seguros y la de corredor de seguros son incompatibles entre sí, en cuanto a su ejercicio simultáneo por las mismas personas físicas o jurídicas (art. 135.2 Real Decreto-ley 3/2020). La remisión al código comprende las dos condiciones, por lo que la actividad no puede inscribirse sin especificar cuál de ellas ejerce la sociedad. Según el caso, la nota se redacta de una de estas dos formas:",
+     "a) Denegación de la actividad genérica. «Se deniega la inscripción dentro del objeto social en el artículo 2 de los estatutos, de la actividad 66.22, Actividades de agentes y corredores de seguros, dado que, conforme al artículo 135.2 del Real Decreto-ley 3/2020, de 4 de febrero, de medidas urgentes por el que se incorporan al ordenamiento jurídico español diversas directivas de la Unión Europea en el ámbito de la contratación pública en determinados sectores; de seguros privados; de planes y fondos de pensiones; del ámbito tributario y de litigios fiscales, la condición de agente de seguros y de corredor de seguros son incompatibles entre sí, en cuanto a su ejercicio simultáneo por las mismas personas físicas o jurídicas.»",
+     "b) Requerimiento de especificación. «La nueva actividad del objeto social se corresponde con actividades propias de agentes y corredores de seguros. Debe especificarse si se ejercita la actividad como agente o como corredor de seguros, dado que, conforme al artículo 135.2 del Real Decreto-ley 3/2020, de 4 de febrero, de medidas urgentes por el que se incorporan al ordenamiento jurídico español diversas directivas de la Unión Europea en el ámbito de la contratación pública en determinados sectores; de seguros privados; de planes y fondos de pensiones; del ámbito tributario y de litigios fiscales, la condición de agente de seguros y de corredor de seguros son incompatibles entre sí, en cuanto a su ejercicio simultáneo por las mismas personas físicas o jurídicas.»"
+    ]
+   }
   },
   "66.29": {
    "estado": "defecto",
