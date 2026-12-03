@@ -2,7 +2,7 @@
 
 Trabajo realizado por **Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid**.
 
-Aplicación web que indica, para cada clase CNAE-2025 de cuatro dígitos, si su inclusión en el objeto social de una sociedad de responsabilidad limitada es **permitida**, **inscribible con requisitos administrativos** o tiene **defecto**. En este último caso muestra la clave y la nota de calificación.
+Aplicación web que indica, para cada clase CNAE-2025 de cuatro dígitos, si su inclusión en el objeto social de una sociedad de responsabilidad limitada es **permitida**, **inscribible sin defecto** (con requisitos administrativos que se exigen al iniciar la actividad) o tiene **defecto**. En este último caso muestra la clave y la nota de calificación.
 
 Dirección: https://joaquinrodriguez-tech.github.io/Cnae-app/
 

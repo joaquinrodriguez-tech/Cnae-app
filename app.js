@@ -10,7 +10,7 @@
     defecto: { cls: 'v-defecto', txt: 'Con defecto: procede nota de calificación',
       sub: 'La clase comprende actividades que no pueden figurar sin la declaración, exclusión o acreditación que exige la norma.' },
     gen: { cls: 'v-gen', txt: 'Inscribible, sin defecto',
-      sub: 'Comprende actividades sujetas a requisitos administrativos que se exigen al iniciar la actividad. Basta, si se quiere, la cláusula general de exclusión (GEN).' },
+      sub: 'Comprende actividades sujetas a requisitos administrativos que se exigen al iniciar la actividad, no al inscribir. No cabe exigir cláusula de exclusión, ni expresa ni general (GEN).' },
     libre: { cls: 'v-libre', txt: 'Permitido',
       sub: 'La clase no comprende actividades sujetas a legislación especial con incidencia en la calificación del objeto social.' }
   };
@@ -115,10 +115,6 @@
         <div class="actions"><button class="btn" data-copy="${code}">Copiar nota</button><button class="btn" data-share="${code}">Compartir</button></div></details>`;
     }
     if (e.estudio) h += `<details><summary>Legislación especial aplicable</summary>${estudioHTML(e.estudio)}</details>`;
-    if (e.estado === 'gen' && CAL.clausulas.length) {
-      const gen = CAL.clausulas.find(x => x.startsWith('GEN'));
-      if (gen) h += `<details><summary>Cláusula general recomendada</summary><p>${esc(gen.replace(/^GEN\.\s*/, ''))}</p></details>`;
-    }
     h += `<details><summary>Contenido de la clase según el INE</summary><div class="ine">${ineHTML(c)}</div></details>`;
     return h + '</article>';
   }
@@ -165,7 +161,7 @@
     if (items.length > 1) {
       const n = { defecto: 0, gen: 0, libre: 0 };
       found.forEach(c => n[estadoDe(c)]++);
-      head = `<div class="summary-row"><span>${found.length} clases</span><span>🔴 ${n.defecto} con defecto</span><span>🟡 ${n.gen} con requisitos</span><span>🟢 ${n.libre} permitidas</span></div>`;
+      head = `<div class="summary-row"><span>${found.length} clases</span><span>🔴 ${n.defecto} con defecto</span><span>🟡 ${n.gen} sin defecto, con requisitos</span><span>🟢 ${n.libre} permitidas</span></div>`;
       if (n.defecto) head += `<div class="actions" style="margin-bottom:12px"><button class="btn" data-copyall="${found.filter(c => estadoDe(c) === 'defecto').join(',')}">Copiar todas las notas (${n.defecto})</button></div>`;
     }
     return head + out.join('');
@@ -194,7 +190,7 @@
     const m = CAL.meta.cifras;
     return `<article class="card"><h2>Cómo funciona</h2>
       <p>Introduzca la clase CNAE-2025 de cuatro dígitos. La app le dice si es <b style="color:var(--ok)">permitida</b>,
-      si es <b style="color:var(--warn)">inscribible con requisitos administrativos</b> (GEN) o si tiene
+      si es <b style="color:var(--warn)">inscribible sin defecto, con requisitos administrativos al iniciar la actividad</b> (GEN) o si tiene
       <b style="color:var(--bad)">defecto</b>, con su clave y la nota de calificación preparada.</p>
       <p class="muted">${m.clases} clases de la CNAE-2025 y ${m.notas} notas de calificación.</p>
       <p class="autor">Trabajo realizado por ${esc(CAL.meta.autor)}.</p>

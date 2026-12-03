@@ -1,6 +1,6 @@
 {
  "meta": {
-  "version": "2026-12-02",
+  "version": "2026-12-03",
   "autor": "Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid",
   "cifras": {
    "clases": 664,
@@ -18,9 +18,9 @@
    "tratamiento": "Sociedad profesional, o declaración expresa de sociedad de medios, de comunicación de ganancias o de intermediación. No basta la cláusula genérica (STS 18-7-2012)."
   },
   "GEN": {
-   "categoria": "Excluible con fórmula general",
+   "categoria": "Inscribible sin defecto",
    "cuando": "Autorización, licencia, comunicación o registro para ejercer, sin reserva de forma ni de objeto exclusivo, y sin doctrina que pida exclusión específica.",
-   "tratamiento": "Basta la cláusula general de exclusión o la de no iniciar la actividad sin cumplir los requisitos."
+   "tratamiento": "Inscribible sin defecto: el requisito administrativo se exige al iniciar la actividad. No cabe exigir cláusula de exclusión, ni expresa ni general."
   },
   "EXP": {
    "categoria": "Exclusión expresa",
@@ -49,7 +49,6 @@
   }
  },
  "clausulas": [
-  "GEN. «Quedan excluidas del objeto social todas aquellas actividades para cuyo ejercicio la Ley exija requisitos especiales que no queden cumplidos por esta Sociedad.»",
   "PRO. «Respecto de las actividades de [especificar], la sociedad actúa como sociedad de medios, de comunicación de ganancias o de intermediación.»",
   "EXP (LMV). «Quedan excluidos del objeto social los servicios y actividades de inversión y los servicios auxiliares reservados a las empresas de servicios de inversión por la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión.»",
   "EXP (seguridad privada). «Quedan excluidas las conexiones a centrales receptoras de alarmas y a centros de control y videovigilancia.»"
@@ -58,7 +57,7 @@
   "Se recoge una nota de calificación por cada clase CNAE-2025 cuya inclusión en el objeto social de una SRL da lugar a defecto por legislación especial, en el orden del código.",
   "Supuesto de hecho común. Cada nota parte de un objeto social expresado por remisión a la clase CNAE, o con su descripción literal. Se supone que faltan la declaración, la exclusión o la acreditación que exige la norma. Si el título las contiene, la nota no procede o debe ajustarse.",
   "Fundamento común. En todas las notas son de aplicación los arts. 23 b) LSC y 178 RRM (determinación del objeto) y el art. 84.1 RRM (acreditación de requisitos de la legislación especial). Se citan en cada nota solo cuando son el fundamento principal.",
-  "Clases sin nota. No se redacta nota para las clases de exclusión por fórmula general (clave GEN). Su inclusión sin cláusula de salvaguarda no impide la inscripción, porque el requisito administrativo se exige al iniciar la actividad. Por la misma razón, en las clases mixtas la nota se limita a la parte que sí constituye defecto.",
+  "Clases sin nota. No se redacta nota para las clases inscribibles sin defecto (clave GEN). Su inclusión sin cláusula de salvaguarda no impide la inscripción, porque el requisito administrativo se exige al iniciar la actividad. Por la misma razón, en las clases mixtas la nota se limita a la parte que sí constituye defecto.",
   "Motivo del defecto. Tras el título de cada nota se indica el motivo del defecto con la clave correspondiente. En las clases mixtas se indica la parte de la clase a la que afecta cada motivo."
  ],
  "estudio": [
@@ -95,7 +94,7 @@
    "actividad": "Extracción de uranio y torio; concentrado (yellowcake)",
    "legislacion": "Ley 25/1964, de Energía Nuclear; Ley 7/2021, art. 10; RD 1836/1999",
    "requisitos": "No se admiten nuevas solicitudes sobre minerales radiactivos. Instalaciones del ciclo: autorización ministerial e informe del CSN",
-   "clave": "EXP (recomendada)"
+   "clave": "EXP (exclusión expresa obligatoria)"
   },
   {
    "codigos": "11.01",
@@ -135,7 +134,7 @@
   {
    "codigos": "21.10 y 21.20",
    "actividad": "Principios activos y medicamentos de uso humano y veterinario, incluidos homeopáticos y terapias avanzadas",
-   "legislacion": "RDLeg 1/2015 (LGURMPS), arts. 63 y ss.; RD 824/2010; RD 666/2023; RDGSJFP 17-11-2021",
+   "legislacion": "RDLeg 1/2015 (LGURMPS), arts. 63 y ss.; RD 824/2010; RD 666/2023; vid., sobre la distribución mayorista, RDGSJFP 17-11-2021",
    "requisitos": "Autorización previa de la AEMPS como laboratorio farmacéutico; director técnico",
    "clave": "ACR"
   },
@@ -298,7 +297,7 @@
    "actividad": "Peajes, terminales, aeropuertos, control del tránsito aéreo, handling",
    "legislacion": "RDL 8/2014 (red Aena); Ley 9/2010 (servicios de navegación aérea); RD 1161/1999",
    "requisitos": "Red aeroportuaria estatal reservada a Aena; proveedores de navegación aérea certificados; handling con licencia",
-   "clave": "GEN (infraestructura estatal: NOI)"
+   "clave": "GEN"
   },
   {
    "codigos": "52.26",
@@ -387,7 +386,7 @@
   {
    "codigos": "64.92",
    "actividad": "Crédito fuera del sistema bancario: consumo, hipotecario, factoring, titulización de préstamos, casas de empeño",
-   "legislacion": "Ley 5/2019, arts. 26-28 y 42; Ley 2/2009, arts. 1 y 3; Ley 5/2015, Tít. III (titulización); RD 309/2020; RDGSJFP 18-3-2021, 17-11-2021 y 16-12-2021",
+   "legislacion": "Ley 5/2019, arts. 26-28 y 42; Ley 2/2009, arts. 1 y 3; Ley 5/2015, Tít. III (titulización); RD 309/2020; RDGSJFP 18-3-2021 y 17-11-2021",
    "requisitos": "Crédito inmobiliario e hipotecario a consumidores: inscripción previa en el registro del Banco de España o autonómico, acreditada antes del RM. Titulización: fondos gestionados por sociedad gestora (SA, objeto exclusivo, CNMV). Factoring: delimitar o excluir",
    "clave": "ACR"
   },
@@ -395,7 +394,7 @@
    "codigos": "64.99",
    "actividad": "Swaps, opciones y coberturas; viatical settlements; capital-riesgo y clubes de inversión por cuenta propia; contraparte central; negociación por cuenta propia y agentes de valores y derivados por cuenta propia; negociación de cuentas a cobrar por cuenta propia; sociedades instrumentales de financiación distintas de la titulización; titulización de activos distintos de préstamos; emisión y negociación de criptoactivos con pasivo; cambio de moneda por cuenta propia",
    "legislacion": "Ley 6/2023; Regl. (UE) 648/2012; Ley 22/2014; Ley 5/2015, arts. 27 y 29; RD 309/2020; Ley 20/2015, art. 31; Regl. (UE) 2023/1114 (MiCA) y Ley 21/2011; Ley 10/2010, DA 2.ª y art. 1.6-7; RD 2660/1998; RDGSJFP 5-2-2020, 18-3-2021, 10-11-2021, 17-11-2021 y 16-12-2021",
-   "requisitos": "Excluir expresamente: servicios de inversión y agentes de valores (LMV), contraparte central (ECC autorizadas), capital-riesgo, titulización, viatical settlements, y factoring y sociedades instrumentales en lo reservado a EFC. Acreditar o excluir: criptoactivos con pasivo (MiCA), cambio de moneda virtual y custodia de monederos (Ley 10/2010) y divisas (Banco de España). Admisibles si se delimitan: inversión del patrimonio propio y compraventa de criptoactivos por cuenta propia. La RDGSJFP 18-3-2021 confirmó el defecto del 6499 porque comprende servicios financieros sujetos a la LMV y a otras leyes especiales, sin apreciar indeterminación, y ordenó la inscripción parcial (art. 63 RRM)",
+   "requisitos": "Excluir expresamente: servicios de inversión y agentes de valores (LMV), contraparte central (ECC autorizadas), capital-riesgo, titulización, viatical settlements, y factoring y sociedades instrumentales en lo reservado a EFC. Acreditar o excluir: criptoactivos con pasivo (MiCA), cambio de moneda virtual y custodia de monederos (Ley 10/2010) y cambio de divisas con el público como establecimiento de cambio (RD 2660/1998, Banco de España). Admisibles si se delimitan: inversión del patrimonio propio y compraventa por cuenta propia de valores, divisas y criptoactivos, y generación o minería de criptoactivos (RDGSJFP 16-12-2021). La RDGSJFP 18-3-2021 confirmó el defecto del 6499 porque comprende servicios financieros sujetos a la LMV y a otras leyes especiales, sin apreciar indeterminación, y ordenó la inscripción parcial (art. 63 RRM)",
    "clave": "EXP / ACR"
   },
   {
@@ -815,7 +814,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social comprende el cultivo de plantas medicinales y farmacéuticas (CNAE 01.28). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el cultivo de plantas para la elaboración de fármacos y narcóticos. No se acredita autorización alguna ni se excluyen esas actividades.",
-     "FUNDAMENTOS DE DERECHO. Primero.— El cultivo de plantas fiscalizadas (cannabis, adormidera, coca) requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 8 y 9 Ley 17/1967). Segundo.— La referencia a «plantas medicinales» sin concretar es indeterminada, tanto por la variedad de plantas que puede comprender como por la propia indeterminación del concepto de «planta medicinal», y puede abarcar productos sujetos a legislación especial (art. 51 RDLeg 1/2015). Deben concretarse las plantas cuyo cultivo constituye el objeto. Tercero.— Al tratarse de actividad sujeta a autorización, esta debe acreditarse antes de la inscripción; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGRN 19-10-2015; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+     "FUNDAMENTOS DE DERECHO. Primero.— El cultivo de plantas fiscalizadas (cannabis, adormidera, coca) requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 8 y 9 Ley 17/1967). Segundo.— La referencia a «plantas medicinales» sin concretar es indeterminada, tanto por la variedad de plantas que puede comprender como por la propia indeterminación del concepto de «planta medicinal», y puede abarcar productos sujetos a legislación especial (art. 51 RDLeg 1/2015). Deben concretarse las plantas cuyo cultivo constituye el objeto. Tercero.— Al tratarse de actividad sujeta a autorización, esta debe acreditarse antes de la inscripción; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGRN 19-10-2015; vid. RDGSJFP 17-11-2021)."
     ]
    }
   },
@@ -887,10 +886,6 @@
     {
      "clave": "EXP",
      "parte": null
-    },
-    {
-     "clave": "GEN",
-     "parte": null
     }
    ],
    "estudio": [
@@ -906,7 +901,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
      "HECHOS. Único.— El objeto social comprende la extracción de minerales de uranio y torio, su concentración y la fabricación de concentrado de uranio (CNAE 07.21), sin exclusión alguna.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La investigación y explotación de minerales radiactivos y las instalaciones del ciclo del combustible nuclear están sujetas a la Ley 25/1964, de Energía Nuclear, y al RD 1836/1999, con informe preceptivo del Consejo de Seguridad Nuclear. Segundo.— Desde la entrada en vigor de la Ley 7/2021, no se admiten nuevas solicitudes de exploración, investigación o explotación de minerales radiactivos en territorio nacional (art. 10). Tercero.— Debe excluirse expresamente la actividad o acreditarse el título habilitante (art. 84.1 RRM)."
+     "FUNDAMENTOS DE DERECHO. Primero.— La investigación y explotación de minerales radiactivos y las instalaciones del ciclo del combustible nuclear están sujetas a la Ley 25/1964, de Energía Nuclear, y al RD 1836/1999, con informe preceptivo del Consejo de Seguridad Nuclear. Segundo.— Desde la entrada en vigor de la Ley 7/2021, no se admiten nuevas solicitudes de exploración, investigación o explotación de minerales radiactivos en territorio nacional (art. 10). Tercero.— Al no admitirse nuevas solicitudes, no cabe acreditar título habilitante alguno. Debe excluirse expresamente la actividad."
     ]
    }
   },
@@ -1086,7 +1081,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social comprende la producción de sustancias farmacéuticas activas y el tratamiento de la sangre (CNAE 21.10). No se acredita autorización como laboratorio farmacéutico.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de principios activos y medicamentos requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 63 y ss. RDLeg 1/2015; RD 824/2010). Segundo.— El tratamiento de la sangre está sujeto al RD 1088/2005. Tercero.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de principios activos y medicamentos requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 63 y ss. RDLeg 1/2015; RD 824/2010). Segundo.— El tratamiento de la sangre está sujeto al RD 1088/2005. Tercero.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; vid., sobre la distribución mayorista, RDGSJFP 17-11-2021)."
     ]
    }
   },
@@ -1110,7 +1105,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social comprende la fabricación de medicamentos de uso humano y veterinario, incluidos vacunas, preparados homeopáticos y terapias avanzadas (CNAE 21.20). No se acredita autorización como laboratorio farmacéutico.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de medicamentos requiere autorización previa de la AEMPS y un director técnico (arts. 63 y ss. RDLeg 1/2015; RD 824/2010; RD 666/2023 para los veterinarios). Segundo.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de medicamentos requiere autorización previa de la AEMPS y un director técnico (arts. 63 y ss. RDLeg 1/2015; RD 824/2010; RD 666/2023 para los veterinarios). Segundo.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; vid., sobre la distribución mayorista, RDGSJFP 17-11-2021)."
     ]
    }
   },
@@ -1206,7 +1201,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
      "HECHOS. Único.— El objeto social comprende la fabricación de monedas (CNAE 32.11). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las de curso legal. No se excluye la moneda de curso legal.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La emisión de moneda metálica en euros corresponde a los Estados miembros, previa aprobación de su volumen por el Banco Central Europeo (art. 128.2 TFUE; Regl. (UE) 651/2012). En España la acuñación la realiza la Fábrica Nacional de Moneda y Timbre. Segundo.— Es actividad reservada al Estado que no puede integrar el objeto de una sociedad mercantil. Debe excluirse expresamente."
+     "FUNDAMENTOS DE DERECHO. Primero.— La emisión de moneda metálica en euros corresponde a los Estados miembros, previa aprobación de su volumen por el Banco Central Europeo (art. 128.2 TFUE; Regl. (UE) 651/2012). En España la acuñación la realiza la Fábrica Nacional de Moneda y Timbre. Segundo.— La acuñación de moneda de curso legal está reservada al Estado; la fabricación de monedas que no tienen curso legal (conmemorativas, de colección, fichas) es libre. Debe excluirse expresamente la moneda de curso legal."
     ]
    }
   },
@@ -2143,10 +2138,6 @@
    "estado": "gen",
    "claves": [
     {
-     "clave": "NOI",
-     "parte": "infraestructura estatal"
-    },
-    {
      "clave": "GEN",
      "parte": null
     }
@@ -2159,10 +2150,6 @@
   "52.23": {
    "estado": "gen",
    "claves": [
-    {
-     "clave": "NOI",
-     "parte": "infraestructura estatal"
-    },
     {
      "clave": "GEN",
      "parte": null
@@ -2433,7 +2420,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 64.92 «Otras actividades crediticias». Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el crédito al consumo, los préstamos para la compra de vivienda, la titulización de préstamos, el factoring y las casas de empeño. No se acredita inscripción en registro alguno.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La concesión de préstamos inmobiliarios a consumidores exige la inscripción previa del prestamista en el registro del Banco de España o de la comunidad autónoma (arts. 26 a 28 y 42 Ley 5/2019; arts. 1 y 3 Ley 2/2009). El Registro Mercantil debe denegar la inscripción de las entidades cuya actividad u objeto social resulten contrarios a esta reserva (art. 42.2 Ley 5/2019). En las actividades de la Ley 2/2009, la inscripción en el registro autonómico se exige «con carácter previo al inicio del ejercicio de su actividad» (art. 3.1). Segundo.— La titulización se realiza mediante fondos gestionados por sociedades gestoras autorizadas por la CNMV (Tít. III Ley 5/2015). Tercero.— La inscripción debe acreditarse antes de inscribir la sociedad; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGSJFP 18-3-2021, 17-11-2021 y 16-12-2021). En otro caso, deben excluirse expresamente."
+     "FUNDAMENTOS DE DERECHO. Primero.— La concesión de préstamos inmobiliarios a consumidores exige la inscripción previa del prestamista en el registro del Banco de España o de la comunidad autónoma (arts. 26 a 28 y 42 Ley 5/2019; arts. 1 y 3 Ley 2/2009). El Registro Mercantil debe denegar la inscripción de las entidades cuya actividad u objeto social resulten contrarios a esta reserva (art. 42.2 Ley 5/2019). En las actividades de la Ley 2/2009, la inscripción en el registro autonómico se exige «con carácter previo al inicio del ejercicio de su actividad» (art. 3.1). Segundo.— La titulización se realiza mediante fondos gestionados por sociedades gestoras autorizadas por la CNMV (Tít. III Ley 5/2015). Tercero.— La inscripción debe acreditarse antes de inscribir la sociedad; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGSJFP 18-3-2021 y 17-11-2021). En otro caso, deben excluirse expresamente."
     ]
    }
   },
@@ -2682,7 +2669,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en el asesoramiento en materia de inversión y la custodia de valores; actividad reservada a entidades autorizadas (ACR), en los servicios de pago, la intermediación de crédito y la custodia de criptoactivos.",
      "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 66.19. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la provisión de pagos, el asesoramiento en materia de inversión, el asesoramiento e intermediación de hipotecas y préstamos, los monederos digitales, la custodia de valores y la tokenización de activos. No se excluyen las actividades reservadas ni se acredita autorización.",
-     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento en materia de inversión y la custodia de valores están reservados a las empresas de servicios de inversión (arts. 125 y ss. Ley 6/2023; RDGRN 27-2-2019; RDGSJFP 25-5-2021). Deben excluirse expresamente. Segundo.— Requieren autorización o inscripción previa, que debe acreditarse antes de la inscripción (art. 84.1 RRM; RDGSJFP 17-11-2021 y 16-12-2021): los servicios de pago (art. 11 RDL 19/2018); la intermediación de crédito (Ley 5/2019; Ley 2/2009); la custodia de criptoactivos y monederos (Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). En otro caso, deben excluirse expresamente."
+     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento en materia de inversión y la custodia de valores están reservados a las empresas de servicios de inversión (arts. 125 y ss. Ley 6/2023; RDGRN 27-2-2019; RDGSJFP 25-5-2021). Deben excluirse expresamente. Segundo.— Requieren autorización o inscripción previa, que debe acreditarse antes de la inscripción (art. 84.1 RRM; RDGSJFP 17-11-2021): los servicios de pago (art. 11 RDL 19/2018); la intermediación de crédito (Ley 5/2019; Ley 2/2009); la custodia de criptoactivos y monederos (Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010; RDGSJFP 16-12-2021, en cuanto a la custodia de monederos). En otro caso, deben excluirse expresamente."
     ]
    }
   },
@@ -3233,7 +3220,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 82.99. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la negociación y el corretaje de criptoactivos sin pasivos y la emisión de vales. No se acredita autorización ni se excluyen estas actividades.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La prestación de servicios de criptoactivos por cuenta de terceros requiere autorización previa como proveedor (arts. 59 y ss. Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). Debe acreditarse antes de la inscripción o excluirse expresamente (art. 84.1 RRM; RDGSJFP 17-11-2021 y 16-12-2021). Segundo.— La emisión de vales no puede comprender la emisión de dinero electrónico, reservada a las entidades del art. 2 Ley 21/2011."
+     "FUNDAMENTOS DE DERECHO. Primero.— La prestación de servicios de criptoactivos por cuenta de terceros requiere autorización previa como proveedor (arts. 59 y ss. Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). Debe acreditarse antes de la inscripción o excluirse expresamente (art. 84.1 RRM; RDGSJFP 17-11-2021; la RDGSJFP 16-12-2021 lo declaró respecto del registro del Banco de España de la disposición adicional segunda Ley 10/2010, anterior al Regl. (UE) 2023/1114). Segundo.— La emisión de vales no puede comprender la emisión de dinero electrónico, reservada a las entidades del art. 2 Ley 21/2011."
     ]
    }
   },
