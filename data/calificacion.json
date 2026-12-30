@@ -1,11 +1,11 @@
 {
  "meta": {
-  "version": "2026-12-02",
+  "version": "2026-12-30",
   "autor": "Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid",
   "cifras": {
    "clases": 664,
-   "notas": 83,
-   "entradas_estudio": 101
+   "notas": 87,
+   "entradas_estudio": 105
   },
   "fuentes": {
    "ine": "INE, Clasificación Nacional de Actividades Económicas (CNAE-2025), enero de 2025"
@@ -18,9 +18,9 @@
    "tratamiento": "Sociedad profesional, o declaración expresa de sociedad de medios, de comunicación de ganancias o de intermediación. No basta la cláusula genérica (STS 18-7-2012)."
   },
   "GEN": {
-   "categoria": "Excluible con fórmula general",
+   "categoria": "Inscribible sin defecto",
    "cuando": "Autorización, licencia, comunicación o registro para ejercer, sin reserva de forma ni de objeto exclusivo, y sin doctrina que pida exclusión específica.",
-   "tratamiento": "Basta la cláusula general de exclusión o la de no iniciar la actividad sin cumplir los requisitos."
+   "tratamiento": "Inscribible sin defecto: el requisito administrativo se exige al iniciar la actividad. No cabe exigir cláusula de exclusión, ni expresa ni general."
   },
   "EXP": {
    "categoria": "Exclusión expresa",
@@ -49,16 +49,16 @@
   }
  },
  "clausulas": [
-  "GEN. «Quedan excluidas del objeto social todas aquellas actividades para cuyo ejercicio la Ley exija requisitos especiales que no queden cumplidos por esta Sociedad.»",
   "PRO. «Respecto de las actividades de [especificar], la sociedad actúa como sociedad de medios, de comunicación de ganancias o de intermediación.»",
   "EXP (LMV). «Quedan excluidos del objeto social los servicios y actividades de inversión y los servicios auxiliares reservados a las empresas de servicios de inversión por la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión.»",
-  "EXP (seguridad privada). «Quedan excluidas las conexiones a centrales receptoras de alarmas y a centros de control y videovigilancia.»"
+  "EXP (seguridad privada). «Quedan excluidas las conexiones a centrales receptoras de alarmas y a centros de control y videovigilancia.»",
+  "EXP (animales de compañía y silvestres). «Quedan excluidos la cría, la venta y la intermediación en la venta de perros, gatos y hurones y el comercio de animales silvestres en cautividad fuera de los supuestos admitidos en la Ley 7/2023, de 28 de marzo, a la que se sujeta la actividad respecto de los demás animales de compañía.» En la 46.23 cabe también limitar la actividad a los animales de producción. En la 01.48, si la sociedad va a criar animales de compañía, la redacción se sustituye por la acreditación de la inscripción en el Registro de Criadores (art. 54.1)."
  ],
  "alcance": [
   "Se recoge una nota de calificación por cada clase CNAE-2025 cuya inclusión en el objeto social de una SRL da lugar a defecto por legislación especial, en el orden del código.",
   "Supuesto de hecho común. Cada nota parte de un objeto social expresado por remisión a la clase CNAE, o con su descripción literal. Se supone que faltan la declaración, la exclusión o la acreditación que exige la norma. Si el título las contiene, la nota no procede o debe ajustarse.",
   "Fundamento común. En todas las notas son de aplicación los arts. 23 b) LSC y 178 RRM (determinación del objeto) y el art. 84.1 RRM (acreditación de requisitos de la legislación especial). Se citan en cada nota solo cuando son el fundamento principal.",
-  "Clases sin nota. No se redacta nota para las clases de exclusión por fórmula general (clave GEN). Su inclusión sin cláusula de salvaguarda no impide la inscripción, porque el requisito administrativo se exige al iniciar la actividad. Por la misma razón, en las clases mixtas la nota se limita a la parte que sí constituye defecto.",
+  "Clases sin nota. No se redacta nota para las clases inscribibles sin defecto (clave GEN). Su inclusión sin cláusula de salvaguarda no impide la inscripción, porque el requisito administrativo se exige al iniciar la actividad. Por la misma razón, en las clases mixtas la nota se limita a la parte que sí constituye defecto.",
   "Motivo del defecto. Tras el título de cada nota se indica el motivo del defecto con la clave correspondiente. En las clases mixtas se indica la parte de la clase a la que afecta cada motivo."
  ],
  "estudio": [
@@ -75,6 +75,13 @@
    "legislacion": "Ley 17/1967, arts. 8-9; RDLeg 1/2015, art. 51; RDGRN 19-10-2015",
    "requisitos": "Autorización previa de la AEMPS para cannabis, adormidera y demás plantas fiscalizadas. Plantas medicinales: solo si se concretan y sin finalidad terapéutica",
    "clave": "ACR"
+  },
+  {
+   "codigos": "01.48",
+   "actividad": "Cría y reproducción de animales de compañía, como gatos y perros",
+   "legislacion": "Ley 7/2023, arts. 11, 27.k, 52.1, 53, 54 y 75.f",
+   "requisitos": "Cría reservada a personas inscritas en el Registro de Criadores de Animales de Compañía; la inscripción es la autorización. Explotación ganadera y apicultura: fuera de la Ley 7/2023",
+   "clave": "EXP (animales de compañía) / GEN"
   },
   {
    "codigos": "05.10 a 08.99",
@@ -95,7 +102,7 @@
    "actividad": "Extracción de uranio y torio; concentrado (yellowcake)",
    "legislacion": "Ley 25/1964, de Energía Nuclear; Ley 7/2021, art. 10; RD 1836/1999",
    "requisitos": "No se admiten nuevas solicitudes sobre minerales radiactivos. Instalaciones del ciclo: autorización ministerial e informe del CSN",
-   "clave": "EXP (recomendada)"
+   "clave": "EXP (exclusión expresa obligatoria)"
   },
   {
    "codigos": "11.01",
@@ -135,7 +142,7 @@
   {
    "codigos": "21.10 y 21.20",
    "actividad": "Principios activos y medicamentos de uso humano y veterinario, incluidos homeopáticos y terapias avanzadas",
-   "legislacion": "RDLeg 1/2015 (LGURMPS), arts. 63 y ss.; RD 824/2010; RD 666/2023; RDGSJFP 17-11-2021",
+   "legislacion": "RDLeg 1/2015 (LGURMPS), arts. 63 y ss.; RD 824/2010; RD 666/2023; vid., sobre la distribución mayorista, RDGSJFP 17-11-2021",
    "requisitos": "Autorización previa de la AEMPS como laboratorio farmacéutico; director técnico",
    "clave": "ACR"
   },
@@ -231,6 +238,20 @@
    "clave": "GEN"
   },
   {
+   "codigos": "46.11",
+   "actividad": "Intermediación en el comercio al por mayor de animales vivos",
+   "legislacion": "Ley 7/2023, arts. 11, 25.h, 32, 52, 55.1 y 75.f",
+   "requisitos": "Perros, gatos y hurones: venta sin intermediarios. Fauna silvestre en cautividad: comercio prohibido salvo supuestos legales. Animales de producción: fuera de la Ley 7/2023",
+   "clave": "EXP (animales de compañía y silvestres en cautividad) / GEN"
+  },
+  {
+   "codigos": "46.23",
+   "actividad": "Comercio al por mayor de animales vivos, incluidas las mascotas",
+   "legislacion": "Ley 7/2023, arts. 11, 25.h, 32, 52 a 55 y 75.f; Ley 42/2007 (fauna silvestre)",
+   "requisitos": "Perros, gatos y hurones: venta solo directa por criador registrado, sin intermediarios. Fauna silvestre en cautividad: comercio prohibido salvo supuestos legales. Animales de producción: fuera de la Ley 7/2023",
+   "clave": "EXP (animales de compañía y silvestres en cautividad) / GEN (animales de producción)"
+  },
+  {
    "codigos": "46.46",
    "actividad": "Comercio al por mayor de medicamentos de uso humano y veterinario, productos sanitarios y ópticos",
    "legislacion": "RDLeg 1/2015 (distribución); RD 782/2013; RD 666/2023; RD 192/2023",
@@ -266,6 +287,13 @@
    "clave": "GEN / PRO (optometría)"
   },
   {
+   "codigos": "47.76",
+   "actividad": "Comercio al por menor de mascotas",
+   "legislacion": "Ley 7/2023, arts. 11, 25.h, 32, 52, 55 a 57 y 75.f; disposición transitoria cuarta",
+   "requisitos": "Perros, gatos y hurones: prohibida su venta en tiendas. Demás animales de compañía: venta admitida con los requisitos de los arts. 52 y 55 a 57. Flores, plantas, alimentos y productos: fuera de la Ley 7/2023",
+   "clave": "EXP (animales de compañía y silvestres en cautividad) / GEN"
+  },
+  {
    "codigos": "49.11 a 49.20",
    "actividad": "Transporte ferroviario de viajeros y mercancías",
    "legislacion": "Ley 38/2015, del Sector Ferroviario",
@@ -298,7 +326,7 @@
    "actividad": "Peajes, terminales, aeropuertos, control del tránsito aéreo, handling",
    "legislacion": "RDL 8/2014 (red Aena); Ley 9/2010 (servicios de navegación aérea); RD 1161/1999",
    "requisitos": "Red aeroportuaria estatal reservada a Aena; proveedores de navegación aérea certificados; handling con licencia",
-   "clave": "GEN (infraestructura estatal: NOI)"
+   "clave": "GEN"
   },
   {
    "codigos": "52.26",
@@ -387,7 +415,7 @@
   {
    "codigos": "64.92",
    "actividad": "Crédito fuera del sistema bancario: consumo, hipotecario, factoring, titulización de préstamos, casas de empeño",
-   "legislacion": "Ley 5/2019, arts. 26-28 y 42; Ley 2/2009, arts. 1 y 3; Ley 5/2015, Tít. III (titulización); RD 309/2020; RDGSJFP 18-3-2021, 17-11-2021 y 16-12-2021",
+   "legislacion": "Ley 5/2019, arts. 26-28 y 42; Ley 2/2009, arts. 1 y 3; Ley 5/2015, Tít. III (titulización); RD 309/2020; RDGSJFP 18-3-2021 y 17-11-2021",
    "requisitos": "Crédito inmobiliario e hipotecario a consumidores: inscripción previa en el registro del Banco de España o autonómico, acreditada antes del RM. Titulización: fondos gestionados por sociedad gestora (SA, objeto exclusivo, CNMV). Factoring: delimitar o excluir",
    "clave": "ACR"
   },
@@ -395,7 +423,7 @@
    "codigos": "64.99",
    "actividad": "Swaps, opciones y coberturas; viatical settlements; capital-riesgo y clubes de inversión por cuenta propia; contraparte central; negociación por cuenta propia y agentes de valores y derivados por cuenta propia; negociación de cuentas a cobrar por cuenta propia; sociedades instrumentales de financiación distintas de la titulización; titulización de activos distintos de préstamos; emisión y negociación de criptoactivos con pasivo; cambio de moneda por cuenta propia",
    "legislacion": "Ley 6/2023; Regl. (UE) 648/2012; Ley 22/2014; Ley 5/2015, arts. 27 y 29; RD 309/2020; Ley 20/2015, art. 31; Regl. (UE) 2023/1114 (MiCA) y Ley 21/2011; Ley 10/2010, DA 2.ª y art. 1.6-7; RD 2660/1998; RDGSJFP 5-2-2020, 18-3-2021, 10-11-2021, 17-11-2021 y 16-12-2021",
-   "requisitos": "Excluir expresamente: servicios de inversión y agentes de valores (LMV), contraparte central (ECC autorizadas), capital-riesgo, titulización, viatical settlements, y factoring y sociedades instrumentales en lo reservado a EFC. Acreditar o excluir: criptoactivos con pasivo (MiCA), cambio de moneda virtual y custodia de monederos (Ley 10/2010) y divisas (Banco de España). Admisibles si se delimitan: inversión del patrimonio propio y compraventa de criptoactivos por cuenta propia. La RDGSJFP 18-3-2021 confirmó el defecto del 6499 porque comprende servicios financieros sujetos a la LMV y a otras leyes especiales, sin apreciar indeterminación, y ordenó la inscripción parcial (art. 63 RRM)",
+   "requisitos": "Excluir expresamente: servicios de inversión y agentes de valores (LMV), contraparte central (ECC autorizadas), capital-riesgo, titulización, viatical settlements, y factoring y sociedades instrumentales en lo reservado a EFC. Acreditar o excluir: criptoactivos con pasivo (MiCA), cambio de moneda virtual y custodia de monederos (Ley 10/2010) y cambio de divisas con el público como establecimiento de cambio (RD 2660/1998, Banco de España). Admisibles si se delimitan: inversión del patrimonio propio y compraventa por cuenta propia de valores, divisas y criptoactivos, y generación o minería de criptoactivos (RDGSJFP 16-12-2021). La RDGSJFP 18-3-2021 confirmó el defecto del 6499 porque comprende servicios financieros sujetos a la LMV y a otras leyes especiales, sin apreciar indeterminación, y ordenó la inscripción parcial (art. 63 RRM)",
    "clave": "EXP / ACR"
   },
   {
@@ -815,7 +843,36 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social comprende el cultivo de plantas medicinales y farmacéuticas (CNAE 01.28). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el cultivo de plantas para la elaboración de fármacos y narcóticos. No se acredita autorización alguna ni se excluyen esas actividades.",
-     "FUNDAMENTOS DE DERECHO. Primero.— El cultivo de plantas fiscalizadas (cannabis, adormidera, coca) requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 8 y 9 Ley 17/1967). Segundo.— La referencia a «plantas medicinales» sin concretar es indeterminada, tanto por la variedad de plantas que puede comprender como por la propia indeterminación del concepto de «planta medicinal», y puede abarcar productos sujetos a legislación especial (art. 51 RDLeg 1/2015). Deben concretarse las plantas cuyo cultivo constituye el objeto. Tercero.— Al tratarse de actividad sujeta a autorización, esta debe acreditarse antes de la inscripción; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGRN 19-10-2015; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+     "FUNDAMENTOS DE DERECHO. Primero.— El cultivo de plantas fiscalizadas (cannabis, adormidera, coca) requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 8 y 9 Ley 17/1967). Segundo.— La referencia a «plantas medicinales» sin concretar es indeterminada, tanto por la variedad de plantas que puede comprender como por la propia indeterminación del concepto de «planta medicinal», y puede abarcar productos sujetos a legislación especial (art. 51 RDLeg 1/2015). Deben concretarse las plantas cuyo cultivo constituye el objeto. Tercero.— Al tratarse de actividad sujeta a autorización, esta debe acreditarse antes de la inscripción; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGRN 19-10-2015; vid. RDGSJFP 17-11-2021)."
+    ]
+   }
+  },
+  "01.48": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": "cría de animales de compañía"
+    },
+    {
+     "clave": "GEN",
+     "parte": "resto"
+    }
+   ],
+   "estudio": [
+    2
+   ],
+   "nota": {
+    "titulo": "Otras explotaciones de ganado",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en la cría y reproducción de animales de compañía. El resto de la clase no da lugar a defecto.",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en la cría y reproducción de animales de compañía. El resto de la clase no da lugar a defecto.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 01.48. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la cría y reproducción de animales de compañía, excepto peces, como gatos y perros, aves y hámsteres. No se acredita la inscripción como criador ni se excluye esta actividad.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La cría de animales de compañía solo puede realizarse por personas inscritas en el Registro de Criadores de Animales de Compañía, y la inscripción, una vez validada por la Administración, constituye la autorización para la actividad (arts. 53.1 y 54.1 Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales). Segundo.— Están prohibidas la cría comercial por criadores no inscritos (art. 27.k) y la cría como animales de compañía de los no incluidos en el listado positivo (art. 52.1, con el régimen de las disposiciones transitorias segunda y quinta hasta su aprobación). La cría con fines comerciales por personas no autorizadas es infracción muy grave (art. 75.f). Tercero.— Se suspende la inscripción de esta actividad en tanto no se excluya expresamente la cría de animales de compañía o se acredite la inscripción en el Registro de Criadores (art. 84.1 RRM).",
+     "OBSERVACIÓN. Para inscribirse en los registros del Sistema Central de Registros para la Protección Animal es requisito no estar inhabilitado, penal o administrativamente, para el ejercicio de profesión, oficio o comercio relacionado con animales (art. 11 Ley 7/2023). La inhabilitación puede imponerse también como sanción accesoria (art. 77.1.f). Se advierte de ello a la sociedad; no es un extremo que deba acreditarse para la inscripción en el Registro Mercantil."
     ]
    }
   },
@@ -828,7 +885,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "05.20": {
@@ -840,7 +897,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "06.10": {
@@ -852,8 +909,8 @@
     }
    ],
    "estudio": [
-    2,
-    3
+    3,
+    4
    ]
   },
   "06.20": {
@@ -865,8 +922,8 @@
     }
    ],
    "estudio": [
-    2,
-    3
+    3,
+    4
    ]
   },
   "07.10": {
@@ -878,7 +935,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "07.21": {
@@ -887,15 +944,11 @@
     {
      "clave": "EXP",
      "parte": null
-    },
-    {
-     "clave": "GEN",
-     "parte": null
     }
    ],
    "estudio": [
-    2,
-    4
+    3,
+    5
    ],
    "nota": {
     "titulo": "Extracción de minerales de uranio y torio",
@@ -906,7 +959,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
      "HECHOS. Único.— El objeto social comprende la extracción de minerales de uranio y torio, su concentración y la fabricación de concentrado de uranio (CNAE 07.21), sin exclusión alguna.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La investigación y explotación de minerales radiactivos y las instalaciones del ciclo del combustible nuclear están sujetas a la Ley 25/1964, de Energía Nuclear, y al RD 1836/1999, con informe preceptivo del Consejo de Seguridad Nuclear. Segundo.— Desde la entrada en vigor de la Ley 7/2021, no se admiten nuevas solicitudes de exploración, investigación o explotación de minerales radiactivos en territorio nacional (art. 10). Tercero.— Debe excluirse expresamente la actividad o acreditarse el título habilitante (art. 84.1 RRM)."
+     "FUNDAMENTOS DE DERECHO. Primero.— La investigación y explotación de minerales radiactivos y las instalaciones del ciclo del combustible nuclear están sujetas a la Ley 25/1964, de Energía Nuclear, y al RD 1836/1999, con informe preceptivo del Consejo de Seguridad Nuclear. Segundo.— Desde la entrada en vigor de la Ley 7/2021, no se admiten nuevas solicitudes de exploración, investigación o explotación de minerales radiactivos en territorio nacional (art. 10). Tercero.— Al no admitirse nuevas solicitudes, no cabe acreditar título habilitante alguno. Debe excluirse expresamente la actividad."
     ]
    }
   },
@@ -919,7 +972,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "08.11": {
@@ -931,7 +984,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "08.12": {
@@ -943,7 +996,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "08.91": {
@@ -955,7 +1008,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "08.92": {
@@ -967,7 +1020,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "08.93": {
@@ -979,7 +1032,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "08.99": {
@@ -991,7 +1044,7 @@
     }
    ],
    "estudio": [
-    2
+    3
    ]
   },
   "11.01": {
@@ -1003,7 +1056,7 @@
     }
    ],
    "estudio": [
-    5
+    6
    ]
   },
   "12.00": {
@@ -1015,7 +1068,7 @@
     }
    ],
    "estudio": [
-    6
+    7
    ]
   },
   "20.13": {
@@ -1027,7 +1080,7 @@
     }
    ],
    "estudio": [
-    7
+    8
    ],
    "nota": {
     "titulo": "Fabricación de otros productos básicos de química inorgánica",
@@ -1051,7 +1104,7 @@
     }
    ],
    "estudio": [
-    8
+    9
    ]
   },
   "20.59": {
@@ -1063,7 +1116,7 @@
     }
    ],
    "estudio": [
-    9
+    10
    ]
   },
   "21.10": {
@@ -1075,7 +1128,7 @@
     }
    ],
    "estudio": [
-    10
+    11
    ],
    "nota": {
     "titulo": "Fabricación de productos farmacéuticos de base",
@@ -1086,7 +1139,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social comprende la producción de sustancias farmacéuticas activas y el tratamiento de la sangre (CNAE 21.10). No se acredita autorización como laboratorio farmacéutico.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de principios activos y medicamentos requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 63 y ss. RDLeg 1/2015; RD 824/2010). Segundo.— El tratamiento de la sangre está sujeto al RD 1088/2005. Tercero.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de principios activos y medicamentos requiere autorización previa de la Agencia Española de Medicamentos y Productos Sanitarios (arts. 63 y ss. RDLeg 1/2015; RD 824/2010). Segundo.— El tratamiento de la sangre está sujeto al RD 1088/2005. Tercero.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; vid., sobre la distribución mayorista, RDGSJFP 17-11-2021)."
     ]
    }
   },
@@ -1099,7 +1152,7 @@
     }
    ],
    "estudio": [
-    10
+    11
    ],
    "nota": {
     "titulo": "Fabricación de especialidades farmacéuticas",
@@ -1110,7 +1163,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social comprende la fabricación de medicamentos de uso humano y veterinario, incluidos vacunas, preparados homeopáticos y terapias avanzadas (CNAE 21.20). No se acredita autorización como laboratorio farmacéutico.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de medicamentos requiere autorización previa de la AEMPS y un director técnico (arts. 63 y ss. RDLeg 1/2015; RD 824/2010; RD 666/2023 para los veterinarios). Segundo.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; sobre la acreditación previa, RDGSJFP 17-11-2021)."
+     "FUNDAMENTOS DE DERECHO. Primero.— La fabricación de medicamentos requiere autorización previa de la AEMPS y un director técnico (arts. 63 y ss. RDLeg 1/2015; RD 824/2010; RD 666/2023 para los veterinarios). Segundo.— La autorización debe acreditarse antes de la inscripción, o excluirse expresamente la actividad (art. 84.1 RRM; vid., sobre la distribución mayorista, RDGSJFP 17-11-2021)."
     ]
    }
   },
@@ -1123,7 +1176,7 @@
     }
    ],
    "estudio": [
-    7
+    8
    ],
    "nota": {
     "titulo": "Procesamiento de combustibles nucleares",
@@ -1147,7 +1200,7 @@
     }
    ],
    "estudio": [
-    11
+    12
    ]
   },
   "30.13": {
@@ -1159,7 +1212,7 @@
     }
    ],
    "estudio": [
-    11
+    12
    ]
   },
   "30.32": {
@@ -1171,7 +1224,7 @@
     }
    ],
    "estudio": [
-    11
+    12
    ]
   },
   "30.40": {
@@ -1183,7 +1236,7 @@
     }
    ],
    "estudio": [
-    11
+    12
    ]
   },
   "32.11": {
@@ -1195,7 +1248,7 @@
     }
    ],
    "estudio": [
-    12
+    13
    ],
    "nota": {
     "titulo": "Fabricación de monedas",
@@ -1206,7 +1259,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP).",
      "HECHOS. Único.— El objeto social comprende la fabricación de monedas (CNAE 32.11). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, las de curso legal. No se excluye la moneda de curso legal.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La emisión de moneda metálica en euros corresponde a los Estados miembros, previa aprobación de su volumen por el Banco Central Europeo (art. 128.2 TFUE; Regl. (UE) 651/2012). En España la acuñación la realiza la Fábrica Nacional de Moneda y Timbre. Segundo.— Es actividad reservada al Estado que no puede integrar el objeto de una sociedad mercantil. Debe excluirse expresamente."
+     "FUNDAMENTOS DE DERECHO. Primero.— La emisión de moneda metálica en euros corresponde a los Estados miembros, previa aprobación de su volumen por el Banco Central Europeo (art. 128.2 TFUE; Regl. (UE) 651/2012). En España la acuñación la realiza la Fábrica Nacional de Moneda y Timbre. Segundo.— La acuñación de moneda de curso legal está reservada al Estado; la fabricación de monedas que no tienen curso legal (conmemorativas, de colección, fichas) es libre. Debe excluirse expresamente la moneda de curso legal."
     ]
    }
   },
@@ -1219,7 +1272,7 @@
     }
    ],
    "estudio": [
-    13
+    14
    ]
   },
   "35.11": {
@@ -1235,7 +1288,7 @@
     }
    ],
    "estudio": [
-    14
+    15
    ],
    "nota": {
     "titulo": "Producción de energía eléctrica a partir de fuentes no renovables",
@@ -1259,7 +1312,7 @@
     }
    ],
    "estudio": [
-    14
+    15
    ]
   },
   "35.13": {
@@ -1271,7 +1324,7 @@
     }
    ],
    "estudio": [
-    15
+    16
    ],
    "nota": {
     "titulo": "Transporte de energía eléctrica",
@@ -1295,7 +1348,7 @@
     }
    ],
    "estudio": [
-    16
+    17
    ],
    "nota": {
     "titulo": "Distribución de energía eléctrica",
@@ -1319,7 +1372,7 @@
     }
    ],
    "estudio": [
-    17
+    18
    ]
   },
   "35.22": {
@@ -1331,7 +1384,7 @@
     }
    ],
    "estudio": [
-    18
+    19
    ],
    "nota": {
     "titulo": "Distribución por tubería de combustibles gaseosos",
@@ -1355,7 +1408,7 @@
     }
    ],
    "estudio": [
-    19
+    20
    ]
   },
   "35.40": {
@@ -1367,7 +1420,7 @@
     }
    ],
    "estudio": [
-    19
+    20
    ]
   },
   "36.00": {
@@ -1379,7 +1432,7 @@
     }
    ],
    "estudio": [
-    20
+    21
    ]
   },
   "38.11": {
@@ -1391,7 +1444,7 @@
     }
    ],
    "estudio": [
-    21
+    22
    ]
   },
   "38.12": {
@@ -1407,8 +1460,8 @@
     }
    ],
    "estudio": [
-    21,
-    22
+    22,
+    23
    ],
    "nota": {
     "titulo": "Recogida de residuos peligrosos",
@@ -1432,7 +1485,7 @@
     }
    ],
    "estudio": [
-    21
+    22
    ]
   },
   "38.22": {
@@ -1444,7 +1497,7 @@
     }
    ],
    "estudio": [
-    21
+    22
    ]
   },
   "38.23": {
@@ -1456,7 +1509,7 @@
     }
    ],
    "estudio": [
-    21
+    22
    ]
   },
   "38.31": {
@@ -1468,7 +1521,7 @@
     }
    ],
    "estudio": [
-    21
+    22
    ]
   },
   "38.32": {
@@ -1480,7 +1533,7 @@
     }
    ],
    "estudio": [
-    21
+    22
    ]
   },
   "38.33": {
@@ -1492,7 +1545,7 @@
     }
    ],
    "estudio": [
-    21
+    22
    ]
   },
   "41.01": {
@@ -1504,7 +1557,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "41.02": {
@@ -1516,7 +1569,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "42.11": {
@@ -1528,7 +1581,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "42.12": {
@@ -1540,7 +1593,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "42.13": {
@@ -1552,7 +1605,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "42.21": {
@@ -1564,7 +1617,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "42.22": {
@@ -1576,7 +1629,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "42.91": {
@@ -1588,7 +1641,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "42.99": {
@@ -1600,7 +1653,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.11": {
@@ -1612,7 +1665,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.12": {
@@ -1624,7 +1677,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.13": {
@@ -1636,7 +1689,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.21": {
@@ -1648,7 +1701,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.22": {
@@ -1660,7 +1713,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.23": {
@@ -1672,7 +1725,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.24": {
@@ -1684,7 +1737,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.31": {
@@ -1696,7 +1749,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.32": {
@@ -1708,7 +1761,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.33": {
@@ -1720,7 +1773,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.34": {
@@ -1732,7 +1785,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.35": {
@@ -1744,7 +1797,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.41": {
@@ -1756,7 +1809,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.42": {
@@ -1768,7 +1821,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.50": {
@@ -1780,7 +1833,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.60": {
@@ -1792,7 +1845,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.91": {
@@ -1804,7 +1857,7 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
   },
   "43.99": {
@@ -1816,8 +1869,66 @@
     }
    ],
    "estudio": [
-    23
+    24
    ]
+  },
+  "46.11": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": "animales de compañía y silvestres en cautividad"
+    },
+    {
+     "clave": "GEN",
+     "parte": "animales de producción"
+    }
+   ],
+   "estudio": [
+    25
+   ],
+   "nota": {
+    "titulo": "Actividades de intermediarios del comercio al por mayor de materias primas agrarias, animales vivos, materias primas textiles y productos semielaborados",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en la intermediación en el comercio de animales de compañía y de animales silvestres en cautividad. El resto de la clase no da lugar a defecto.",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en la intermediación en el comercio de animales de compañía y de animales silvestres en cautividad. El resto de la clase no da lugar a defecto.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 46.11, cuyo título comprende las actividades de intermediarios del comercio al por mayor de animales vivos. El objeto no se remite a la Ley 7/2023 ni excluye las actividades que esta prohíbe o reserva.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La venta de perros, gatos y hurones solo puede realizarse directamente desde la persona criadora registrada, sin la intervención de intermediarios (art. 55.1 Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales). La intermediación en su venta está, por tanto, prohibida. Segundo.— Respecto de los demás animales de compañía, se prohíbe la transmisión como tales de los no incluidos en el listado positivo (art. 52.1, con el régimen de las disposiciones transitorias segunda y quinta hasta su aprobación) y la venta de los no identificados conforme a la normativa vigente (art. 55.4). Tercero.— Está prohibido el comercio de animales de fauna silvestre en cautividad fuera de los supuestos admitidos en la ley (art. 32.1) y, en particular, el de aves fringílidas capturadas del medio natural con infracción de la Ley 42/2007 (art. 25.h). Cuarto.— La expresión genérica «animales vivos» comprende actividades prohibidas por la legislación especial (art. 84.1 RRM; arts. 1271 y 1275 CC). Se suspende la inscripción de esta actividad en tanto no se delimite por remisión a la Ley 7/2023, con exclusión expresa de lo que esta prohíbe o reserva, o se limite a los animales de producción, a los que la ley no se aplica (art. 1.3.b).",
+     "OBSERVACIÓN. Para inscribirse en los registros del Sistema Central de Registros para la Protección Animal es requisito no estar inhabilitado, penal o administrativamente, para el ejercicio de profesión, oficio o comercio relacionado con animales (art. 11 Ley 7/2023). La inhabilitación puede imponerse también como sanción accesoria (art. 77.1.f). Se advierte de ello a la sociedad; no es un extremo que deba acreditarse para la inscripción en el Registro Mercantil."
+    ]
+   }
+  },
+  "46.23": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": "animales de compañía y silvestres en cautividad"
+    },
+    {
+     "clave": "GEN",
+     "parte": "animales de producción"
+    }
+   ],
+   "estudio": [
+    26
+   ],
+   "nota": {
+    "titulo": "Comercio al por mayor de animales vivos",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en el comercio de animales de compañía y de animales silvestres en cautividad. El comercio de animales de producción no da lugar a defecto.",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en el comercio de animales de compañía y de animales silvestres en cautividad. El comercio de animales de producción no da lugar a defecto.",
+     "HECHOS. Único.— El objeto social comprende el comercio al por mayor de animales vivos (CNAE 46.23). Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el comercio al por mayor de mascotas. El objeto no se remite a la Ley 7/2023 ni excluye las actividades que esta prohíbe o reserva.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales, en vigor desde el 29 de septiembre de 2023, regula la cría y la venta de animales de compañía y el comercio de animales silvestres en cautividad. La expresión «animales vivos», sin distinción, comprende unos y otros. Segundo.— La cría de animales de compañía solo puede realizarse por personas inscritas en el Registro de Criadores de Animales de Compañía, inscripción que constituye la autorización para su actividad (arts. 53.1 y 54.1). La venta de perros, gatos y hurones solo puede realizarse directamente desde la persona criadora registrada, sin la intervención de intermediarios (art. 55.1), y está prohibida en tiendas (art. 75.f y disposición transitoria cuarta). No cabe, por tanto, su comercio al por mayor por quien no sea su criador registrado. Tercero.— Respecto de los demás animales de compañía, se prohíbe la transmisión como tales de los no incluidos en el listado positivo (art. 52.1, con el régimen de las disposiciones transitorias segunda y quinta hasta su aprobación) y la venta de los no identificados conforme a la normativa vigente; los que carezcan de sistema de identificación individual solo pueden venderse en tiendas de animales de compañía (art. 55.4). Cuarto.— Está prohibido el comercio de animales de fauna silvestre en cautividad fuera de los supuestos admitidos en la ley (art. 32.1) y, en particular, el de aves fringílidas capturadas del medio natural con infracción de la Ley 42/2007 (art. 25.h). Quinto.— El comercio de animales por personas no autorizadas y la venta de perros, gatos y hurones en tiendas son infracciones muy graves (art. 75.f). La expresión genérica comprende así actividades prohibidas o reservadas por la legislación especial (art. 84.1 RRM; arts. 1271 y 1275 CC). Se suspende la inscripción de esta actividad en tanto no se delimite por remisión a la Ley 7/2023, con exclusión expresa de lo que esta prohíbe o reserva, o se limite a los animales de producción, a los que la ley no se aplica (art. 1.3.b).",
+     "OBSERVACIÓN. Para inscribirse en los registros del Sistema Central de Registros para la Protección Animal es requisito no estar inhabilitado, penal o administrativamente, para el ejercicio de profesión, oficio o comercio relacionado con animales (art. 11 Ley 7/2023). La inhabilitación puede imponerse también como sanción accesoria (art. 77.1.f). Se advierte de ello a la sociedad; no es un extremo que deba acreditarse para la inscripción en el Registro Mercantil."
+    ]
+   }
   },
   "46.35": {
    "estado": "gen",
@@ -1828,7 +1939,7 @@
     }
    ],
    "estudio": [
-    6
+    7
    ]
   },
   "46.46": {
@@ -1844,7 +1955,7 @@
     }
    ],
    "estudio": [
-    24
+    27
    ],
    "nota": {
     "titulo": "Comercio al por mayor de productos farmacéuticos y médicos",
@@ -1868,7 +1979,7 @@
     }
    ],
    "estudio": [
-    25
+    28
    ],
    "nota": {
     "titulo": "Comercio al por menor de productos de tabaco",
@@ -1892,7 +2003,7 @@
     }
    ],
    "estudio": [
-    26
+    29
    ]
   },
   "47.73": {
@@ -1904,7 +2015,7 @@
     }
    ],
    "estudio": [
-    27
+    30
    ],
    "nota": {
     "titulo": "Comercio al por menor de productos farmacéuticos",
@@ -1932,7 +2043,7 @@
     }
    ],
    "estudio": [
-    28
+    31
    ],
    "nota": {
     "titulo": "Comercio al por menor de artículos médicos y ortopédicos",
@@ -1947,6 +2058,35 @@
     ]
    }
   },
+  "47.76": {
+   "estado": "defecto",
+   "claves": [
+    {
+     "clave": "EXP",
+     "parte": "animales de compañía y silvestres en cautividad"
+    },
+    {
+     "clave": "GEN",
+     "parte": "resto"
+    }
+   ],
+   "estudio": [
+    32
+   ],
+   "nota": {
+    "titulo": "Comercio al por menor de flores, plantas, fertilizantes, animales de compañía y alimentos para estos",
+    "motivo": "Actividad reservada a entidades autorizadas (EXP), en el comercio de animales de compañía y de animales silvestres en cautividad. El resto de la clase no da lugar a defecto.",
+    "claves": [
+     "EXP"
+    ],
+    "parrafos": [
+     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en el comercio de animales de compañía y de animales silvestres en cautividad. El resto de la clase no da lugar a defecto.",
+     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 47.76. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el comercio al por menor de mascotas. El objeto no se remite a la Ley 7/2023 ni excluye las actividades que esta prohíbe o reserva.",
+     "FUNDAMENTOS DE DERECHO. Primero.— La venta de perros, gatos y hurones solo puede realizarse directamente desde la persona criadora registrada, sin la intervención de intermediarios (art. 55.1 Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales). Su venta en tiendas de animales es infracción muy grave (art. 75.f), y el plazo de que estas dispusieron para cesar en ella, de doce meses desde la entrada en vigor de la ley, ha transcurrido (disposición transitoria cuarta). Segundo.— La venta en tiendas de los demás animales de compañía es admisible con sujeción a los arts. 52 y 55 a 57: se prohíbe la transmisión como tales de los no incluidos en el listado positivo (art. 52.1, con el régimen de las disposiciones transitorias segunda y quinta hasta su aprobación) y la venta de los no identificados conforme a la normativa vigente (art. 55.4), así como la venta directa a través de internet (art. 57.1). Tercero.— Está prohibido el comercio de animales de fauna silvestre en cautividad fuera de los supuestos admitidos en la ley (art. 32.1) y, en particular, el de aves fringílidas capturadas del medio natural con infracción de la Ley 42/2007 (art. 25.h). Cuarto.— La expresión genérica comprende actividades prohibidas por la legislación especial (art. 84.1 RRM; arts. 1271 y 1275 CC). Se suspende la inscripción de esta actividad en tanto no se delimite por remisión a la Ley 7/2023, con exclusión expresa de lo que esta prohíbe o reserva, o se excluya el comercio de animales.",
+     "OBSERVACIÓN. Para inscribirse en los registros del Sistema Central de Registros para la Protección Animal es requisito no estar inhabilitado, penal o administrativamente, para el ejercicio de profesión, oficio o comercio relacionado con animales (art. 11 Ley 7/2023). La inhabilitación puede imponerse también como sanción accesoria (art. 77.1.f). Se advierte de ello a la sociedad; no es un extremo que deba acreditarse para la inscripción en el Registro Mercantil."
+    ]
+   }
+  },
   "49.11": {
    "estado": "gen",
    "claves": [
@@ -1956,7 +2096,7 @@
     }
    ],
    "estudio": [
-    29
+    33
    ]
   },
   "49.12": {
@@ -1968,7 +2108,7 @@
     }
    ],
    "estudio": [
-    29
+    33
    ]
   },
   "49.20": {
@@ -1980,7 +2120,7 @@
     }
    ],
    "estudio": [
-    29
+    33
    ]
   },
   "49.31": {
@@ -1992,7 +2132,7 @@
     }
    ],
    "estudio": [
-    30
+    34
    ]
   },
   "49.32": {
@@ -2004,7 +2144,7 @@
     }
    ],
    "estudio": [
-    30
+    34
    ]
   },
   "49.33": {
@@ -2016,7 +2156,7 @@
     }
    ],
    "estudio": [
-    30
+    34
    ]
   },
   "49.34": {
@@ -2028,7 +2168,7 @@
     }
    ],
    "estudio": [
-    30
+    34
    ]
   },
   "49.39": {
@@ -2040,7 +2180,7 @@
     }
    ],
    "estudio": [
-    30
+    34
    ]
   },
   "49.41": {
@@ -2052,7 +2192,7 @@
     }
    ],
    "estudio": [
-    30
+    34
    ]
   },
   "49.42": {
@@ -2064,7 +2204,7 @@
     }
    ],
    "estudio": [
-    30
+    34
    ]
   },
   "50.10": {
@@ -2076,7 +2216,7 @@
     }
    ],
    "estudio": [
-    31
+    35
    ]
   },
   "50.20": {
@@ -2088,7 +2228,7 @@
     }
    ],
    "estudio": [
-    31
+    35
    ]
   },
   "50.30": {
@@ -2100,7 +2240,7 @@
     }
    ],
    "estudio": [
-    31
+    35
    ]
   },
   "50.40": {
@@ -2112,7 +2252,7 @@
     }
    ],
    "estudio": [
-    31
+    35
    ]
   },
   "51.10": {
@@ -2124,7 +2264,7 @@
     }
    ],
    "estudio": [
-    32
+    36
    ]
   },
   "51.21": {
@@ -2136,23 +2276,19 @@
     }
    ],
    "estudio": [
-    32
+    36
    ]
   },
   "52.21": {
    "estado": "gen",
    "claves": [
     {
-     "clave": "NOI",
-     "parte": "infraestructura estatal"
-    },
-    {
      "clave": "GEN",
      "parte": null
     }
    ],
    "estudio": [
-    33
+    37
    ],
    "observacion": "La gestión de las infraestructuras de titularidad estatal (ADIF, red de Aena) no la puede asumir la sociedad. Sin embargo, las infraestructuras privadas o concesionadas y los servicios auxiliares son admisibles con la autorización correspondiente, por lo que su inclusión no es defecto."
   },
@@ -2160,16 +2296,12 @@
    "estado": "gen",
    "claves": [
     {
-     "clave": "NOI",
-     "parte": "infraestructura estatal"
-    },
-    {
      "clave": "GEN",
      "parte": null
     }
    ],
    "estudio": [
-    33
+    37
    ],
    "observacion": "La gestión de las infraestructuras de titularidad estatal (ADIF, red de Aena) no la puede asumir la sociedad. Sin embargo, las infraestructuras privadas o concesionadas y los servicios auxiliares son admisibles con la autorización correspondiente, por lo que su inclusión no es defecto."
   },
@@ -2182,7 +2314,7 @@
     }
    ],
    "estudio": [
-    34
+    38
    ]
   },
   "53.10": {
@@ -2194,7 +2326,7 @@
     }
    ],
    "estudio": [
-    35
+    39
    ],
    "nota": {
     "titulo": "Actividades postales sometidas a la obligación del servicio universal",
@@ -2218,7 +2350,7 @@
     }
    ],
    "estudio": [
-    36
+    40
    ]
   },
   "60.10": {
@@ -2230,7 +2362,7 @@
     }
    ],
    "estudio": [
-    37
+    41
    ]
   },
   "60.20": {
@@ -2242,7 +2374,7 @@
     }
    ],
    "estudio": [
-    37
+    41
    ]
   },
   "61.10": {
@@ -2254,7 +2386,7 @@
     }
    ],
    "estudio": [
-    38
+    42
    ]
   },
   "61.90": {
@@ -2266,7 +2398,7 @@
     }
    ],
    "estudio": [
-    38
+    42
    ]
   },
   "63.10": {
@@ -2278,7 +2410,7 @@
     }
    ],
    "estudio": [
-    39
+    43
    ]
   },
   "64.11": {
@@ -2290,7 +2422,7 @@
     }
    ],
    "estudio": [
-    40
+    44
    ],
    "nota": {
     "titulo": "Banca central",
@@ -2314,7 +2446,7 @@
     }
    ],
    "estudio": [
-    41
+    45
    ],
    "nota": {
     "titulo": "Otra intermediación monetaria",
@@ -2338,7 +2470,7 @@
     }
    ],
    "estudio": [
-    42
+    46
    ],
    "nota": {
     "titulo": "Actividades de sociedades instrumentales de financiación",
@@ -2362,7 +2494,7 @@
     }
    ],
    "estudio": [
-    43
+    47
    ],
    "nota": {
     "titulo": "Actividades de fondos de inversión monetarios y no monetarios",
@@ -2386,7 +2518,7 @@
     }
    ],
    "estudio": [
-    44
+    48
    ],
    "nota": {
     "titulo": "Actividades de cuentas fiduciarias, patrimoniales y de agencia",
@@ -2410,7 +2542,7 @@
     }
    ],
    "estudio": [
-    45
+    49
    ]
   },
   "64.92": {
@@ -2422,7 +2554,7 @@
     }
    ],
    "estudio": [
-    46
+    50
    ],
    "nota": {
     "titulo": "Otras actividades crediticias",
@@ -2433,7 +2565,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 64.92 «Otras actividades crediticias». Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, el crédito al consumo, los préstamos para la compra de vivienda, la titulización de préstamos, el factoring y las casas de empeño. No se acredita inscripción en registro alguno.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La concesión de préstamos inmobiliarios a consumidores exige la inscripción previa del prestamista en el registro del Banco de España o de la comunidad autónoma (arts. 26 a 28 y 42 Ley 5/2019; arts. 1 y 3 Ley 2/2009). El Registro Mercantil debe denegar la inscripción de las entidades cuya actividad u objeto social resulten contrarios a esta reserva (art. 42.2 Ley 5/2019). En las actividades de la Ley 2/2009, la inscripción en el registro autonómico se exige «con carácter previo al inicio del ejercicio de su actividad» (art. 3.1). Segundo.— La titulización se realiza mediante fondos gestionados por sociedades gestoras autorizadas por la CNMV (Tít. III Ley 5/2015). Tercero.— La inscripción debe acreditarse antes de inscribir la sociedad; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGSJFP 18-3-2021, 17-11-2021 y 16-12-2021). En otro caso, deben excluirse expresamente."
+     "FUNDAMENTOS DE DERECHO. Primero.— La concesión de préstamos inmobiliarios a consumidores exige la inscripción previa del prestamista en el registro del Banco de España o de la comunidad autónoma (arts. 26 a 28 y 42 Ley 5/2019; arts. 1 y 3 Ley 2/2009). El Registro Mercantil debe denegar la inscripción de las entidades cuya actividad u objeto social resulten contrarios a esta reserva (art. 42.2 Ley 5/2019). En las actividades de la Ley 2/2009, la inscripción en el registro autonómico se exige «con carácter previo al inicio del ejercicio de su actividad» (art. 3.1). Segundo.— La titulización se realiza mediante fondos gestionados por sociedades gestoras autorizadas por la CNMV (Tít. III Ley 5/2015). Tercero.— La inscripción debe acreditarse antes de inscribir la sociedad; no basta condicionar el inicio de la actividad (art. 84.1 RRM; RDGSJFP 18-3-2021 y 17-11-2021). En otro caso, deben excluirse expresamente."
     ]
    }
   },
@@ -2450,7 +2582,7 @@
     }
    ],
    "estudio": [
-    47
+    51
    ],
    "nota": {
     "titulo": "Otros servicios financieros, excepto seguros y fondos de pensiones, n.c.o.p.",
@@ -2488,7 +2620,7 @@
     }
    ],
    "estudio": [
-    48
+    52
    ],
    "nota": {
     "titulo": "Seguros de vida",
@@ -2512,7 +2644,7 @@
     }
    ],
    "estudio": [
-    48
+    52
    ],
    "nota": {
     "titulo": "Seguros distintos de los seguros de vida",
@@ -2536,7 +2668,7 @@
     }
    ],
    "estudio": [
-    48
+    52
    ],
    "nota": {
     "titulo": "Reaseguros",
@@ -2560,7 +2692,7 @@
     }
    ],
    "estudio": [
-    49
+    53
    ],
    "nota": {
     "titulo": "Fondos de pensiones",
@@ -2588,7 +2720,7 @@
     }
    ],
    "estudio": [
-    50
+    54
    ],
    "nota": {
     "titulo": "Administración de mercados financieros",
@@ -2613,7 +2745,7 @@
     }
    ],
    "estudio": [
-    51
+    55
    ],
    "nota": {
     "titulo": "Actividades de financiación participativa",
@@ -2641,7 +2773,7 @@
     }
    ],
    "estudio": [
-    52
+    56
    ],
    "nota": {
     "titulo": "Otras actividades de intermediación en operaciones con valores y otros activos",
@@ -2670,7 +2802,7 @@
     }
    ],
    "estudio": [
-    53
+    57
    ],
    "nota": {
     "titulo": "Otras actividades auxiliares a los servicios financieros, excepto seguros y fondos de pensiones",
@@ -2682,7 +2814,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en el asesoramiento en materia de inversión y la custodia de valores; actividad reservada a entidades autorizadas (ACR), en los servicios de pago, la intermediación de crédito y la custodia de criptoactivos.",
      "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 66.19. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la provisión de pagos, el asesoramiento en materia de inversión, el asesoramiento e intermediación de hipotecas y préstamos, los monederos digitales, la custodia de valores y la tokenización de activos. No se excluyen las actividades reservadas ni se acredita autorización.",
-     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento en materia de inversión y la custodia de valores están reservados a las empresas de servicios de inversión (arts. 125 y ss. Ley 6/2023; RDGRN 27-2-2019; RDGSJFP 25-5-2021). Deben excluirse expresamente. Segundo.— Requieren autorización o inscripción previa, que debe acreditarse antes de la inscripción (art. 84.1 RRM; RDGSJFP 17-11-2021 y 16-12-2021): los servicios de pago (art. 11 RDL 19/2018); la intermediación de crédito (Ley 5/2019; Ley 2/2009); la custodia de criptoactivos y monederos (Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). En otro caso, deben excluirse expresamente."
+     "FUNDAMENTOS DE DERECHO. Primero.— El asesoramiento en materia de inversión y la custodia de valores están reservados a las empresas de servicios de inversión (arts. 125 y ss. Ley 6/2023; RDGRN 27-2-2019; RDGSJFP 25-5-2021). Deben excluirse expresamente. Segundo.— Requieren autorización o inscripción previa, que debe acreditarse antes de la inscripción (art. 84.1 RRM; RDGSJFP 17-11-2021): los servicios de pago (art. 11 RDL 19/2018); la intermediación de crédito (Ley 5/2019; Ley 2/2009); la custodia de criptoactivos y monederos (Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010; RDGSJFP 16-12-2021, en cuanto a la custodia de monederos). En otro caso, deben excluirse expresamente."
     ]
    }
   },
@@ -2695,7 +2827,7 @@
     }
    ],
    "estudio": [
-    54
+    58
    ]
   },
   "66.22": {
@@ -2707,7 +2839,7 @@
     }
    ],
    "estudio": [
-    55
+    59
    ],
    "nota": {
     "titulo": "Actividades de agentes y corredores de seguros",
@@ -2737,7 +2869,7 @@
     }
    ],
    "estudio": [
-    56
+    60
    ],
    "nota": {
     "titulo": "Actividades auxiliares a seguros y fondos de pensiones n.c.o.p.",
@@ -2761,7 +2893,7 @@
     }
    ],
    "estudio": [
-    57
+    61
    ],
    "nota": {
     "titulo": "Actividades de gestión de fondos",
@@ -2785,7 +2917,7 @@
     }
    ],
    "estudio": [
-    58
+    62
    ]
   },
   "68.32": {
@@ -2797,7 +2929,7 @@
     }
    ],
    "estudio": [
-    59
+    63
    ],
    "nota": {
     "titulo": "Otras actividades inmobiliarias por cuenta de terceros",
@@ -2825,8 +2957,8 @@
     }
    ],
    "estudio": [
-    60,
-    61
+    64,
+    65
    ],
    "nota": {
     "titulo": "Actividades jurídicas",
@@ -2851,7 +2983,7 @@
     }
    ],
    "estudio": [
-    62
+    66
    ],
    "nota": {
     "titulo": "Actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal",
@@ -2879,7 +3011,7 @@
     }
    ],
    "estudio": [
-    63
+    67
    ],
    "nota": {
     "titulo": "Otras actividades de consultoría de gestión empresarial",
@@ -2904,7 +3036,7 @@
     }
    ],
    "estudio": [
-    64
+    68
    ],
    "nota": {
     "titulo": "Servicios técnicos de arquitectura",
@@ -2928,7 +3060,7 @@
     }
    ],
    "estudio": [
-    65
+    69
    ],
    "nota": {
     "titulo": "Servicios técnicos de ingeniería y otras actividades relacionadas con el asesoramiento técnico",
@@ -2952,7 +3084,7 @@
     }
    ],
    "estudio": [
-    66
+    70
    ]
   },
   "74.30": {
@@ -2964,7 +3096,7 @@
     }
    ],
    "estudio": [
-    67
+    71
    ]
   },
   "74.91": {
@@ -2980,7 +3112,7 @@
     }
    ],
    "estudio": [
-    68
+    72
    ],
    "nota": {
     "titulo": "Actividades de los agentes de patentes y de los servicios de marketing",
@@ -3008,7 +3140,7 @@
     }
    ],
    "estudio": [
-    69
+    73
    ],
    "nota": {
     "titulo": "Todas las demás actividades profesionales, científicas y técnicas n.c.o.p.",
@@ -3033,7 +3165,7 @@
     }
    ],
    "estudio": [
-    70
+    74
    ],
    "nota": {
     "titulo": "Actividades veterinarias",
@@ -3057,7 +3189,7 @@
     }
    ],
    "estudio": [
-    71
+    75
    ]
   },
   "78.20": {
@@ -3069,7 +3201,7 @@
     }
    ],
    "estudio": [
-    72
+    76
    ],
    "nota": {
     "titulo": "Actividades de las empresas de trabajo temporal y otra provisión de recursos humanos",
@@ -3093,7 +3225,7 @@
     }
    ],
    "estudio": [
-    73
+    77
    ]
   },
   "79.12": {
@@ -3105,7 +3237,7 @@
     }
    ],
    "estudio": [
-    73
+    77
    ]
   },
   "80.01": {
@@ -3117,7 +3249,7 @@
     }
    ],
    "estudio": [
-    74
+    78
    ],
    "nota": {
     "titulo": "Servicios de investigación y seguridad privados",
@@ -3145,7 +3277,7 @@
     }
    ],
    "estudio": [
-    75
+    79
    ],
    "nota": {
     "titulo": "Servicios de seguridad n.c.o.p.",
@@ -3170,7 +3302,7 @@
     }
    ],
    "estudio": [
-    76
+    80
    ]
   },
   "82.40": {
@@ -3182,7 +3314,7 @@
     }
    ],
    "estudio": [
-    77
+    81
    ],
    "nota": {
     "titulo": "Actividades de intermediación para servicios de apoyo a las empresas",
@@ -3206,7 +3338,7 @@
     }
    ],
    "estudio": [
-    78
+    82
    ]
   },
   "82.99": {
@@ -3222,7 +3354,7 @@
     }
    ],
    "estudio": [
-    79
+    83
    ],
    "nota": {
     "titulo": "Otras actividades de apoyo a las empresas n.c.o.p.",
@@ -3233,7 +3365,7 @@
     "parrafos": [
      "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (ACR).",
      "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 82.99. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la negociación y el corretaje de criptoactivos sin pasivos y la emisión de vales. No se acredita autorización ni se excluyen estas actividades.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La prestación de servicios de criptoactivos por cuenta de terceros requiere autorización previa como proveedor (arts. 59 y ss. Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). Debe acreditarse antes de la inscripción o excluirse expresamente (art. 84.1 RRM; RDGSJFP 17-11-2021 y 16-12-2021). Segundo.— La emisión de vales no puede comprender la emisión de dinero electrónico, reservada a las entidades del art. 2 Ley 21/2011."
+     "FUNDAMENTOS DE DERECHO. Primero.— La prestación de servicios de criptoactivos por cuenta de terceros requiere autorización previa como proveedor (arts. 59 y ss. Regl. (UE) 2023/1114; disposición adicional segunda Ley 10/2010). Debe acreditarse antes de la inscripción o excluirse expresamente (art. 84.1 RRM; RDGSJFP 17-11-2021; la RDGSJFP 16-12-2021 lo declaró respecto del registro del Banco de España de la disposición adicional segunda Ley 10/2010, anterior al Regl. (UE) 2023/1114). Segundo.— La emisión de vales no puede comprender la emisión de dinero electrónico, reservada a las entidades del art. 2 Ley 21/2011."
     ]
    }
   },
@@ -3246,7 +3378,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Actividades generales de la administración pública",
@@ -3270,7 +3402,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Regulación de los servicios sanitarios, educativos y culturales y otros servicios sociales, excepto seguridad social",
@@ -3294,7 +3426,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Regulación de la actividad económica y contribución a su mayor eficiencia",
@@ -3318,7 +3450,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Asuntos exteriores",
@@ -3342,7 +3474,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Defensa",
@@ -3366,7 +3498,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Justicia",
@@ -3390,7 +3522,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Orden público y seguridad",
@@ -3414,7 +3546,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Servicios de extinción de incendios",
@@ -3438,7 +3570,7 @@
     }
    ],
    "estudio": [
-    80
+    84
    ],
    "nota": {
     "titulo": "Seguridad social obligatoria",
@@ -3462,7 +3594,7 @@
     }
    ],
    "estudio": [
-    81
+    85
    ]
   },
   "85.20": {
@@ -3474,7 +3606,7 @@
     }
    ],
    "estudio": [
-    81
+    85
    ]
   },
   "85.31": {
@@ -3486,7 +3618,7 @@
     }
    ],
    "estudio": [
-    81
+    85
    ]
   },
   "85.32": {
@@ -3498,8 +3630,8 @@
     }
    ],
    "estudio": [
-    81,
-    83
+    85,
+    87
    ]
   },
   "85.33": {
@@ -3511,7 +3643,7 @@
     }
    ],
    "estudio": [
-    81
+    85
    ]
   },
   "85.41": {
@@ -3523,7 +3655,7 @@
     }
    ],
    "estudio": [
-    82
+    86
    ],
    "nota": {
     "titulo": "Educación universitaria",
@@ -3547,7 +3679,7 @@
     }
    ],
    "estudio": [
-    81
+    85
    ]
   },
   "85.53": {
@@ -3559,7 +3691,7 @@
     }
    ],
    "estudio": [
-    83
+    87
    ]
   },
   "86.10": {
@@ -3575,7 +3707,7 @@
     }
    ],
    "estudio": [
-    84
+    88
    ],
    "nota": {
     "titulo": "Actividades hospitalarias",
@@ -3599,7 +3731,7 @@
     }
    ],
    "estudio": [
-    85
+    89
    ],
    "nota": {
     "titulo": "Actividades de medicina general y de medicina familiar y comunitaria",
@@ -3623,7 +3755,7 @@
     }
    ],
    "estudio": [
-    85
+    89
    ],
    "nota": {
     "titulo": "Actividades de otras especialidades médicas",
@@ -3647,7 +3779,7 @@
     }
    ],
    "estudio": [
-    85
+    89
    ],
    "nota": {
     "titulo": "Actividades odontológicas",
@@ -3671,7 +3803,7 @@
     }
    ],
    "estudio": [
-    86
+    90
    ],
    "nota": {
     "titulo": "Servicios de diagnóstico por la imagen y actividades de laboratorio médico",
@@ -3695,7 +3827,7 @@
     }
    ],
    "estudio": [
-    87
+    91
    ]
   },
   "86.93": {
@@ -3707,7 +3839,7 @@
     }
    ],
    "estudio": [
-    88
+    92
    ],
    "nota": {
     "titulo": "Actividades de psicólogos y psicoterapeutas, excepto médicos",
@@ -3731,7 +3863,7 @@
     }
    ],
    "estudio": [
-    88
+    92
    ],
    "nota": {
     "titulo": "Actividades de enfermería y enfermería obstétrica",
@@ -3755,7 +3887,7 @@
     }
    ],
    "estudio": [
-    88
+    92
    ],
    "nota": {
     "titulo": "Actividades de fisioterapia",
@@ -3779,7 +3911,7 @@
     }
    ],
    "estudio": [
-    89
+    93
    ]
   },
   "86.99": {
@@ -3795,7 +3927,7 @@
     }
    ],
    "estudio": [
-    90
+    94
    ],
    "nota": {
     "titulo": "Otras actividades sanitarias n.c.o.p.",
@@ -3820,7 +3952,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "87.20": {
@@ -3832,7 +3964,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "87.31": {
@@ -3844,7 +3976,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "87.32": {
@@ -3856,7 +3988,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "87.91": {
@@ -3868,7 +4000,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "87.99": {
@@ -3880,7 +4012,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "88.11": {
@@ -3892,7 +4024,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "88.12": {
@@ -3904,7 +4036,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "88.91": {
@@ -3916,7 +4048,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "88.99": {
@@ -3928,7 +4060,7 @@
     }
    ],
    "estudio": [
-    91
+    95
    ]
   },
   "92.00": {
@@ -3948,7 +4080,7 @@
     }
    ],
    "estudio": [
-    92
+    96
    ],
    "nota": {
     "titulo": "Actividades de juegos de azar y apuestas",
@@ -3977,7 +4109,7 @@
     }
    ],
    "estudio": [
-    93
+    97
    ],
    "nota": {
     "titulo": "Actividades de los clubes deportivos",
@@ -4006,7 +4138,7 @@
     }
    ],
    "estudio": [
-    94
+    98
    ],
    "nota": {
     "titulo": "Actividades deportivas n.c.o.p.",
@@ -4030,7 +4162,7 @@
     }
    ],
    "estudio": [
-    95
+    99
    ],
    "nota": {
     "titulo": "Actividades de organizaciones empresariales y patronales",
@@ -4054,7 +4186,7 @@
     }
    ],
    "estudio": [
-    95
+    99
    ],
    "nota": {
     "titulo": "Actividades de organizaciones profesionales",
@@ -4078,7 +4210,7 @@
     }
    ],
    "estudio": [
-    95
+    99
    ],
    "nota": {
     "titulo": "Actividades sindicales",
@@ -4102,7 +4234,7 @@
     }
    ],
    "estudio": [
-    95
+    99
    ],
    "nota": {
     "titulo": "Actividades de organizaciones religiosas",
@@ -4126,7 +4258,7 @@
     }
    ],
    "estudio": [
-    95
+    99
    ],
    "nota": {
     "titulo": "Actividades de organizaciones políticas",
@@ -4150,7 +4282,7 @@
     }
    ],
    "estudio": [
-    95
+    99
    ],
    "nota": {
     "titulo": "Otras actividades asociativas n.c.o.p.",
@@ -4174,7 +4306,7 @@
     }
    ],
    "estudio": [
-    96
+    100
    ]
   },
   "96.99": {
@@ -4190,8 +4322,8 @@
     }
    ],
    "estudio": [
-    97,
-    98
+    101,
+    102
    ],
    "nota": {
     "titulo": "Otros servicios personales n.c.o.p.",
@@ -4216,7 +4348,7 @@
     }
    ],
    "estudio": [
-    99
+    103
    ],
    "nota": {
     "titulo": "Actividades de los hogares como empleadores de personal doméstico",
@@ -4240,7 +4372,7 @@
     }
    ],
    "estudio": [
-    99
+    103
    ],
    "nota": {
     "titulo": "Actividades de los hogares como productores de bienes para uso propio",
@@ -4264,7 +4396,7 @@
     }
    ],
    "estudio": [
-    99
+    103
    ],
    "nota": {
     "titulo": "Actividades de los hogares como productores de servicios para uso propio",
@@ -4288,7 +4420,7 @@
     }
    ],
    "estudio": [
-    100
+    104
    ],
    "nota": {
     "titulo": "Actividades de organizaciones y organismos extraterritoriales",
