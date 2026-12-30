@@ -4,8 +4,8 @@
   "autor": "Joaquín Rodríguez Hernández, Registrador Mercantil de Madrid",
   "cifras": {
    "clases": 664,
-   "notas": 87,
-   "entradas_estudio": 105
+   "notas": 86,
+   "entradas_estudio": 104
   },
   "fuentes": {
    "ine": "INE, Clasificación Nacional de Actividades Económicas (CNAE-2025), enero de 2025"
@@ -52,7 +52,7 @@
   "PRO. «Respecto de las actividades de [especificar], la sociedad actúa como sociedad de medios, de comunicación de ganancias o de intermediación.»",
   "EXP (LMV). «Quedan excluidos del objeto social los servicios y actividades de inversión y los servicios auxiliares reservados a las empresas de servicios de inversión por la Ley 6/2023, de 17 de marzo, de los Mercados de Valores y de los Servicios de Inversión.»",
   "EXP (seguridad privada). «Quedan excluidas las conexiones a centrales receptoras de alarmas y a centros de control y videovigilancia.»",
-  "EXP (animales de compañía y silvestres). «Quedan excluidos la cría, la venta y la intermediación en la venta de perros, gatos y hurones y el comercio de animales silvestres en cautividad fuera de los supuestos admitidos en la Ley 7/2023, de 28 de marzo, a la que se sujeta la actividad respecto de los demás animales de compañía.» En la 46.23 cabe también limitar la actividad a los animales de producción. En la 01.48, si la sociedad va a criar animales de compañía, la redacción se sustituye por la acreditación de la inscripción en el Registro de Criadores (art. 54.1)."
+  "EXP (animales de compañía y silvestres). «Quedan excluidos la venta y la intermediación en la venta de perros, gatos y hurones y el comercio de animales silvestres en cautividad fuera de los supuestos admitidos en la Ley 7/2023, de 28 de marzo, a la que se sujeta la actividad respecto de los demás animales de compañía.» En la 46.23 cabe también limitar la actividad a los animales de producción."
  ],
  "alcance": [
   "Se recoge una nota de calificación por cada clase CNAE-2025 cuya inclusión en el objeto social de una SRL da lugar a defecto por legislación especial, en el orden del código.",
@@ -75,13 +75,6 @@
    "legislacion": "Ley 17/1967, arts. 8-9; RDLeg 1/2015, art. 51; RDGRN 19-10-2015",
    "requisitos": "Autorización previa de la AEMPS para cannabis, adormidera y demás plantas fiscalizadas. Plantas medicinales: solo si se concretan y sin finalidad terapéutica",
    "clave": "ACR"
-  },
-  {
-   "codigos": "01.48",
-   "actividad": "Cría y reproducción de animales de compañía, como gatos y perros",
-   "legislacion": "Ley 7/2023, arts. 11, 27.k, 52.1, 53, 54 y 75.f",
-   "requisitos": "Cría reservada a personas inscritas en el Registro de Criadores de Animales de Compañía; la inscripción es la autorización. Explotación ganadera y apicultura: fuera de la Ley 7/2023",
-   "clave": "EXP (animales de compañía) / GEN"
   },
   {
    "codigos": "05.10 a 08.99",
@@ -847,35 +840,6 @@
     ]
    }
   },
-  "01.48": {
-   "estado": "defecto",
-   "claves": [
-    {
-     "clave": "EXP",
-     "parte": "cría de animales de compañía"
-    },
-    {
-     "clave": "GEN",
-     "parte": "resto"
-    }
-   ],
-   "estudio": [
-    2
-   ],
-   "nota": {
-    "titulo": "Otras explotaciones de ganado",
-    "motivo": "Actividad reservada a entidades autorizadas (EXP), en la cría y reproducción de animales de compañía. El resto de la clase no da lugar a defecto.",
-    "claves": [
-     "EXP"
-    ],
-    "parrafos": [
-     "MOTIVO DEL DEFECTO. Actividad reservada a entidades autorizadas (EXP), en la cría y reproducción de animales de compañía. El resto de la clase no da lugar a defecto.",
-     "HECHOS. Único.— El objeto social se expresa por remisión al CNAE 01.48. Esta categoría de CNAE incluye, según las notas explicativas publicadas por el INE conforme al art. 7.a) del Real Decreto 10/2025, de 14 de enero, por el que se aprueba la Clasificación Nacional de Actividades Económicas 2025, la cría y reproducción de animales de compañía, excepto peces, como gatos y perros, aves y hámsteres. No se acredita la inscripción como criador ni se excluye esta actividad.",
-     "FUNDAMENTOS DE DERECHO. Primero.— La cría de animales de compañía solo puede realizarse por personas inscritas en el Registro de Criadores de Animales de Compañía, y la inscripción, una vez validada por la Administración, constituye la autorización para la actividad (arts. 53.1 y 54.1 Ley 7/2023, de 28 de marzo, de protección de los derechos y el bienestar de los animales). Segundo.— Están prohibidas la cría comercial por criadores no inscritos (art. 27.k) y la cría como animales de compañía de los no incluidos en el listado positivo (art. 52.1, con el régimen de las disposiciones transitorias segunda y quinta hasta su aprobación). La cría con fines comerciales por personas no autorizadas es infracción muy grave (art. 75.f). Tercero.— Se suspende la inscripción de esta actividad en tanto no se excluya expresamente la cría de animales de compañía o se acredite la inscripción en el Registro de Criadores (art. 84.1 RRM).",
-     "OBSERVACIÓN. Para inscribirse en los registros del Sistema Central de Registros para la Protección Animal es requisito no estar inhabilitado, penal o administrativamente, para el ejercicio de profesión, oficio o comercio relacionado con animales (art. 11 Ley 7/2023). La inhabilitación puede imponerse también como sanción accesoria (art. 77.1.f). Se advierte de ello a la sociedad; no es un extremo que deba acreditarse para la inscripción en el Registro Mercantil."
-    ]
-   }
-  },
   "05.10": {
    "estado": "gen",
    "claves": [
@@ -885,7 +849,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "05.20": {
@@ -897,7 +861,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "06.10": {
@@ -909,8 +873,8 @@
     }
    ],
    "estudio": [
-    3,
-    4
+    2,
+    3
    ]
   },
   "06.20": {
@@ -922,8 +886,8 @@
     }
    ],
    "estudio": [
-    3,
-    4
+    2,
+    3
    ]
   },
   "07.10": {
@@ -935,7 +899,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "07.21": {
@@ -947,8 +911,8 @@
     }
    ],
    "estudio": [
-    3,
-    5
+    2,
+    4
    ],
    "nota": {
     "titulo": "Extracción de minerales de uranio y torio",
@@ -972,7 +936,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "08.11": {
@@ -984,7 +948,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "08.12": {
@@ -996,7 +960,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "08.91": {
@@ -1008,7 +972,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "08.92": {
@@ -1020,7 +984,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "08.93": {
@@ -1032,7 +996,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "08.99": {
@@ -1044,7 +1008,7 @@
     }
    ],
    "estudio": [
-    3
+    2
    ]
   },
   "11.01": {
@@ -1056,7 +1020,7 @@
     }
    ],
    "estudio": [
-    6
+    5
    ]
   },
   "12.00": {
@@ -1068,7 +1032,7 @@
     }
    ],
    "estudio": [
-    7
+    6
    ]
   },
   "20.13": {
@@ -1080,7 +1044,7 @@
     }
    ],
    "estudio": [
-    8
+    7
    ],
    "nota": {
     "titulo": "Fabricación de otros productos básicos de química inorgánica",
@@ -1104,7 +1068,7 @@
     }
    ],
    "estudio": [
-    9
+    8
    ]
   },
   "20.59": {
@@ -1116,7 +1080,7 @@
     }
    ],
    "estudio": [
-    10
+    9
    ]
   },
   "21.10": {
@@ -1128,7 +1092,7 @@
     }
    ],
    "estudio": [
-    11
+    10
    ],
    "nota": {
     "titulo": "Fabricación de productos farmacéuticos de base",
@@ -1152,7 +1116,7 @@
     }
    ],
    "estudio": [
-    11
+    10
    ],
    "nota": {
     "titulo": "Fabricación de especialidades farmacéuticas",
@@ -1176,7 +1140,7 @@
     }
    ],
    "estudio": [
-    8
+    7
    ],
    "nota": {
     "titulo": "Procesamiento de combustibles nucleares",
@@ -1200,7 +1164,7 @@
     }
    ],
    "estudio": [
-    12
+    11
    ]
   },
   "30.13": {
@@ -1212,7 +1176,7 @@
     }
    ],
    "estudio": [
-    12
+    11
    ]
   },
   "30.32": {
@@ -1224,7 +1188,7 @@
     }
    ],
    "estudio": [
-    12
+    11
    ]
   },
   "30.40": {
@@ -1236,7 +1200,7 @@
     }
    ],
    "estudio": [
-    12
+    11
    ]
   },
   "32.11": {
@@ -1248,7 +1212,7 @@
     }
    ],
    "estudio": [
-    13
+    12
    ],
    "nota": {
     "titulo": "Fabricación de monedas",
@@ -1272,7 +1236,7 @@
     }
    ],
    "estudio": [
-    14
+    13
    ]
   },
   "35.11": {
@@ -1288,7 +1252,7 @@
     }
    ],
    "estudio": [
-    15
+    14
    ],
    "nota": {
     "titulo": "Producción de energía eléctrica a partir de fuentes no renovables",
@@ -1312,7 +1276,7 @@
     }
    ],
    "estudio": [
-    15
+    14
    ]
   },
   "35.13": {
@@ -1324,7 +1288,7 @@
     }
    ],
    "estudio": [
-    16
+    15
    ],
    "nota": {
     "titulo": "Transporte de energía eléctrica",
@@ -1348,7 +1312,7 @@
     }
    ],
    "estudio": [
-    17
+    16
    ],
    "nota": {
     "titulo": "Distribución de energía eléctrica",
@@ -1372,7 +1336,7 @@
     }
    ],
    "estudio": [
-    18
+    17
    ]
   },
   "35.22": {
@@ -1384,7 +1348,7 @@
     }
    ],
    "estudio": [
-    19
+    18
    ],
    "nota": {
     "titulo": "Distribución por tubería de combustibles gaseosos",
@@ -1408,7 +1372,7 @@
     }
    ],
    "estudio": [
-    20
+    19
    ]
   },
   "35.40": {
@@ -1420,7 +1384,7 @@
     }
    ],
    "estudio": [
-    20
+    19
    ]
   },
   "36.00": {
@@ -1432,7 +1396,7 @@
     }
    ],
    "estudio": [
-    21
+    20
    ]
   },
   "38.11": {
@@ -1444,7 +1408,7 @@
     }
    ],
    "estudio": [
-    22
+    21
    ]
   },
   "38.12": {
@@ -1460,8 +1424,8 @@
     }
    ],
    "estudio": [
-    22,
-    23
+    21,
+    22
    ],
    "nota": {
     "titulo": "Recogida de residuos peligrosos",
@@ -1485,7 +1449,7 @@
     }
    ],
    "estudio": [
-    22
+    21
    ]
   },
   "38.22": {
@@ -1497,7 +1461,7 @@
     }
    ],
    "estudio": [
-    22
+    21
    ]
   },
   "38.23": {
@@ -1509,7 +1473,7 @@
     }
    ],
    "estudio": [
-    22
+    21
    ]
   },
   "38.31": {
@@ -1521,7 +1485,7 @@
     }
    ],
    "estudio": [
-    22
+    21
    ]
   },
   "38.32": {
@@ -1533,7 +1497,7 @@
     }
    ],
    "estudio": [
-    22
+    21
    ]
   },
   "38.33": {
@@ -1545,7 +1509,7 @@
     }
    ],
    "estudio": [
-    22
+    21
    ]
   },
   "41.01": {
@@ -1557,7 +1521,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "41.02": {
@@ -1569,7 +1533,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "42.11": {
@@ -1581,7 +1545,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "42.12": {
@@ -1593,7 +1557,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "42.13": {
@@ -1605,7 +1569,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "42.21": {
@@ -1617,7 +1581,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "42.22": {
@@ -1629,7 +1593,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "42.91": {
@@ -1641,7 +1605,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "42.99": {
@@ -1653,7 +1617,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.11": {
@@ -1665,7 +1629,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.12": {
@@ -1677,7 +1641,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.13": {
@@ -1689,7 +1653,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.21": {
@@ -1701,7 +1665,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.22": {
@@ -1713,7 +1677,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.23": {
@@ -1725,7 +1689,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.24": {
@@ -1737,7 +1701,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.31": {
@@ -1749,7 +1713,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.32": {
@@ -1761,7 +1725,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.33": {
@@ -1773,7 +1737,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.34": {
@@ -1785,7 +1749,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.35": {
@@ -1797,7 +1761,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.41": {
@@ -1809,7 +1773,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.42": {
@@ -1821,7 +1785,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.50": {
@@ -1833,7 +1797,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.60": {
@@ -1845,7 +1809,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.91": {
@@ -1857,7 +1821,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "43.99": {
@@ -1869,7 +1833,7 @@
     }
    ],
    "estudio": [
-    24
+    23
    ]
   },
   "46.11": {
@@ -1885,7 +1849,7 @@
     }
    ],
    "estudio": [
-    25
+    24
    ],
    "nota": {
     "titulo": "Actividades de intermediarios del comercio al por mayor de materias primas agrarias, animales vivos, materias primas textiles y productos semielaborados",
@@ -1914,7 +1878,7 @@
     }
    ],
    "estudio": [
-    26
+    25
    ],
    "nota": {
     "titulo": "Comercio al por mayor de animales vivos",
@@ -1939,7 +1903,7 @@
     }
    ],
    "estudio": [
-    7
+    6
    ]
   },
   "46.46": {
@@ -1955,7 +1919,7 @@
     }
    ],
    "estudio": [
-    27
+    26
    ],
    "nota": {
     "titulo": "Comercio al por mayor de productos farmacéuticos y médicos",
@@ -1979,7 +1943,7 @@
     }
    ],
    "estudio": [
-    28
+    27
    ],
    "nota": {
     "titulo": "Comercio al por menor de productos de tabaco",
@@ -2003,7 +1967,7 @@
     }
    ],
    "estudio": [
-    29
+    28
    ]
   },
   "47.73": {
@@ -2015,7 +1979,7 @@
     }
    ],
    "estudio": [
-    30
+    29
    ],
    "nota": {
     "titulo": "Comercio al por menor de productos farmacéuticos",
@@ -2043,7 +2007,7 @@
     }
    ],
    "estudio": [
-    31
+    30
    ],
    "nota": {
     "titulo": "Comercio al por menor de artículos médicos y ortopédicos",
@@ -2071,7 +2035,7 @@
     }
    ],
    "estudio": [
-    32
+    31
    ],
    "nota": {
     "titulo": "Comercio al por menor de flores, plantas, fertilizantes, animales de compañía y alimentos para estos",
@@ -2096,7 +2060,7 @@
     }
    ],
    "estudio": [
-    33
+    32
    ]
   },
   "49.12": {
@@ -2108,7 +2072,7 @@
     }
    ],
    "estudio": [
-    33
+    32
    ]
   },
   "49.20": {
@@ -2120,7 +2084,7 @@
     }
    ],
    "estudio": [
-    33
+    32
    ]
   },
   "49.31": {
@@ -2132,7 +2096,7 @@
     }
    ],
    "estudio": [
-    34
+    33
    ]
   },
   "49.32": {
@@ -2144,7 +2108,7 @@
     }
    ],
    "estudio": [
-    34
+    33
    ]
   },
   "49.33": {
@@ -2156,7 +2120,7 @@
     }
    ],
    "estudio": [
-    34
+    33
    ]
   },
   "49.34": {
@@ -2168,7 +2132,7 @@
     }
    ],
    "estudio": [
-    34
+    33
    ]
   },
   "49.39": {
@@ -2180,7 +2144,7 @@
     }
    ],
    "estudio": [
-    34
+    33
    ]
   },
   "49.41": {
@@ -2192,7 +2156,7 @@
     }
    ],
    "estudio": [
-    34
+    33
    ]
   },
   "49.42": {
@@ -2204,7 +2168,7 @@
     }
    ],
    "estudio": [
-    34
+    33
    ]
   },
   "50.10": {
@@ -2216,7 +2180,7 @@
     }
    ],
    "estudio": [
-    35
+    34
    ]
   },
   "50.20": {
@@ -2228,7 +2192,7 @@
     }
    ],
    "estudio": [
-    35
+    34
    ]
   },
   "50.30": {
@@ -2240,7 +2204,7 @@
     }
    ],
    "estudio": [
-    35
+    34
    ]
   },
   "50.40": {
@@ -2252,7 +2216,7 @@
     }
    ],
    "estudio": [
-    35
+    34
    ]
   },
   "51.10": {
@@ -2264,7 +2228,7 @@
     }
    ],
    "estudio": [
-    36
+    35
    ]
   },
   "51.21": {
@@ -2276,7 +2240,7 @@
     }
    ],
    "estudio": [
-    36
+    35
    ]
   },
   "52.21": {
@@ -2288,7 +2252,7 @@
     }
    ],
    "estudio": [
-    37
+    36
    ],
    "observacion": "La gestión de las infraestructuras de titularidad estatal (ADIF, red de Aena) no la puede asumir la sociedad. Sin embargo, las infraestructuras privadas o concesionadas y los servicios auxiliares son admisibles con la autorización correspondiente, por lo que su inclusión no es defecto."
   },
@@ -2301,7 +2265,7 @@
     }
    ],
    "estudio": [
-    37
+    36
    ],
    "observacion": "La gestión de las infraestructuras de titularidad estatal (ADIF, red de Aena) no la puede asumir la sociedad. Sin embargo, las infraestructuras privadas o concesionadas y los servicios auxiliares son admisibles con la autorización correspondiente, por lo que su inclusión no es defecto."
   },
@@ -2314,7 +2278,7 @@
     }
    ],
    "estudio": [
-    38
+    37
    ]
   },
   "53.10": {
@@ -2326,7 +2290,7 @@
     }
    ],
    "estudio": [
-    39
+    38
    ],
    "nota": {
     "titulo": "Actividades postales sometidas a la obligación del servicio universal",
@@ -2350,7 +2314,7 @@
     }
    ],
    "estudio": [
-    40
+    39
    ]
   },
   "60.10": {
@@ -2362,7 +2326,7 @@
     }
    ],
    "estudio": [
-    41
+    40
    ]
   },
   "60.20": {
@@ -2374,7 +2338,7 @@
     }
    ],
    "estudio": [
-    41
+    40
    ]
   },
   "61.10": {
@@ -2386,7 +2350,7 @@
     }
    ],
    "estudio": [
-    42
+    41
    ]
   },
   "61.90": {
@@ -2398,7 +2362,7 @@
     }
    ],
    "estudio": [
-    42
+    41
    ]
   },
   "63.10": {
@@ -2410,7 +2374,7 @@
     }
    ],
    "estudio": [
-    43
+    42
    ]
   },
   "64.11": {
@@ -2422,7 +2386,7 @@
     }
    ],
    "estudio": [
-    44
+    43
    ],
    "nota": {
     "titulo": "Banca central",
@@ -2446,7 +2410,7 @@
     }
    ],
    "estudio": [
-    45
+    44
    ],
    "nota": {
     "titulo": "Otra intermediación monetaria",
@@ -2470,7 +2434,7 @@
     }
    ],
    "estudio": [
-    46
+    45
    ],
    "nota": {
     "titulo": "Actividades de sociedades instrumentales de financiación",
@@ -2494,7 +2458,7 @@
     }
    ],
    "estudio": [
-    47
+    46
    ],
    "nota": {
     "titulo": "Actividades de fondos de inversión monetarios y no monetarios",
@@ -2518,7 +2482,7 @@
     }
    ],
    "estudio": [
-    48
+    47
    ],
    "nota": {
     "titulo": "Actividades de cuentas fiduciarias, patrimoniales y de agencia",
@@ -2542,7 +2506,7 @@
     }
    ],
    "estudio": [
-    49
+    48
    ]
   },
   "64.92": {
@@ -2554,7 +2518,7 @@
     }
    ],
    "estudio": [
-    50
+    49
    ],
    "nota": {
     "titulo": "Otras actividades crediticias",
@@ -2582,7 +2546,7 @@
     }
    ],
    "estudio": [
-    51
+    50
    ],
    "nota": {
     "titulo": "Otros servicios financieros, excepto seguros y fondos de pensiones, n.c.o.p.",
@@ -2620,7 +2584,7 @@
     }
    ],
    "estudio": [
-    52
+    51
    ],
    "nota": {
     "titulo": "Seguros de vida",
@@ -2644,7 +2608,7 @@
     }
    ],
    "estudio": [
-    52
+    51
    ],
    "nota": {
     "titulo": "Seguros distintos de los seguros de vida",
@@ -2668,7 +2632,7 @@
     }
    ],
    "estudio": [
-    52
+    51
    ],
    "nota": {
     "titulo": "Reaseguros",
@@ -2692,7 +2656,7 @@
     }
    ],
    "estudio": [
-    53
+    52
    ],
    "nota": {
     "titulo": "Fondos de pensiones",
@@ -2720,7 +2684,7 @@
     }
    ],
    "estudio": [
-    54
+    53
    ],
    "nota": {
     "titulo": "Administración de mercados financieros",
@@ -2745,7 +2709,7 @@
     }
    ],
    "estudio": [
-    55
+    54
    ],
    "nota": {
     "titulo": "Actividades de financiación participativa",
@@ -2773,7 +2737,7 @@
     }
    ],
    "estudio": [
-    56
+    55
    ],
    "nota": {
     "titulo": "Otras actividades de intermediación en operaciones con valores y otros activos",
@@ -2802,7 +2766,7 @@
     }
    ],
    "estudio": [
-    57
+    56
    ],
    "nota": {
     "titulo": "Otras actividades auxiliares a los servicios financieros, excepto seguros y fondos de pensiones",
@@ -2827,7 +2791,7 @@
     }
    ],
    "estudio": [
-    58
+    57
    ]
   },
   "66.22": {
@@ -2839,7 +2803,7 @@
     }
    ],
    "estudio": [
-    59
+    58
    ],
    "nota": {
     "titulo": "Actividades de agentes y corredores de seguros",
@@ -2869,7 +2833,7 @@
     }
    ],
    "estudio": [
-    60
+    59
    ],
    "nota": {
     "titulo": "Actividades auxiliares a seguros y fondos de pensiones n.c.o.p.",
@@ -2893,7 +2857,7 @@
     }
    ],
    "estudio": [
-    61
+    60
    ],
    "nota": {
     "titulo": "Actividades de gestión de fondos",
@@ -2917,7 +2881,7 @@
     }
    ],
    "estudio": [
-    62
+    61
    ]
   },
   "68.32": {
@@ -2929,7 +2893,7 @@
     }
    ],
    "estudio": [
-    63
+    62
    ],
    "nota": {
     "titulo": "Otras actividades inmobiliarias por cuenta de terceros",
@@ -2957,8 +2921,8 @@
     }
    ],
    "estudio": [
-    64,
-    65
+    63,
+    64
    ],
    "nota": {
     "titulo": "Actividades jurídicas",
@@ -2983,7 +2947,7 @@
     }
    ],
    "estudio": [
-    66
+    65
    ],
    "nota": {
     "titulo": "Actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal",
@@ -3011,7 +2975,7 @@
     }
    ],
    "estudio": [
-    67
+    66
    ],
    "nota": {
     "titulo": "Otras actividades de consultoría de gestión empresarial",
@@ -3036,7 +3000,7 @@
     }
    ],
    "estudio": [
-    68
+    67
    ],
    "nota": {
     "titulo": "Servicios técnicos de arquitectura",
@@ -3060,7 +3024,7 @@
     }
    ],
    "estudio": [
-    69
+    68
    ],
    "nota": {
     "titulo": "Servicios técnicos de ingeniería y otras actividades relacionadas con el asesoramiento técnico",
@@ -3084,7 +3048,7 @@
     }
    ],
    "estudio": [
-    70
+    69
    ]
   },
   "74.30": {
@@ -3096,7 +3060,7 @@
     }
    ],
    "estudio": [
-    71
+    70
    ]
   },
   "74.91": {
@@ -3112,7 +3076,7 @@
     }
    ],
    "estudio": [
-    72
+    71
    ],
    "nota": {
     "titulo": "Actividades de los agentes de patentes y de los servicios de marketing",
@@ -3140,7 +3104,7 @@
     }
    ],
    "estudio": [
-    73
+    72
    ],
    "nota": {
     "titulo": "Todas las demás actividades profesionales, científicas y técnicas n.c.o.p.",
@@ -3165,7 +3129,7 @@
     }
    ],
    "estudio": [
-    74
+    73
    ],
    "nota": {
     "titulo": "Actividades veterinarias",
@@ -3189,7 +3153,7 @@
     }
    ],
    "estudio": [
-    75
+    74
    ]
   },
   "78.20": {
@@ -3201,7 +3165,7 @@
     }
    ],
    "estudio": [
-    76
+    75
    ],
    "nota": {
     "titulo": "Actividades de las empresas de trabajo temporal y otra provisión de recursos humanos",
@@ -3225,7 +3189,7 @@
     }
    ],
    "estudio": [
-    77
+    76
    ]
   },
   "79.12": {
@@ -3237,7 +3201,7 @@
     }
    ],
    "estudio": [
-    77
+    76
    ]
   },
   "80.01": {
@@ -3249,7 +3213,7 @@
     }
    ],
    "estudio": [
-    78
+    77
    ],
    "nota": {
     "titulo": "Servicios de investigación y seguridad privados",
@@ -3277,7 +3241,7 @@
     }
    ],
    "estudio": [
-    79
+    78
    ],
    "nota": {
     "titulo": "Servicios de seguridad n.c.o.p.",
@@ -3302,7 +3266,7 @@
     }
    ],
    "estudio": [
-    80
+    79
    ]
   },
   "82.40": {
@@ -3314,7 +3278,7 @@
     }
    ],
    "estudio": [
-    81
+    80
    ],
    "nota": {
     "titulo": "Actividades de intermediación para servicios de apoyo a las empresas",
@@ -3338,7 +3302,7 @@
     }
    ],
    "estudio": [
-    82
+    81
    ]
   },
   "82.99": {
@@ -3354,7 +3318,7 @@
     }
    ],
    "estudio": [
-    83
+    82
    ],
    "nota": {
     "titulo": "Otras actividades de apoyo a las empresas n.c.o.p.",
@@ -3378,7 +3342,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Actividades generales de la administración pública",
@@ -3402,7 +3366,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Regulación de los servicios sanitarios, educativos y culturales y otros servicios sociales, excepto seguridad social",
@@ -3426,7 +3390,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Regulación de la actividad económica y contribución a su mayor eficiencia",
@@ -3450,7 +3414,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Asuntos exteriores",
@@ -3474,7 +3438,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Defensa",
@@ -3498,7 +3462,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Justicia",
@@ -3522,7 +3486,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Orden público y seguridad",
@@ -3546,7 +3510,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Servicios de extinción de incendios",
@@ -3570,7 +3534,7 @@
     }
    ],
    "estudio": [
-    84
+    83
    ],
    "nota": {
     "titulo": "Seguridad social obligatoria",
@@ -3594,7 +3558,7 @@
     }
    ],
    "estudio": [
-    85
+    84
    ]
   },
   "85.20": {
@@ -3606,7 +3570,7 @@
     }
    ],
    "estudio": [
-    85
+    84
    ]
   },
   "85.31": {
@@ -3618,7 +3582,7 @@
     }
    ],
    "estudio": [
-    85
+    84
    ]
   },
   "85.32": {
@@ -3630,8 +3594,8 @@
     }
    ],
    "estudio": [
-    85,
-    87
+    84,
+    86
    ]
   },
   "85.33": {
@@ -3643,7 +3607,7 @@
     }
    ],
    "estudio": [
-    85
+    84
    ]
   },
   "85.41": {
@@ -3655,7 +3619,7 @@
     }
    ],
    "estudio": [
-    86
+    85
    ],
    "nota": {
     "titulo": "Educación universitaria",
@@ -3679,7 +3643,7 @@
     }
    ],
    "estudio": [
-    85
+    84
    ]
   },
   "85.53": {
@@ -3691,7 +3655,7 @@
     }
    ],
    "estudio": [
-    87
+    86
    ]
   },
   "86.10": {
@@ -3707,7 +3671,7 @@
     }
    ],
    "estudio": [
-    88
+    87
    ],
    "nota": {
     "titulo": "Actividades hospitalarias",
@@ -3731,7 +3695,7 @@
     }
    ],
    "estudio": [
-    89
+    88
    ],
    "nota": {
     "titulo": "Actividades de medicina general y de medicina familiar y comunitaria",
@@ -3755,7 +3719,7 @@
     }
    ],
    "estudio": [
-    89
+    88
    ],
    "nota": {
     "titulo": "Actividades de otras especialidades médicas",
@@ -3779,7 +3743,7 @@
     }
    ],
    "estudio": [
-    89
+    88
    ],
    "nota": {
     "titulo": "Actividades odontológicas",
@@ -3803,7 +3767,7 @@
     }
    ],
    "estudio": [
-    90
+    89
    ],
    "nota": {
     "titulo": "Servicios de diagnóstico por la imagen y actividades de laboratorio médico",
@@ -3827,7 +3791,7 @@
     }
    ],
    "estudio": [
-    91
+    90
    ]
   },
   "86.93": {
@@ -3839,7 +3803,7 @@
     }
    ],
    "estudio": [
-    92
+    91
    ],
    "nota": {
     "titulo": "Actividades de psicólogos y psicoterapeutas, excepto médicos",
@@ -3863,7 +3827,7 @@
     }
    ],
    "estudio": [
-    92
+    91
    ],
    "nota": {
     "titulo": "Actividades de enfermería y enfermería obstétrica",
@@ -3887,7 +3851,7 @@
     }
    ],
    "estudio": [
-    92
+    91
    ],
    "nota": {
     "titulo": "Actividades de fisioterapia",
@@ -3911,7 +3875,7 @@
     }
    ],
    "estudio": [
-    93
+    92
    ]
   },
   "86.99": {
@@ -3927,7 +3891,7 @@
     }
    ],
    "estudio": [
-    94
+    93
    ],
    "nota": {
     "titulo": "Otras actividades sanitarias n.c.o.p.",
@@ -3952,7 +3916,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "87.20": {
@@ -3964,7 +3928,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "87.31": {
@@ -3976,7 +3940,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "87.32": {
@@ -3988,7 +3952,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "87.91": {
@@ -4000,7 +3964,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "87.99": {
@@ -4012,7 +3976,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "88.11": {
@@ -4024,7 +3988,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "88.12": {
@@ -4036,7 +4000,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "88.91": {
@@ -4048,7 +4012,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "88.99": {
@@ -4060,7 +4024,7 @@
     }
    ],
    "estudio": [
-    95
+    94
    ]
   },
   "92.00": {
@@ -4080,7 +4044,7 @@
     }
    ],
    "estudio": [
-    96
+    95
    ],
    "nota": {
     "titulo": "Actividades de juegos de azar y apuestas",
@@ -4109,7 +4073,7 @@
     }
    ],
    "estudio": [
-    97
+    96
    ],
    "nota": {
     "titulo": "Actividades de los clubes deportivos",
@@ -4138,7 +4102,7 @@
     }
    ],
    "estudio": [
-    98
+    97
    ],
    "nota": {
     "titulo": "Actividades deportivas n.c.o.p.",
@@ -4162,7 +4126,7 @@
     }
    ],
    "estudio": [
-    99
+    98
    ],
    "nota": {
     "titulo": "Actividades de organizaciones empresariales y patronales",
@@ -4186,7 +4150,7 @@
     }
    ],
    "estudio": [
-    99
+    98
    ],
    "nota": {
     "titulo": "Actividades de organizaciones profesionales",
@@ -4210,7 +4174,7 @@
     }
    ],
    "estudio": [
-    99
+    98
    ],
    "nota": {
     "titulo": "Actividades sindicales",
@@ -4234,7 +4198,7 @@
     }
    ],
    "estudio": [
-    99
+    98
    ],
    "nota": {
     "titulo": "Actividades de organizaciones religiosas",
@@ -4258,7 +4222,7 @@
     }
    ],
    "estudio": [
-    99
+    98
    ],
    "nota": {
     "titulo": "Actividades de organizaciones políticas",
@@ -4282,7 +4246,7 @@
     }
    ],
    "estudio": [
-    99
+    98
    ],
    "nota": {
     "titulo": "Otras actividades asociativas n.c.o.p.",
@@ -4306,7 +4270,7 @@
     }
    ],
    "estudio": [
-    100
+    99
    ]
   },
   "96.99": {
@@ -4322,8 +4286,8 @@
     }
    ],
    "estudio": [
-    101,
-    102
+    100,
+    101
    ],
    "nota": {
     "titulo": "Otros servicios personales n.c.o.p.",
@@ -4348,7 +4312,7 @@
     }
    ],
    "estudio": [
-    103
+    102
    ],
    "nota": {
     "titulo": "Actividades de los hogares como empleadores de personal doméstico",
@@ -4372,7 +4336,7 @@
     }
    ],
    "estudio": [
-    103
+    102
    ],
    "nota": {
     "titulo": "Actividades de los hogares como productores de bienes para uso propio",
@@ -4396,7 +4360,7 @@
     }
    ],
    "estudio": [
-    103
+    102
    ],
    "nota": {
     "titulo": "Actividades de los hogares como productores de servicios para uso propio",
@@ -4420,7 +4384,7 @@
     }
    ],
    "estudio": [
-    104
+    103
    ],
    "nota": {
     "titulo": "Actividades de organizaciones y organismos extraterritoriales",
